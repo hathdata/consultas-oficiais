@@ -2,7 +2,7 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-11-29",
+  "geradoEm": "2026-11-30",
   "total": 1579,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
@@ -9098,10 +9098,10 @@
     {
       "url": "https://hathdata.com/certidao-negativa-municipal-alvorada",
       "tipo": "guia de cidade",
-      "titulo": "CND Alvorada (RS): Lei nº 2.586/2012 fixa 10 dias úteis",
-      "h1": "CND de Alvorada (RS): o que o Código de 2012 exige e onde a emissão trava",
-      "descricao": "CND de Alvorada (RS): o Código Tributário (Lei nº 2.586/2012, art. 242) dá 10 dias úteis para a certidão. Emissão on-line, recusa, parcelamento e autenticidade.",
-      "atualizadoEm": "2026-11-22",
+      "titulo": "CND Alvorada (RS): emissão sem login no Portal do Cidadão",
+      "h1": "CND de Alvorada (RS): onde emitir, como ler e onde a emissão trava",
+      "descricao": "CND de Alvorada (RS): a SMFPO emite no Portal do Cidadão, sem login. Negativa e positiva com efeito, o que fazer na recusa e como conferir a autenticidade.",
+      "atualizadoEm": "2026-11-29",
       "consultas": []
     },
     {
@@ -9263,7 +9263,7 @@
       "titulo": "CND Araraquara: 6 meses de validade pela LC nº 17/1997",
       "h1": "CND de Araraquara (SP): a Certidão Negativa Fiscal e seus seis meses",
       "descricao": "CND de Araraquara (SP): o Código Tributário (LC nº 17/1997, art. 388) dá 6 meses de vigência à Certidão Negativa Fiscal. Veja onde emitir e conferir.",
-      "atualizadoEm": "2026-11-21",
+      "atualizadoEm": "2026-11-29",
       "consultas": []
     },
     {
@@ -12974,7 +12974,7 @@
       "titulo": "CND Sumaré (SP): certidão pelo Autoatendimento, CTM de 1990",
       "h1": "CND de Sumaré (SP): a certidão negativa de débitos no Autoatendimento",
       "descricao": "Em Sumaré (SP), a CND sai no Autoatendimento da Prefeitura pelo CNPJ ou pelo cadastro econômico. O Código Tributário (Lei 2.244/1990) fixa 10 dias ao pedido.",
-      "atualizadoEm": "2026-11-20",
+      "atualizadoEm": "2026-11-29",
       "consultas": []
     },
     {

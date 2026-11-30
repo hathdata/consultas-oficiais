@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-11-29",
-  "total": 5187,
+  "geradoEm": "2026-11-30",
+  "total": 5189,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -21718,8 +21718,32 @@
       ]
     },
     {
+      "url": "https://siave.camara-arq.sp.gov.br/arquivo?Id=121093",
+      "nome": "Câmara de Araraquara: Lei Complementar nº 79/2003 (certidão no parcelamento do solo)",
+      "dominio": "siave.camara-arq.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-araraquara"
+      ]
+    },
+    {
+      "url": "https://siave.camara-arq.sp.gov.br/arquivo?Id=342703",
+      "nome": "Câmara de Araraquara: Lei Complementar nº 1.021/2025 (adequação à Reforma Tributária)",
+      "dominio": "siave.camara-arq.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-araraquara"
+      ]
+    },
+    {
+      "url": "https://siave.camara-arq.sp.gov.br/Documentos/Pesquisa?Documento=142&NumeroInicial=17&Pesquisa=Simples&id=80&Modulo=8",
+      "nome": "Câmara de Araraquara: Lei Complementar nº 17/1997 (Código Tributário), original e compilado",
+      "dominio": "siave.camara-arq.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-araraquara"
+      ]
+    },
+    {
       "url": "https://siave.camara-arq.sp.gov.br/index/80/8",
-      "nome": "Câmara de Araraquara: legislação, acesso alternativo",
+      "nome": "Câmara de Araraquara: sistema de legislação (pesquisa de normas)",
       "dominio": "siave.camara-arq.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-araraquara"
@@ -25660,16 +25684,8 @@
       ]
     },
     {
-      "url": "https://www.alvorada.rs.gov.br/empresas-tem-ate-30-de-novembro-para-regularizar-dividas-de-iss-com-ate-100-de-desconto-em-juros-e-multas/",
-      "nome": "Prefeitura de Alvorada: programa de regularização do ISS (Lei nº 4.349/2026)",
-      "dominio": "www.alvorada.rs.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-alvorada"
-      ]
-    },
-    {
       "url": "https://www.alvorada.rs.gov.br/legislacao-do-iss/",
-      "nome": "Prefeitura de Alvorada: Legislação do ISS",
+      "nome": "Prefeitura de Alvorada: Legislação do ISS (Código Tributário em vigor)",
       "dominio": "www.alvorada.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-alvorada"
@@ -42259,7 +42275,7 @@
     },
     {
       "url": "https://www.sumare.sp.gov.br/autoatendimento/servicos/simulacaoparcelamento-debitos",
-      "nome": "Prefeitura de Sumaré: Simulação/Parcelamento de Débitos (Lei nº 7.472/2025)",
+      "nome": "Prefeitura de Sumaré: Simulação/Parcelamento de Débitos",
       "dominio": "www.sumare.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-sumare"
