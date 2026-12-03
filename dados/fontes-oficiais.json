@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-11-30",
-  "total": 5189,
+  "geradoEm": "2026-12-02",
+  "total": 5209,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -1453,7 +1453,8 @@
       "nome": "Atende: Autenticidade de Certidões",
       "dominio": "atende.ts.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra"
+        "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra",
+        "https://hathdata.com/api-taboao-da-serra-validar-certidao"
       ]
     },
     {
@@ -1469,7 +1470,8 @@
       "nome": "Atende: Certidão Negativa do Mobiliário",
       "dominio": "atende.ts.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra"
+        "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra",
+        "https://hathdata.com/api-cnd-taboao-da-serra"
       ]
     },
     {
@@ -1485,7 +1487,8 @@
       "nome": "Atende: Consulta Número Inscrição Municipal - CCM",
       "dominio": "atende.ts.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra"
+        "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra",
+        "https://hathdata.com/api-cnd-taboao-da-serra"
       ]
     },
     {
@@ -1788,7 +1791,9 @@
       "nome": "Prefeitura de Atibaia: página Certidões",
       "dominio": "atibaia.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-atibaia"
+        "https://hathdata.com/certidao-negativa-municipal-atibaia",
+        "https://hathdata.com/api-cnd-atibaia",
+        "https://hathdata.com/api-atibaia-validar-certidao"
       ]
     },
     {
@@ -6438,7 +6443,8 @@
       "nome": "Prefeitura de Jacareí: Emissão da Certidão de Débitos de Tributos (Siap e-GOV)",
       "dominio": "egov.jacarei.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-jacarei"
+        "https://hathdata.com/certidao-negativa-municipal-jacarei",
+        "https://hathdata.com/api-cnd-jacarei"
       ]
     },
     {
@@ -6454,7 +6460,8 @@
       "nome": "Prefeitura de Jacareí: Consultar Veracidade da Certidão",
       "dominio": "egov.jacarei.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-jacarei"
+        "https://hathdata.com/certidao-negativa-municipal-jacarei",
+        "https://hathdata.com/api-jacarei-validar-certidao"
       ]
     },
     {
@@ -7556,6 +7563,14 @@
       "dominio": "fernandopolis.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-fernandopolis"
+      ]
+    },
+    {
+      "url": "https://ferrazdevasconcelos.sp.gov.br/web/",
+      "nome": "Prefeitura de Ferraz de Vasconcelos: site oficial (Portal do cidadão)",
+      "dominio": "ferrazdevasconcelos.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ferraz-de-vasconcelos"
       ]
     },
     {
@@ -12839,7 +12854,8 @@
       "nome": "Prefeitura de Poá: página Certidões",
       "dominio": "poa.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-poa"
+        "https://hathdata.com/certidao-negativa-municipal-poa",
+        "https://hathdata.com/api-cnd-poa"
       ]
     },
     {
@@ -13784,6 +13800,16 @@
       ]
     },
     {
+      "url": "https://portalcidadao.ibiuna.sp.gov.br/home",
+      "nome": "Prefeitura de Ibiúna: Portal Cidadão (Certidões)",
+      "dominio": "portalcidadao.ibiuna.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ibiuna",
+        "https://hathdata.com/api-ibiuna-certidao-de-imovel",
+        "https://hathdata.com/api-ibiuna-validar-certidao"
+      ]
+    },
+    {
       "url": "https://portalcidadao.montemor.sp.gov.br/home",
       "nome": "Prefeitura de Monte Mor: Portal do Cidadão",
       "dominio": "portalcidadao.montemor.sp.gov.br",
@@ -13983,6 +14009,22 @@
       "dominio": "portaldatransparencia.luiseduardomagalhaes.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-luis-eduardo-magalhaes"
+      ]
+    },
+    {
+      "url": "https://portaldeservicos.diadema.sp.gov.br/eagata/servlet/hwloginusuario?31",
+      "nome": "Prefeitura de Diadema: Portal de Serviços, Emitir Certidão",
+      "dominio": "portaldeservicos.diadema.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-diadema"
+      ]
+    },
+    {
+      "url": "https://portaldeservicos.diadema.sp.gov.br/eagata/servlet/hwloginusuario?75",
+      "nome": "Prefeitura de Diadema: Portal de Serviços, autenticação de certidão",
+      "dominio": "portaldeservicos.diadema.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-diadema-validar-certidao"
       ]
     },
     {
@@ -20417,6 +20459,30 @@
       ]
     },
     {
+      "url": "https://servicos.mogidascruzes.sp.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite",
+      "nome": "Prefeitura de Mogi das Cruzes: Serviços OnLine",
+      "dominio": "servicos.mogidascruzes.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-mogi-das-cruzes-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://servicos.mogidascruzes.sp.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite&tab=tabCertNegEmpresa",
+      "nome": "Prefeitura de Mogi das Cruzes: Serviços OnLine, Certidão Negativa de Empresa",
+      "dominio": "servicos.mogidascruzes.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-mogi-das-cruzes"
+      ]
+    },
+    {
+      "url": "https://servicos.mogidascruzes.sp.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite&tab=tabCertNegImovel",
+      "nome": "Prefeitura de Mogi das Cruzes: Serviços OnLine, Certidão Negativa de Imóvel",
+      "dominio": "servicos.mogidascruzes.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-mogi-das-cruzes-certidao-de-imovel"
+      ]
+    },
+    {
       "url": "https://servicos.patosdeminas.mg.gov.br/Certidao_Index.aspx",
       "nome": "Certidão Débito Contribuinte",
       "dominio": "servicos.patosdeminas.mg.gov.br",
@@ -20922,6 +20988,16 @@
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-santana-de-parnaiba",
         "https://hathdata.com/api-cnd-santana-de-parnaiba"
+      ]
+    },
+    {
+      "url": "https://servicos.santoanastacio.sp.gov.br:8443/servicosweb/home.jsf",
+      "nome": "Prefeitura de Santo Anastácio: Portal de Serviços",
+      "dominio": "servicos.santoanastacio.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-santo-anastacio",
+        "https://hathdata.com/api-santo-anastacio-debitos-em-aberto",
+        "https://hathdata.com/api-santo-anastacio-validar-certidao"
       ]
     },
     {
@@ -21634,7 +21710,8 @@
       "nome": "SIARMNET: Verificação de Autenticidade",
       "dominio": "siarm.itaguai.rj.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-itaguai"
+        "https://hathdata.com/certidao-negativa-municipal-itaguai",
+        "https://hathdata.com/api-itaguai-validar-certidao"
       ]
     },
     {
@@ -22579,6 +22656,30 @@
       ]
     },
     {
+      "url": "https://sistemas-smarapd.bertioga.sp.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite&tab=tabCertNegCont",
+      "nome": "Prefeitura de Bertioga: Servicos OnLine, Certidão Negativa de Contribuinte",
+      "dominio": "sistemas-smarapd.bertioga.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-bertioga"
+      ]
+    },
+    {
+      "url": "https://sistemas-smarapd.bertioga.sp.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite&tab=tabCertNegEmpresa",
+      "nome": "Prefeitura de Bertioga: Servicos OnLine, Certidão Negativa de Empresa",
+      "dominio": "sistemas-smarapd.bertioga.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-bertioga-certidao-de-empresa"
+      ]
+    },
+    {
+      "url": "https://sistemas-smarapd.bertioga.sp.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite&tab=ValidaDocumentoGeral",
+      "nome": "Prefeitura de Bertioga: Servicos OnLine, Validar autenticidade",
+      "dominio": "sistemas-smarapd.bertioga.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-bertioga-validar-certidao"
+      ]
+    },
+    {
       "url": "https://sistemas.araguari.mg.gov.br/portal/feature/diario-oficial",
       "nome": "Diário Oficial do Município",
       "dominio": "sistemas.araguari.mg.gov.br",
@@ -22802,6 +22903,22 @@
       "dominio": "sistemas.trf6.jus.br",
       "citadaEm": [
         "https://hathdata.com/api-trf6-certidao"
+      ]
+    },
+    {
+      "url": "https://sistemas.vargemgrandepaulista.sp.gov.br/portal/feature/servicos/(inline:item/servicos-certidao-de-debito-8kqq7b)?folder=servicos-certidoes-n3yf36",
+      "nome": "Prefeitura de Vargem Grande Paulista: Portal do Cidadão, Certidão de Débito",
+      "dominio": "sistemas.vargemgrandepaulista.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-vargem-grande-paulista"
+      ]
+    },
+    {
+      "url": "https://sistemas.vargemgrandepaulista.sp.gov.br/portal/feature/servicos/(inline:item/servicos-verificacao-de-certidoes-0fishr)?folder=servicos-certidoes-n3yf36",
+      "nome": "Prefeitura de Vargem Grande Paulista: Portal do Cidadão, Verificação de Certidões",
+      "dominio": "sistemas.vargemgrandepaulista.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-vargem-grande-paulista-validar-certidao"
       ]
     },
     {
@@ -24154,6 +24271,31 @@
       ]
     },
     {
+      "url": "https://tributacao.serra.es.gov.br:8080/tbserra/loginWeb.jsp?execobj=ServicosWebSite",
+      "nome": "Prefeitura da Serra: Serviços OnLine, Consulta de Certidão",
+      "dominio": "tributacao.serra.es.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-serra-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://tributacao.serra.es.gov.br:8080/tbserra/loginWeb.jsp?execobj=ServicosWebSite&tab=tabCertNegEmpresa",
+      "nome": "Prefeitura da Serra: Serviços OnLine (certidões)",
+      "dominio": "tributacao.serra.es.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-serra",
+        "https://hathdata.com/api-serra-certidao-de-empresa"
+      ]
+    },
+    {
+      "url": "https://tributacao.serra.es.gov.br:8080/tbserra/loginWeb.jsp?execobj=ServicosWebSite&tab=tabCertNegImovel",
+      "nome": "Prefeitura da Serra: Serviços OnLine, Certidão Negativa de Imóvel",
+      "dominio": "tributacao.serra.es.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-serra-certidao-de-imovel"
+      ]
+    },
+    {
       "url": "https://tributacao.vilavelha.es.gov.br/tbw/loginWeb.jsp?execobj=ServicosWebSite",
       "nome": "Prefeitura de Vila Velha (ES): Serviços On-line",
       "dominio": "tributacao.vilavelha.es.gov.br",
@@ -24230,7 +24372,9 @@
       "nome": "Portal de Serviços SIA (tributos)",
       "dominio": "tributario.canaadoscarajas.pa.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-canaa-dos-carajas"
+        "https://hathdata.com/certidao-negativa-municipal-canaa-dos-carajas",
+        "https://hathdata.com/api-cnd-canaa-dos-carajas",
+        "https://hathdata.com/api-canaa-dos-carajas-validar-certidao"
       ]
     },
     {
@@ -24614,6 +24758,14 @@
       "dominio": "valenca.rj.leg.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-valenca-rj"
+      ]
+    },
+    {
+      "url": "https://valinhosdigital.sp.gov.br/zoneamento/empresas/portal_de_servicos.html",
+      "nome": "Prefeitura de Valinhos: Portal de Serviços da Secretaria da Fazenda",
+      "dominio": "valinhosdigital.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-valinhos-validar-certidao"
       ]
     },
     {
@@ -27223,6 +27375,14 @@
       ]
     },
     {
+      "url": "https://www.caieiras.sp.gov.br/",
+      "nome": "Prefeitura de Caieiras: site oficial (Serviços, Empresa)",
+      "dominio": "www.caieiras.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-caieiras"
+      ]
+    },
+    {
       "url": "https://www.caieiras.sp.gov.br/?id=secretaria-interna-conteudo&pag=itbi",
       "nome": "Prefeitura de Caieiras: ITBI",
       "dominio": "www.caieiras.sp.gov.br",
@@ -27938,6 +28098,14 @@
       ]
     },
     {
+      "url": "https://www.cambui.mg.gov.br/",
+      "nome": "Prefeitura de Cambuí: site oficial (Serviços de Tributos)",
+      "dominio": "www.cambui.mg.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-cambui"
+      ]
+    },
+    {
       "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/certidoes-de-debitos-municipais-podem-ser-solicitadas-de-forma-virtual/",
       "nome": "Prefeitura de Campo Grande: certidões de débitos podem ser solicitadas de forma virtual",
       "dominio": "www.campogrande.ms.gov.br",
@@ -28102,7 +28270,8 @@
       "nome": "Prefeitura de Canaã dos Carajás",
       "dominio": "www.canaadoscarajas.pa.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-canaa-dos-carajas"
+        "https://hathdata.com/certidao-negativa-municipal-canaa-dos-carajas",
+        "https://hathdata.com/api-cnd-canaa-dos-carajas"
       ]
     },
     {
@@ -29996,7 +30165,8 @@
       "nome": "SMF Niterói: Emissão de Certidões de Débitos Municipais",
       "dominio": "www.fazenda.niteroi.rj.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-niteroi"
+        "https://hathdata.com/certidao-negativa-municipal-niteroi",
+        "https://hathdata.com/api-cnd-niteroi"
       ]
     },
     {
@@ -30004,7 +30174,8 @@
       "nome": "SMF Niterói: Verificação da Autenticidade de Certidão de Débitos Municipais",
       "dominio": "www.fazenda.niteroi.rj.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-niteroi"
+        "https://hathdata.com/certidao-negativa-municipal-niteroi",
+        "https://hathdata.com/api-niteroi-validar-certidao"
       ]
     },
     {
@@ -30028,7 +30199,8 @@
       "nome": "SMF Niterói: Certidões Mobiliárias",
       "dominio": "www.fazenda.niteroi.rj.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-niteroi"
+        "https://hathdata.com/certidao-negativa-municipal-niteroi",
+        "https://hathdata.com/api-cnd-niteroi"
       ]
     },
     {
@@ -32792,7 +32964,8 @@
       "nome": "Prefeitura de Hortolândia: Certidão Negativa de Débitos (Mobiliários e Imobiliários)",
       "dominio": "www.hortolandia.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-hortolandia"
+        "https://hathdata.com/certidao-negativa-municipal-hortolandia",
+        "https://hathdata.com/api-cnd-hortolandia"
       ]
     },
     {
@@ -32992,7 +33165,10 @@
       "nome": "Prefeitura de Indaiatuba: Certidão de Débitos",
       "dominio": "www.indaiatuba.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-indaiatuba"
+        "https://hathdata.com/certidao-negativa-municipal-indaiatuba",
+        "https://hathdata.com/api-cnd-indaiatuba",
+        "https://hathdata.com/api-indaiatuba-certidao-de-imovel",
+        "https://hathdata.com/api-indaiatuba-validar-certidao"
       ]
     },
     {
@@ -35548,7 +35724,11 @@
       "nome": "Prefeitura de Mauá: Certidão Negativa de Débito Geral / Contribuinte",
       "dominio": "www.maua.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-maua"
+        "https://hathdata.com/certidao-negativa-municipal-maua",
+        "https://hathdata.com/api-cnd-maua",
+        "https://hathdata.com/api-maua-certidao-mobiliaria",
+        "https://hathdata.com/api-maua-certidao-de-imovel",
+        "https://hathdata.com/api-maua-certidao-cadastral"
       ]
     },
     {
@@ -35556,7 +35736,9 @@
       "nome": "Prefeitura de Mauá: Validação de Documentos e Certidões",
       "dominio": "www.maua.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-maua"
+        "https://hathdata.com/certidao-negativa-municipal-maua",
+        "https://hathdata.com/api-cnd-maua",
+        "https://hathdata.com/api-maua-validar-certidao"
       ]
     },
     {
@@ -38181,6 +38363,8 @@
         "https://hathdata.com/api-palmas-certidao-de-lancamento",
         "https://hathdata.com/api-palmas-certidao-de-decadencia",
         "https://hathdata.com/api-santana-da-vargem-certidao-de-imovel",
+        "https://hathdata.com/api-cnd-niteroi",
+        "https://hathdata.com/api-cnd-serra",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj",
         "https://hathdata.com/ipva-de-frota",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
@@ -39325,6 +39509,14 @@
       "dominio": "www.riobranco.ac.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-rio-branco"
+      ]
+    },
+    {
+      "url": "https://www.rioclaro.sp.gov.br/certidoes",
+      "nome": "Prefeitura de Rio Claro: Certidões",
+      "dominio": "www.rioclaro.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-rio-claro-validar-certidao"
       ]
     },
     {
@@ -44895,7 +45087,9 @@
       "nome": "Prefeitura de Rio Claro: Portal de Tributos (certidões, débitos e guias)",
       "dominio": "www2.rioclaro.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-rio-claro"
+        "https://hathdata.com/certidao-negativa-municipal-rio-claro",
+        "https://hathdata.com/api-cnd-rio-claro",
+        "https://hathdata.com/api-rio-claro-certidao-de-imovel"
       ]
     },
     {

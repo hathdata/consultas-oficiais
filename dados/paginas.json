@@ -2,15 +2,15 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-11-30",
-  "total": 1579,
+  "geradoEm": "2026-12-02",
+  "total": 1658,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
-    "API de CND por cidade": 81,
+    "API de CND por cidade": 109,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 450,
+    "consulta por órgão": 501,
     "consulta: comarca do TJMG": 298,
     "guia de cidade": 487,
     "guia e página de produto": 148,
@@ -27,6 +27,15 @@
       "h1": "API de CND de Aracruz: dois modelos, duas validades",
       "descricao": "API da Certidão Negativa de Débitos da Prefeitura de Aracruz (ES) pelo CNPJ: negativa com 60 dias ou positiva com efeito de negativa com 30, e a chave de validação.",
       "atualizadoEm": "2026-11-06",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-atibaia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Atibaia (SP): certidão de imóvel",
+      "h1": "API de CND de Atibaia: o imóvel funciona, o contribuinte não",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -65,6 +74,15 @@
       "h1": "API de CND de Belo Horizonte: a PBH no ritmo de 30 dias",
       "descricao": "API de CND da Prefeitura de Belo Horizonte: quitação plena, quitação do ISS e IPTU e taxas pelo CNPJ, com o PDF da PBH. Como a validade de 30 dias e o prazo de 3 dias úteis após pagar entram no seu código.",
       "atualizadoEm": "2026-10-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-bertioga",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bertioga (SP): certidão do contribuinte",
+      "h1": "API de CND de Bertioga: basta o documento",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -115,6 +133,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-caieiras",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Caieiras (SP): tributos mobiliários",
+      "h1": "API de CND de Caieiras: Fazenda e Dívida Ativa, prazos diferentes",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-cambui",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cambuí (MG): certidão do contribuinte",
+      "h1": "API de CND de Cambuí: abrir a certidão já é emitir",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-campinas",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Campinas (SP): certidão de qualquer origem pelo CNPJ",
@@ -133,6 +169,33 @@
       "h1": "API de CND de Campos dos Goytacazes: a certidão da empresa",
       "descricao": "API da certidão de débitos da Prefeitura de Campos dos Goytacazes (RJ) pelo CNPJ ou pela inscrição municipal: negativa ou positiva, Código de Verificação e validade de 30 dias.",
       "atualizadoEm": "2026-11-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-canaa-dos-carajas",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Canaã dos Carajás (PA)",
+      "h1": "API de CND de Canaã dos Carajás: negativa ou positiva, sempre em PDF",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-caraguatatuba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Caraguatatuba (SP): certidão devedor",
+      "h1": "API de CND de Caraguatatuba: uma certidão por cadastro",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-carapicuiba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Carapicuíba (SP): certidão mobiliária",
+      "h1": "API de CND de Carapicuíba: a inscrição é obrigatória",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -208,6 +271,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-diadema",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Diadema (SP): contribuinte geral",
+      "h1": "API de CND de Diadema: todos os tributos numa certidão",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-divinopolis",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Divinópolis (MG): um PDF por cadastro",
@@ -255,6 +327,15 @@
       "consultas": [
         "Prefeitura / BA / Feira de Santana / Certidão Negativa de Débitos (empresa)"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ferraz-de-vasconcelos",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ferraz de Vasconcelos (SP): mobiliário",
+      "h1": "API de CND de Ferraz de Vasconcelos: o par documento e inscrição",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-cnd-florianopolis",
@@ -342,6 +423,24 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-cnd-hortolandia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Hortolândia (SP): por pessoa ou cadastro",
+      "h1": "API de CND de Hortolândia: por pessoa ou por cadastro",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ibiuna",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ibiúna (SP): certidão negativa de ISS",
+      "h1": "API de CND de Ibiúna: a inscrição manda",
+      "descricao": "API da Certidão Negativa de ISS de Ibiúna (SP) pela inscrição municipal de cinco dígitos: o portal não busca pelo CNPJ, e com débito responde \"Impressão não permitida\".",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-igarassu",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Igarassu (PE): certidão mercantil",
@@ -360,6 +459,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-indaiatuba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Indaiatuba (SP): certidão conjunta",
+      "h1": "API de CND de Indaiatuba: mobiliário e imobiliário juntos",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-ipiranga-do-norte",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Ipiranga do Norte (MT): CNPJ, 30 dias",
@@ -367,6 +475,17 @@
       "descricao": "API da certidão negativa de débitos municipais de Ipiranga do Norte (MT) pelo CNPJ: tributos, taxas e dívida ativa. Com débito, o portal recusa; a resposta explica o motivo.",
       "atualizadoEm": "2026-11-06",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-itaguai",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itaguaí (RJ): certidão negativa por CNPJ",
+      "h1": "API de CND de Itaguaí: situação antes, certidão depois",
+      "descricao": "API da Certidão Negativa por CNPJ de Itaguaí (RJ): 180 dias, número e código de verificação; com débito o portal não emite, e quem não tem cadastro recebe negativa marcada.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / RJ / Itaguaí / Certidão Negativa por CNPJ"
+      ]
     },
     {
       "url": "https://hathdata.com/api-cnd-itajai",
@@ -384,6 +503,15 @@
       "h1": "API de CND de Itapema: rastreada pelo CNPJ",
       "descricao": "",
       "atualizadoEm": "2026-10-27",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-itapevi",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itapevi (SP): certidão da empresa",
+      "h1": "API de CND de Itapevi: o CCM é obrigatório",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -405,6 +533,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-jacarei",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Jacareí (SP): certidão mobiliária",
+      "h1": "API de CND de Jacareí: CNPJ e inscrição juntos",
+      "descricao": "API da Certidão de Débitos Mobiliários de Jacareí (SP) pelo CNPJ com a inscrição mobiliária: 30 dias, negativa ou positiva em PDF, e a mesma certidão devolvida dentro do período.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Jacareí / Certidão de Débitos Mobiliários"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-cnd-jaragua-do-sul",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Jaraguá do Sul (SC): CNPJ sem cadastro também",
@@ -420,6 +559,15 @@
       "h1": "API de CND de Joinville: negativa, positiva ou não cadastro",
       "descricao": "",
       "atualizadoEm": "2026-11-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-julio-de-castilhos",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Júlio de Castilhos (RS)",
+      "h1": "API de CND de Júlio de Castilhos: emitida e conferida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -452,6 +600,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-limeira",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Limeira (SP): débitos mobiliários",
+      "h1": "API de CND de Limeira: do CNPJ ao CCM",
+      "descricao": "API da Certidão Negativa de Débitos Mobiliários de Limeira (SP) pelo CNPJ: a API acha o CCM, confere o vínculo antes de emitir e devolve a certidão de 90 dias.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-londrina",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Londrina (PR): Certidão Negativa Unificada",
@@ -479,6 +636,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-maua",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Mauá (SP): débito geral pelo CNPJ",
+      "h1": "API de CND de Mauá: todos os cadastros num PDF",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-mogi-das-cruzes",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Mogi das Cruzes (SP): empresa e CCM",
+      "h1": "API de CND de Mogi das Cruzes: sem precisar saber o CCM",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-montes-claros",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Montes Claros (MG): negativa ou aviso",
@@ -491,9 +666,36 @@
       "url": "https://hathdata.com/api-cnd-municipal",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND municipal: certidão da prefeitura por CNPJ",
-      "h1": "API de CND municipal: 125 prefeituras pelo CNPJ",
-      "descricao": "API de CND municipal: 125 prefeituras em 21 estados, 81 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
+      "h1": "API de CND municipal: 152 prefeituras pelo CNPJ",
+      "descricao": "API de CND municipal: 152 prefeituras em 21 estados, 111 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
       "atualizadoEm": "2026-10-13",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-nilopolis",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nilópolis (RJ): certidão do imóvel",
+      "h1": "API de CND de Nilópolis: só pelo imóvel",
+      "descricao": "API da Certidão de Débitos imobiliária de Nilópolis (RJ) pela inscrição do imóvel: 60 dias, em página da prefeitura; com débito pendente o portal não emite.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-niteroi",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Niterói (RJ): certidão de débitos",
+      "h1": "API de CND de Niterói: uma certidão para todos os débitos",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-nova-lima",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nova Lima (MG): certidão plena",
+      "h1": "API de CND de Nova Lima: a certidão plena",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -534,6 +736,15 @@
       "h1": "API de CND de Paranaguá: certidão até para quem não tem inscrição",
       "descricao": "",
       "atualizadoEm": "2026-11-15",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-poa",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Poá (SP): certidão do mobiliário",
+      "h1": "API de CND de Poá: mobiliário e Dívida Ativa na mesma busca",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -600,6 +811,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-cnd-rio-claro",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Rio Claro (SP): débitos mobiliários",
+      "h1": "API de CND de Rio Claro: metade da regularidade",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-rio-de-janeiro",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND do Rio de Janeiro: situação fiscal do imóvel",
@@ -653,6 +873,15 @@
       "h1": "API de CND de Santana do Paraíso: trinta dias, com chave",
       "descricao": "API da Certidão Negativa de Débitos de Santana do Paraíso (MG) pelo CNPJ: 30 dias, Chave de Autenticidade e o motivo quando a prefeitura recusa por débito.",
       "atualizadoEm": "2026-11-06",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-santo-anastacio",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Santo Anastácio (SP): por cadastro",
+      "h1": "API de CND de Santo Anastácio: uma por cadastro",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -761,6 +990,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-taboao-da-serra",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Taboão da Serra (SP): mobiliário",
+      "h1": "API de CND de Taboão da Serra: duas certidões numa pesquisa",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-taubate",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Taubaté (SP): certidão do devedor",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-tres-pontas",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Três Pontas (MG): por CNPJ ou imóvel",
@@ -785,6 +1032,15 @@
       "h1": "API de CND de Uberlândia: a positiva diz onde está o débito",
       "descricao": "API da certidão de débitos de Uberlândia (MG) no SIAT: negativa, positiva ou com efeito de negativa. A positiva traz as categorias do débito, inclusive o DMAE.",
       "atualizadoEm": "2026-11-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-vargem-grande-paulista",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Vargem Grande Paulista (SP)",
+      "h1": "API de CND de Vargem Grande Paulista: contribuinte ou imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -1015,9 +1271,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1303+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1380+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1303+ consultas oficiais coletadas por automação em órgãos públicos, 1184+ com documento em PDF emitido na própria fonte e 14.203+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1380+ consultas oficiais coletadas por automação em órgãos públicos, 1261+ com documento em PDF emitido na própria fonte e 15.042+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -1785,6 +2041,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-atibaia-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Atibaia (SP): código de controle",
+      "h1": "Validar certidão de Atibaia (SP): o código e a segunda via",
+      "descricao": "API da validação de documentos de Atibaia (SP) pelo código de controle: a tabela da prefeitura, se ainda está no prazo e a 2ª via em PDF, sem gastar número.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-australia-sancoes",
       "tipo": "consulta por órgão",
       "titulo": "API Consolidated List da Austrália: sanções do DFAT",
@@ -1829,6 +2094,24 @@
       "h1": "API Entidades Inelegíveis do BERD: quem não pode ser contraparte",
       "descricao": "API da lista de entidades inelegíveis do Banco Europeu para Reconstrução e Desenvolvimento (BERD/EBRD): envie o nome e saiba se a empresa está impedida de ser contraparte do banco, com o período.",
       "atualizadoEm": "2026-10-27",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-bertioga-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de empresa de Bertioga (SP)",
+      "h1": "Certidão negativa de empresa de Bertioga (SP): a certidão da inscrição e a positiva",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-bertioga-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Bertioga (SP): chave e 2ª via",
+      "h1": "Validar certidão de Bertioga (SP): duas telas numa chamada",
+      "descricao": "API da validação de autenticidade de Bertioga (SP): a chave reemite o PDF da certidão e a Consulta de Certidão devolve o número real e o \"Válido até\".",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -1890,6 +2173,37 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-caieiras-certidao-imobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Caieiras (SP)",
+      "h1": "Certidão imobiliária de Caieiras (SP): a certidão do imóvel sai da Dívida Ativa",
+      "descricao": "API da Certidão Negativa de Débitos Imobiliário de Caieiras (SP) pelo registro ou pela inscrição do imóvel: a certidão do Departamento de Dívida Ativa, em PDF, válida por 30 dias.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Caieiras / Certidão Negativa de Débitos Imobiliário"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-caieiras-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Caieiras (SP): Fazenda ou Dívida",
+      "h1": "Validar certidão de Caieiras (SP): conferir a certidão pelo órgão que a assinou",
+      "descricao": "API da autenticidade das certidões de Caieiras (SP): a da Fazenda pelo número/ano e o tipo, a da Dívida Ativa pelo código de autenticidade, com a cópia do PDF.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Caieiras / Autenticidade das Certidões"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-cambui-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Cambuí (MG): código de autenticidade",
+      "h1": "Validar certidão de Cambuí (MG): o titular vem mascarado",
+      "descricao": "API da Autenticidade de Documentos de Cambuí (MG): o código de 16 caracteres confirma a certidão, com o documento mascarado, a validade e se ainda está vigente.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-campos-dos-goytacazes-certidao-itbi",
       "tipo": "consulta por órgão",
       "titulo": "API Quitação de ITBI de Campos dos Goytacazes (RJ)",
@@ -1910,6 +2224,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-canaa-dos-carajas-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Canaã dos Carajás (PA)",
+      "h1": "Validar certidão de Canaã dos Carajás (PA): positiva também se confere",
+      "descricao": "API da Autenticidade de Documentos de Canaã dos Carajás (PA): pelo código de autenticidade, se a certidão existe, se é negativa ou positiva e de quem é.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-canada-sancoes",
       "tipo": "consulta por órgão",
       "titulo": "API Sanções do Canadá: lista consolidada autônoma pelo nome",
@@ -1919,6 +2242,51 @@
       "consultas": [
         "Sanções internacionais / Canadá"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-caraguatatuba-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão imobiliária de Caraguatatuba (SP) pela inscrição",
+      "h1": "Certidão imobiliária de Caraguatatuba (SP): a certidão do imóvel",
+      "descricao": "API da Certidão Imobiliária de Caraguatatuba (SP) pela inscrição do imóvel: IPTU, compromissário, condomínio e loteamento, conferindo o proprietário quando o documento vem junto.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-caraguatatuba-certidao-mobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão mobiliária de Caraguatatuba (SP)",
+      "h1": "Certidão mobiliária de Caraguatatuba (SP): a certidão da inscrição mobiliária",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-caraguatatuba-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Caraguatatuba (SP)",
+      "h1": "Validar certidão de Caraguatatuba (SP): veracidade pela inscrição e o controle",
+      "descricao": "API da Consulta de Veracidade da Certidão de Caraguatatuba (SP): inscrição e código de controle; a resposta diz se a certidão é verdadeira e se é negativa ou positiva.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-carapicuiba-certidao-imobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão imobiliária de Carapicuíba (SP)",
+      "h1": "Certidão imobiliária de Carapicuíba (SP): a certidão do imóvel",
+      "descricao": "API da Certidão Negativa de Débitos de Tributos Imobiliários de Carapicuíba (SP) pela inscrição cadastral do imóvel, com lote, quadra, proprietário e a nota sobre ITBI.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-carapicuiba-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Carapicuíba (SP): código de controle",
+      "h1": "Validar certidão de Carapicuíba (SP): só o código",
+      "descricao": "API da Confirmação de Documento de Carapicuíba (SP): o código de controle devolve inscrição, número, tipo, interessado e data da certidão, ou DOCUMENTO INVÁLIDO.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-cascavel-certidao-de-imovel",
@@ -2472,6 +2840,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-diadema-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Diadema (SP): autenticidade",
+      "h1": "Validar certidão de Diadema (SP): quatro blocos de código",
+      "descricao": "API da autenticação de certidão de Diadema (SP) pelo número de autenticidade em quatro blocos: o documento \"AUTENTICAÇÃO DE CERTIDÃO\" e o tipo da certidão autenticada.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-divinopolis-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "Validar certidão de Divinópolis (MG): código de 16 letras",
@@ -2807,6 +3184,28 @@
       "atualizadoEm": "2026-10-30",
       "consultas": [
         "Prefeitura / BA / Feira de Santana / Certidão Valor Venal para Averbação"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-ferraz-de-vasconcelos-certidao-imobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel em Ferraz de Vasconcelos",
+      "h1": "Certidão imobiliária de Ferraz de Vasconcelos (SP): a certidão negativa do imóvel",
+      "descricao": "API da Certidão Negativa do Imobiliário de Ferraz de Vasconcelos (SP) pelo código do imóvel ou pela inscrição imobiliária, com PDF conferido e modo só consulta.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Ferraz de Vasconcelos / Certidão Negativa do Imobiliário"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-ferraz-de-vasconcelos-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Ferraz de Vasconcelos (SP)",
+      "h1": "Validar certidão de Ferraz de Vasconcelos (SP): conferir uma certidão recebida",
+      "descricao": "API da autenticidade das certidões de Ferraz de Vasconcelos (SP) pelo número/ano e o tipo: confirmação, cópia do PDF quando o portal ainda a guarda e conferência do controle.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Ferraz de Vasconcelos / Autenticidade das Certidões"
       ]
     },
     {
@@ -3164,6 +3563,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-hortolandia-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Hortolândia (SP) pelo código",
+      "h1": "Validar certidão de Hortolândia (SP): os 20 caracteres",
+      "descricao": "API da Validação de Certidão de Hortolândia (SP) pelo código de 20 caracteres: número/ano, emissão, validade, tipo e contribuintes que a prefeitura registrou.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-ibama-autenticidade-certificado-de-regularidade",
       "tipo": "consulta por órgão",
       "titulo": "API Ibama: autenticidade do Certificado de Regularidade",
@@ -3237,6 +3645,24 @@
       "consultas": [
         "IBAMA / Visualizar Embargo Vigente"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-ibiuna-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de IPTU de Ibiúna (SP)",
+      "h1": "Certidão negativa de IPTU de Ibiúna (SP): a certidão de IPTU",
+      "descricao": "API da Certidão Negativa de IPTU de Ibiúna (SP) pela inscrição do imóvel, no formato do carnê; com débito, a prefeitura não emite e a resposta diz por quê.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-ibiuna-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Ibiúna (SP): autenticidade",
+      "h1": "Validar certidão de Ibiúna (SP): o código basta",
+      "descricao": "API da Autenticidade de Documento de Ibiúna (SP) pelo código de autenticidade da certidão; código inexistente volta com \"Documento não encontrado.\".",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-igarassu-certidao-itbi",
@@ -3367,6 +3793,24 @@
       "consultas": [
         "INCRA / SIGEF / Requerimentos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-indaiatuba-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de débitos do imóvel em Indaiatuba (SP)",
+      "h1": "Certidão de débitos imobiliários de Indaiatuba (SP): a certidão pelo cadastro do imóvel",
+      "descricao": "API da Certidão de Débitos Tributários Imobiliário de Indaiatuba (SP) pelo número do cadastro imobiliário, de dez dígitos, no mesmo formulário da certidão por CNPJ.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-indaiatuba-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Indaiatuba (SP): autenticação",
+      "h1": "Validar certidão de Indaiatuba (SP): volta o PDF original",
+      "descricao": "API da Autenticação de Certidão de Débitos de Indaiatuba (SP): o código de autenticação devolve a cópia do PDF original, com a data da emissão, em segundos.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-inpi-contratos-de-tecnologia",
@@ -3591,6 +4035,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-itaguai-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Itaguaí (RJ): número e código",
+      "h1": "Validar certidão de Itaguaí (RJ): o par número e código",
+      "descricao": "API da Verificação de Autenticidade de Documentos de Itaguaí (RJ): o número do documento e o código de verificação confirmam a certidão emitida pelo SIARM.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / RJ / Itaguaí / Verificação de Autenticidade"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-itajai-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "Validar certidão de Itajaí (SC): número/ano e chave",
@@ -3600,6 +4055,24 @@
       "consultas": [
         "Prefeitura / SC / Itajaí / Consulta Validade CND"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-itapevi-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Itapevi (SP)",
+      "h1": "Certidão negativa de imóvel de Itapevi (SP): a certidão do imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-itapevi-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Itapevi (SP): número e CCM",
+      "h1": "Validar certidão de Itapevi (SP): número e CCM",
+      "descricao": "API da Consulta de Certidão de Itapevi (SP): o número da certidão e o CCM devolvem a numeração da prefeitura, a validade e o PDF reimpresso.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-itaquaquecetuba-consultar-certidao",
@@ -3660,6 +4133,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-jacarei-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Jacareí (SP): veracidade",
+      "h1": "Validar certidão de Jacareí (SP): inscrição e controle",
+      "descricao": "API da Consulta de Veracidade de Certidão de Jacareí (SP) pela inscrição e o código de controle: confirma a certidão e diz se ela é negativa ou positiva.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Jacareí / Veracidade da Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-jaragua-do-sul-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "Validar certidão de Jaraguá do Sul (SC): código de controle",
@@ -3669,6 +4153,24 @@
       "consultas": [
         "Prefeitura / SC / Jaraguá do Sul / Validação de Certidão"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-julio-de-castilhos-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão do imóvel de Júlio de Castilhos (RS)",
+      "h1": "Certidão do imóvel de Júlio de Castilhos (RS): a certidão pelo cadastro",
+      "descricao": "API da Certidão Específica do Imóvel de Júlio de Castilhos (RS) pelo número do cadastro imobiliário, no mesmo formulário da certidão de contribuinte.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-julio-de-castilhos-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Júlio de Castilhos (RS)",
+      "h1": "Validar certidão de Júlio de Castilhos (RS): a cópia volta",
+      "descricao": "API da CND - Autenticidade de Júlio de Castilhos (RS): ano, número e código de autenticidade devolvem a cópia do PDF e a letra que indica negativa ou positiva.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-jundiai-certidao-ambiental",
@@ -3795,6 +4297,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-limeira-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Limeira (SP): número e chave",
+      "h1": "Validar certidão de Limeira (SP): número e chave",
+      "descricao": "API da Validação de Documentos Emitidos de Limeira (SP): número da certidão e chave devolvem o status, a data e a cópia do PDF quando a certidão está ativa.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-londrina-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "Validar certidão de Londrina (PR): número e código validador",
@@ -3813,6 +4324,64 @@
       "consultas": [
         "Prefeitura / PR / Maringá / Validação de Certidão"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-maua-certidao-cadastral",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão cadastral de Mauá (SP): ativa ou encerrada",
+      "h1": "Certidão cadastral de Mauá (SP): a certidão que descreve a inscrição",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-maua-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Mauá: setor e lote",
+      "h1": "Certidão negativa do imóvel de Mauá (SP): o imóvel em três números",
+      "descricao": "API da Certidão Negativa do Imóvel de Mauá (SP) por setor, quadra e lote: PDF com número e chancela, ou a recusa do portal, que não separa débito de inscrição inexistente.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Mauá / Certidão Negativa do Imóvel"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-maua-certidao-mobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão Negativa Mobiliário de Mauá (SP)",
+      "h1": "Certidão mobiliária de Mauá (SP): a certidão de uma atividade",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-maua-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Mauá (SP) pela chancela",
+      "h1": "Validar certidão de Mauá (SP): a chancela e o que ela não garante",
+      "descricao": "API da validação de certidões de Mauá (SP) pela chancela: confirmação da prefeitura, o PDF original e a situação lida nele, inclusive quando o documento não tem efeito de certidão.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Mauá / Validar Certidão"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-mogi-das-cruzes-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Mogi das Cruzes",
+      "h1": "Certidão negativa de imóvel de Mogi das Cruzes (SP): a certidão do imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-mogi-das-cruzes-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Mogi das Cruzes (SP) pela chave",
+      "h1": "Validar certidão de Mogi das Cruzes (SP): a chave devolve o PDF",
+      "descricao": "API da validação de autenticidade de documentos de Mogi das Cruzes (SP): a chave basta, e o portal reemite o PDF idêntico ao original, sem gastar número.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-montes-claros-certidao-de-imovel",
@@ -4080,6 +4649,44 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-nilopolis-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Nilópolis (RJ): veracidade",
+      "h1": "Validar certidão de Nilópolis (RJ): a veracidade",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-niteroi-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de débitos de Niterói (RJ)",
+      "h1": "Validar certidão de Niterói (RJ): número, código e nada mais",
+      "descricao": "API da autenticidade da Certidão de Débitos Municipais de Niterói (RJ) pelo número e o código: situação, validade, nome e endereço que a prefeitura registrou.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / RJ / Niterói / Autenticidade da Certidão"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-nova-lima-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa do imóvel de Nova Lima (MG)",
+      "h1": "Certidão negativa do imóvel de Nova Lima (MG): a CND do imóvel",
+      "descricao": "API da CND Imóvel de Nova Lima (MG) pelo número de inscrição do carnê do IPTU, só números; inscrição inexistente volta sem certidão.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-nova-lima-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Nova Lima (MG): autenticidade",
+      "h1": "Validar certidão de Nova Lima (MG): código e titular",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-ofac-sancoes",
       "tipo": "consulta por órgão",
       "titulo": "API OFAC: lista SDN de sanções dos EUA pelo nome da empresa",
@@ -4302,6 +4909,17 @@
       "consultas": [
         "Receita Federal / PGFN (CND Federal) - Lista Segunda Via",
         "Receita Federal / PGFN / Histórico de Certidões Federais"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-poa-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Poá (SP): número ou código",
+      "h1": "Validar certidão de Poá (SP): um caminho para cada certidão",
+      "descricao": "API da autenticidade das certidões de Poá (SP): pelo número/ano e o tipo, ou pelo código de autenticidade da certidão da Dívida Ativa. Volta a cópia original do PDF.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": [
+        "Prefeitura / SP / Poá / Autenticidade das Certidões"
       ]
     },
     {
@@ -4707,6 +5325,24 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-rio-claro-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Rio Claro (SP)",
+      "h1": "Certidão negativa de imóvel de Rio Claro (SP): a certidão do imóvel",
+      "descricao": "API da certidão negativa do imóvel de Rio Claro (SP) pelo código reduzido ou pela referência cadastral: todos os tributos do imóvel, na mesma tela da certidão de empresa.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-rio-claro-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Rio Claro (SP): código do rodapé",
+      "h1": "Validar certidão de Rio Claro (SP): o código do rodapé",
+      "descricao": "API da validação de certidão negativa/positiva de Rio Claro (SP) pelo código do rodapé, como 61429-185336-CND: autêntica ou não emitida pelo sistema.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-rio-de-janeiro-divida-ativa",
       "tipo": "consulta por órgão",
       "titulo": "API Certidão de Dívida Ativa do Rio de Janeiro (PGM)",
@@ -4813,6 +5449,24 @@
       "h1": "API Certidão de Valor Venal de Santana do Paraíso: o valor venal do imóvel",
       "descricao": "API da Certidão de Valor Venal de Santana do Paraíso (MG) pela inscrição do imóvel ou pelo documento do proprietário: o valor em número, com PDF e chave.",
       "atualizadoEm": "2026-11-06",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-santo-anastacio-debitos-em-aberto",
+      "tipo": "consulta por órgão",
+      "titulo": "Débitos em aberto em Santo Anastácio (SP) por CNPJ",
+      "h1": "Débitos em aberto em Santo Anastácio (SP): os débitos, parcela a parcela",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-santo-anastacio-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Santo Anastácio (SP)",
+      "h1": "Validar certidão de Santo Anastácio (SP): o código de controle",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
       "consultas": []
     },
     {
@@ -5508,6 +6162,33 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-serra-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de empresa da Serra (ES) por CCM",
+      "h1": "Certidão negativa de empresa da Serra (ES): a certidão de uma inscrição",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-serra-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel da Serra (ES)",
+      "h1": "Certidão negativa de imóvel da Serra (ES): a certidão de um imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-serra-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão da Serra (ES): chave ou identificação",
+      "h1": "Validar certidão da Serra (ES): o controle se confere no PDF",
+      "descricao": "API da Consulta de Certidão da Serra (ES): pela chave ou pela identificação e controle, a reimpressão do PDF sem gastar número e a conferência do controle no documento.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-simples-nacional",
       "tipo": "consulta por órgão",
       "titulo": "API Simples Nacional: optante e SIMEI pelo CNPJ",
@@ -5597,6 +6278,42 @@
       "consultas": [
         "Prefeitura / SP / Suzano / Certidão de Débito por Mobiliário"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-taboao-da-serra-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Taboão da Serra (SP)",
+      "h1": "Validar certidão de Taboão da Serra (SP): volta a cópia",
+      "descricao": "API da Autenticidade das Certidões de Taboão da Serra (SP): número e tipo da certidão, ou o código da certidão da Dívida Ativa, devolvem a cópia original.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-taubate-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão imobiliária de Taubaté (SP) pelo BC",
+      "h1": "Certidão imobiliária de Taubaté (SP): a certidão pelo Boletim Cadastral",
+      "descricao": "API da Certidão Imobiliária de Taubaté (SP) pelo Boletim Cadastral do imóvel: negativa em PDF com quadra e lote, válida por 180 dias.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-taubate-certidao-mobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão mobiliária de Taubaté (SP) por inscrição",
+      "h1": "Certidão mobiliária de Taubaté (SP): a certidão do cadastro econômico",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-taubate-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Taubaté (SP): veracidade",
+      "h1": "Validar certidão de Taubaté (SP): o número amarra",
+      "descricao": "API da Consulta de Veracidade de Taubaté (SP) pela inscrição e o código de controle, com o número da certidão para amarrar o código ao documento apresentado.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-tcu-certidao-consolidada",
@@ -6313,6 +7030,24 @@
         "Sanções internacionais / Reino Unido (UK Sanctions List)",
         "Sanções internacionais / Sanções da Rússia (investimento)"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-valinhos-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Valinhos (SP): mobiliário e ISSQN",
+      "h1": "Validar certidão de Valinhos (SP): as duas que andam juntas",
+      "descricao": "API da validação das duas certidões de Valinhos (SP): a mobiliária do Portal do Cidadão e a negativa do ISSQN, que só valem juntas; válida, vencida ou inválida.",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-vargem-grande-paulista-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Vargem Grande Paulista (SP)",
+      "h1": "Validar certidão de Vargem Grande Paulista (SP): código e titular juntos",
+      "descricao": "",
+      "atualizadoEm": "2026-12-02",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-tjmg-certidao-abaete",
@@ -14786,7 +15521,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1303+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1380+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -14858,7 +15593,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.303+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.380+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },

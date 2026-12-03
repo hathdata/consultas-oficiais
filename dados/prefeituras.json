@@ -2,10 +2,10 @@
   "fonte": "https://hathdata.com",
   "descricao": "Prefeituras atendidas, com a guia de cada cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-11-30",
-  "total": 125,
+  "geradoEm": "2026-12-02",
+  "total": 152,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
-  "producao": 81,
+  "producao": 111,
   "estados": 21,
   "prefeituras": [
     {
@@ -221,6 +221,68 @@
       "api": null,
       "atualizadoEm": null,
       "fontesOficiais": []
+    },
+    {
+      "cidade": "Atibaia",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Imóvel",
+        "Validação de Documentos"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-atibaia",
+      "api": "https://hathdata.com/api-cnd-atibaia",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura da Estância de Atibaia",
+          "url": "https://www.atibaia.sp.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Atibaia: página Certidões",
+          "url": "https://atibaia.sp.gov.br/certidoes-1"
+        },
+        {
+          "nome": "Carta de Serviços: Certidão Negativa de Débitos Municipais",
+          "url": "https://cartadeservicos.atibaia.sp.gov.br/externa/servicos/14"
+        },
+        {
+          "nome": "Carta de Serviços: Certidão de Débitos de Tributos Mobiliários",
+          "url": "https://cartadeservicos.atibaia.sp.gov.br/externa/servicos/508"
+        },
+        {
+          "nome": "Carta de Serviços: Levantamento de Débitos Municipais",
+          "url": "https://cartadeservicos.atibaia.sp.gov.br/externa/servicos/17"
+        },
+        {
+          "nome": "Carta de Serviços: Parcelamento de Débitos (Empresas)",
+          "url": "https://cartadeservicos.atibaia.sp.gov.br/externa/servicos/525"
+        },
+        {
+          "nome": "Imprensa Oficial Eletrônica da Estância de Atibaia",
+          "url": "https://prefeitura.atibaia.sp.gov.br/imprensa/"
+        },
+        {
+          "nome": "Imprensa Oficial nº 2931 (Parecer Referencial nº 02/2026)",
+          "url": "https://prefeitura.atibaia.sp.gov.br/imprensa/pdf/2026/2931_f49a6609bbf125c2a3110b2f357cdf34.pdf"
+        },
+        {
+          "nome": "Imprensa Oficial nº 2962 (notificações com base nos arts. 192, 260 e 261 do CTM)",
+          "url": "https://prefeitura.atibaia.sp.gov.br/imprensa/pdf/2026/2962_8d90f32283e119be8f2c8de71dc4600b.pdf"
+        },
+        {
+          "nome": "Prefeitura de Atibaia: Pareceres Referenciais",
+          "url": "https://atibaia.sp.gov.br/legislacao/pareceres-referenciais"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Carta de Serviços: Reparcelamento de Débitos (Empresas)",
+          "url": "https://cartadeservicos.atibaia.sp.gov.br/externa/servicos/526"
+        }
+      ]
     },
     {
       "cidade": "Balneário Camboriú",
@@ -457,6 +519,81 @@
       ]
     },
     {
+      "cidade": "Bertioga",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Contribuinte",
+        "Certidão Negativa de Empresa",
+        "Validar Autenticidade"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-bertioga",
+      "api": "https://hathdata.com/api-cnd-bertioga",
+      "atualizadoEm": "2026-11-29",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Bertioga: site oficial",
+          "url": "https://www.bertioga.sp.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Bertioga: Serviços Online",
+          "url": "https://www.bertioga.sp.gov.br/servicos-online"
+        },
+        {
+          "nome": "Carta de Serviços de Bertioga",
+          "url": "https://cartadeservicos.bertioga.sp.gov.br/carta/"
+        },
+        {
+          "nome": "Carta: Certidão Negativa de Débitos Mobiliária",
+          "url": "https://cartadeservicos.bertioga.sp.gov.br/carta/texto_assunto.php?assunto=148"
+        },
+        {
+          "nome": "Carta: Certidão Negativa de Débitos Imobiliários",
+          "url": "https://cartadeservicos.bertioga.sp.gov.br/carta/texto_assunto.php?assunto=12"
+        },
+        {
+          "nome": "Carta: Positiva com Efeito Negativo de Débitos Imobiliários",
+          "url": "https://cartadeservicos.bertioga.sp.gov.br/carta/texto_assunto.php?assunto=15"
+        },
+        {
+          "nome": "Carta: certidões no Posto de Atendimento",
+          "url": "https://cartadeservicos.bertioga.sp.gov.br/carta/texto_assunto.php?assunto=101"
+        },
+        {
+          "nome": "Carta: parcelamento de débitos em dívida ativa",
+          "url": "https://cartadeservicos.bertioga.sp.gov.br/carta/texto_assunto.php?assunto=128"
+        },
+        {
+          "nome": "Lei Complementar nº 185/2023 (Código Tributário), Câmara de Bertioga",
+          "url": "https://sapl.bertioga.sp.leg.br/norma/6786"
+        },
+        {
+          "nome": "Lei Complementar nº 185/2023 no site da Prefeitura",
+          "url": "https://www.bertioga.sp.gov.br/wp/wp-content/uploads/2023/10/LEI-COMPLEMENTAR-N.-185-DE-11-DE-OUTUBRO-DE-2023.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 193/2024",
+          "url": "https://sapl.bertioga.sp.leg.br/norma/6953"
+        },
+        {
+          "nome": "Decreto nº 4.882/2025 (dívida ativa)",
+          "url": "https://sapl.bertioga.sp.leg.br/norma/7453"
+        },
+        {
+          "nome": "Lei nº 1.204/2015 (protesto)",
+          "url": "https://sapl.bertioga.sp.leg.br/norma/4033"
+        },
+        {
+          "nome": "Decreto nº 4.818/2025 (compensação e restituição)",
+          "url": "https://sapl.bertioga.sp.leg.br/norma/7367"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
       "cidade": "Betim",
       "uf": "MG",
       "situacao": "em produção",
@@ -597,6 +734,98 @@
       ]
     },
     {
+      "cidade": "Caieiras",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Tributos Mobiliários",
+        "Certidão Negativa de Débitos Imobiliário",
+        "Autenticidade das Certidões"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-caieiras",
+      "api": "https://hathdata.com/api-cnd-caieiras",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Caieiras: Certidão Negativa Mobiliário",
+          "url": "https://www.caieiras.sp.gov.br/?id=servicos-empresa&pag=certidao-negativa-mobiliario"
+        },
+        {
+          "nome": "Prefeitura de Caieiras: Certidão Negativa Imobiliário",
+          "url": "https://www.caieiras.sp.gov.br/?id=servicos-empresa&pag=certidao-negativa"
+        },
+        {
+          "nome": "Prefeitura de Caieiras: Certidão de Valor Venal",
+          "url": "https://www.caieiras.sp.gov.br/?id=servicos-empresa&pag=certidao-valor-venal"
+        },
+        {
+          "nome": "Prefeitura de Caieiras: Veracidade das Certidões",
+          "url": "https://www.caieiras.sp.gov.br/?id=servicos-empresa&pag=veracidade-das-certidoes"
+        },
+        {
+          "nome": "Prefeitura de Caieiras: Dívida Ativa",
+          "url": "https://www.caieiras.sp.gov.br/?id=servicos-empresa&pag=divida-ativa"
+        },
+        {
+          "nome": "Prefeitura de Caieiras: ITBI",
+          "url": "https://www.caieiras.sp.gov.br/?id=secretaria-interna-conteudo&pag=itbi"
+        },
+        {
+          "nome": "Carta de Serviços 2026",
+          "url": "https://www.caieiras.sp.gov.br/ouvidoria/download/CARTA_DE_SERVICOS.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 4.976/2017 (ISS)",
+          "url": "https://www.caieiras.sp.gov.br/servicos/empresa/img/leicomplementar4976.pdf"
+        },
+        {
+          "nome": "Decreto nº 6.533/2010 (NFS-e)",
+          "url": "https://www.caieiras.sp.gov.br/servicos/empresa/img/Decreto_6533_-_Nota_Fiscal_Eletronica.pdf"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Lei nº 14.133/2021",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        },
+        {
+          "nome": "Secretaria da Fazenda de SP: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "TJSP: e-SAJ",
+          "url": "https://esaj.tjsp.jus.br/esaj/portal.do?servico=190090"
+        }
+      ]
+    },
+    {
+      "cidade": "Cambuí",
+      "uf": "MG",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Autenticidade de Documentos"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-cambui",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "Campinas",
       "uf": "SP",
       "situacao": "em produção",
@@ -679,6 +908,92 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Canaã dos Carajás",
+      "uf": "PA",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Autenticidade de Documentos"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-canaa-dos-carajas",
+      "api": "https://hathdata.com/api-cnd-canaa-dos-carajas",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Canaã dos Carajás",
+          "url": "https://www.canaadoscarajas.pa.gov.br/novo/"
+        },
+        {
+          "nome": "Portal de Serviços SIA (tributos)",
+          "url": "https://tributario.canaadoscarajas.pa.gov.br:8080/servicosweb/home.jsf"
+        },
+        {
+          "nome": "Credenciamento de usuário (SIA)",
+          "url": "https://tributario.canaadoscarajas.pa.gov.br:8080/servicosweb/paginas/public/diversos/formCredenciamento.jsf"
+        },
+        {
+          "nome": "ITBI (SIA)",
+          "url": "https://tributario.canaadoscarajas.pa.gov.br:8080/servicosweb/paginas/itbi/formItbi.jsf"
+        },
+        {
+          "nome": "ISSWeb, nota fiscal de serviço e legislação",
+          "url": "https://tributario.canaadoscarajas.pa.gov.br:8080/issweb/home.jsf"
+        },
+        {
+          "nome": "Autenticidade NFS-e (ISSWeb)",
+          "url": "https://tributario.canaadoscarajas.pa.gov.br:8080/issweb/paginas/public/consulta/autenticidade"
+        },
+        {
+          "nome": "Código Tributário Municipal, Lei nº 890/2019 (PDF)",
+          "url": "https://tributario.canaadoscarajas.pa.gov.br:8080/issweb/temp/Codigo%20Tributario%20Municipal%20890-2020.pdf"
+        },
+        {
+          "nome": "Lei nº 623/2013, Código anterior (Câmara Municipal)",
+          "url": "https://sapl.canaadoscarajas.pa.leg.br/norma/73"
+        },
+        {
+          "nome": "Sistema de normas da Câmara Municipal",
+          "url": "https://sapl.canaadoscarajas.pa.leg.br/"
+        },
+        {
+          "nome": "Secretaria Municipal de Finanças",
+          "url": "https://www.canaadoscarajas.pa.gov.br/novo/financas/"
+        },
+        {
+          "nome": "IPTU 2026 e REFIS (notícia oficial, 15/09/2026)",
+          "url": "https://www.canaadoscarajas.pa.gov.br/novo/prazo-para-o-pagamento-do-iptu-termina-em-30-de-setembro-em-canaa-dos-carajas/"
+        },
+        {
+          "nome": "Sistema de notas e certidões negativas ativo (notícia oficial)",
+          "url": "https://www.canaadoscarajas.pa.gov.br/novo/sistema-para-emissao-de-nota-fiscal-e-certidao-negativa-esta-ativo/"
+        },
+        {
+          "nome": "Adesão ao padrão nacional da NFS-e (notícia oficial)",
+          "url": "https://www.canaadoscarajas.pa.gov.br/novo/canaa-adere-ao-padrao-nacional-da-nfs-e-mudanca-comeca-em-1-de-janeiro/"
+        },
+        {
+          "nome": "Edital Canaã Cidade Junina 2025 (notícia oficial)",
+          "url": "https://www.canaadoscarajas.pa.gov.br/novo/prefeitura-lanca-edital-para-expositores-do-canaa-cidade-junina/"
+        },
+        {
+          "nome": "Emissor Nacional da NFS-e",
+          "url": "https://www.nfse.gov.br/EmissorNacional"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Certidões da Receita Federal",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Regularidade do FGTS (Caixa)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        }
+      ]
+    },
+    {
       "cidade": "Canela",
       "uf": "RS",
       "situacao": "sob demanda",
@@ -687,6 +1002,71 @@
       ],
       "guia": null,
       "api": null,
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
+      "cidade": "Caraguatatuba",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Devedor",
+        "Certidão Imobiliária",
+        "Certidão Mobiliária"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-caraguatatuba",
+      "api": "https://hathdata.com/api-cnd-caraguatatuba",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Caraguatatuba: Serviços Online",
+          "url": "https://www.caraguatatuba.sp.gov.br/pmc/servicos/servicos-ao-cidadao/consultas/"
+        },
+        {
+          "nome": "Carta de Serviços: Certidão Negativa de Empresa",
+          "url": "https://www.caraguatatuba.sp.gov.br/pmc/2025/05/certidao-negativa-de-empresa/"
+        },
+        {
+          "nome": "Lei Complementar nº 134/2025 (Diário Oficial nº 1552)",
+          "url": "https://caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/04/Edital_1552.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 152/2026 (Diário Oficial de 19/05/2026)",
+          "url": "https://diariooficial.caraguatatuba.sp.gov.br/public/consulta/diario/pdf/262"
+        },
+        {
+          "nome": "Decreto nº 2.578/2026 (Diário Oficial de 31/08/2026)",
+          "url": "https://diariooficial.caraguatatuba.sp.gov.br/public/consulta/diario/pdf/352"
+        },
+        {
+          "nome": "Lei Complementar nº 158/2026 (Diário Oficial de 05/11/2026)",
+          "url": "https://diariooficial.caraguatatuba.sp.gov.br/public/consulta/diario/pdf/402"
+        },
+        {
+          "nome": "Nota da Prefeitura sobre o Refis 2026",
+          "url": "https://www.caraguatatuba.sp.gov.br/pmc/2026/11/beneficio-do-refis-da-prefeitura-de-caraguatatuba-e-prorrogado-ate-dia-15-de-dezembro-em-carater-extraordinario/"
+        },
+        {
+          "nome": "Lei Complementar nº 84/2021",
+          "url": "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2021/12/LEI-COMPLEMENTAR-84-2021.pdf"
+        },
+        {
+          "nome": "Código Tributário Nacional (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
+      "cidade": "Carapicuíba",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos Mobiliários",
+        "Certidão Negativa de Débitos Imobiliários",
+        "Confirmação de Documento"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-carapicuiba",
       "atualizadoEm": null,
       "fontesOficiais": []
     },
@@ -1157,6 +1537,28 @@
       ]
     },
     {
+      "cidade": "Diadema",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos Contribuinte Geral",
+        "Autenticação de Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-diadema",
+      "api": "https://hathdata.com/api-cnd-diadema",
+      "atualizadoEm": "2026-11-18",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Diadema: Certidões (Finanças)",
+          "url": "https://portal.diadema.sp.gov.br/financas/financas-certidoes/"
+        },
+        {
+          "nome": "Prefeitura de Diadema: Certidão Negativa, Positiva ou Positiva com Efeito Negativa",
+          "url": "https://portal.diadema.sp.gov.br/certidao-negativa-mobiliaria-e-imobiliaria-de-debitos/"
+        }
+      ]
+    },
+    {
       "cidade": "Divinópolis",
       "uf": "MG",
       "situacao": "em produção",
@@ -1238,6 +1640,85 @@
         {
           "nome": "Prefeitura de Feira de Santana, Secretaria Municipal da Fazenda: serviços online",
           "url": "https://www.sefaz.feiradesantana.ba.gov.br/"
+        }
+      ]
+    },
+    {
+      "cidade": "Ferraz de Vasconcelos",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa do Mobiliário",
+        "Certidão Negativa do Imobiliário",
+        "Autenticidade das Certidões"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-ferraz-de-vasconcelos",
+      "api": "https://hathdata.com/api-cnd-ferraz-de-vasconcelos",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Ferraz de Vasconcelos: Portal do Cidadão",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/portal-do-cidadao/"
+        },
+        {
+          "nome": "Código Tributário Municipal: página de instituição e alterações",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/codigo-tributario-municipal-instituicao-alteracao-e-regulamentacao/"
+        },
+        {
+          "nome": "Lei Complementar nº 320/2017 (Código Tributário Municipal)",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/wp-content/uploads/2025/01/Lei-Complementar-320-2017-Codigo-Tributario-Municipal.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 330/2018 (parcelamento de débitos)",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/wp-content/uploads/2025/01/Lei-Complementar-330-2018-Institui-normas-para-parcelamento-de-debitos-e-revoga-os-Artigos-da-LC-320-2017.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 358/2021 (altera a LC 330/2018)",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/wp-content/uploads/2025/01/Lei-Complementar-358-2021-Alteracao-dispositivos-da-LC-330-2018-que-institui-normas-para-parcelamento-de-debitos.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 337/2018 (altera o Código Tributário)",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/wp-content/uploads/2025/01/Lei-Complementar-337-2018-Altera-dispositivos-da-LC-320-2017-CTM.pdf"
+        },
+        {
+          "nome": "Decreto nº 6.292/2020 (alvará de funcionamento definitivo)",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/wp-content/uploads/2020/12/Decreto-6292-2020-Altera%C3%A7%C3%A3o-da-Denomina%C3%A7%C3%A3o-Certid%C3%A3o-Positiva-de-Cadastro-para-alvar%C3%A1-de-funcionamento-definitivo-constante-no-Decreto-6268-2020.pdf"
+        },
+        {
+          "nome": "Notícia oficial: adesão ao REFIS 2026",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/fazenda/ferraz-abre-adesao-ao-refis-2026-com-descontos-de-ate-100/"
+        },
+        {
+          "nome": "Notícia oficial: condições do REFIS 2026",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/fazenda/ferraz-capacita-servidores-para-atendimento-aos-contribuintes-no-refis-2026/"
+        },
+        {
+          "nome": "Notícia oficial: lançamento do Simplifica Ferraz",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/gabinete/prefeitura-lanca-plataforma-simplifica-ferraz/"
+        },
+        {
+          "nome": "Notícia oficial: lançamento do Portal do Cidadão (2017)",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/administracao/ferraz-disponibiliza-portal-do-cidadao/"
+        },
+        {
+          "nome": "Empresa Fácil",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/empresa-facil/"
+        },
+        {
+          "nome": "Boletim Oficial do Município",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/home/boletins-oficiais/"
+        },
+        {
+          "nome": "Secretaria de Fazenda",
+          "url": "https://ferrazdevasconcelos.sp.gov.br/web/secretarias/secretaria-de-fazenda/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Lei nº 14.133/2021 (licitações)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
         }
       ]
     },
@@ -1622,12 +2103,13 @@
     {
       "cidade": "Hortolândia",
       "uf": "SP",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "Certidão Negativa de Débitos",
+        "Validação de Certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-hortolandia",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-hortolandia",
       "atualizadoEm": "2026-11-22",
       "fontesOficiais": [
         {
@@ -1689,6 +2171,93 @@
       ]
     },
     {
+      "cidade": "Ibiúna",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de ISS",
+        "Certidão Negativa de IPTU",
+        "Autenticidade"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-ibiuna",
+      "api": "https://hathdata.com/api-cnd-ibiuna",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura da Estância Turística de Ibiúna",
+          "url": "https://ibiuna.sp.gov.br/"
+        },
+        {
+          "nome": "Portal Cidadão: Tributos e Certidões",
+          "url": "https://portalcidadao.ibiuna.sp.gov.br/"
+        },
+        {
+          "nome": "Secretaria da Fazenda (contatos e serviços)",
+          "url": "https://ibiuna.sp.gov.br/secretarias/fazenda/"
+        },
+        {
+          "nome": "Lei nº 19/1970: Sistema Tributário do Município (SAPL da Câmara)",
+          "url": "https://sapl.ibiuna.sp.leg.br/norma/2737"
+        },
+        {
+          "nome": "Lei nº 19/1970: texto original em PDF",
+          "url": "https://sapl.ibiuna.sp.leg.br/media/sapl/public/normajuridica/1970/2737/codigo_tributario_lei_19_de_1970.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 260/2026: PRCF",
+          "url": "https://sapl.ibiuna.sp.leg.br/norma/3447"
+        },
+        {
+          "nome": "Lei Complementar nº 1/2003: ISSQN",
+          "url": "https://sapl.ibiuna.sp.leg.br/norma/1660"
+        },
+        {
+          "nome": "Lei nº 2.007/2015: convênio com a União (Simples Nacional)",
+          "url": "https://sapl.ibiuna.sp.leg.br/norma/1528"
+        },
+        {
+          "nome": "Câmara Municipal de Ibiúna",
+          "url": "https://ibiuna.sp.leg.br/"
+        },
+        {
+          "nome": "Carta de Serviços ao Usuário",
+          "url": "https://ibiuna.sp.gov.br/download/carta-de-servicos/"
+        },
+        {
+          "nome": "Imprensa Oficial do Município",
+          "url": "https://ibiuna.sp.gov.br/diario-oficial/"
+        },
+        {
+          "nome": "Alerta da Prefeitura sobre boletos falsos de IPTU (2021)",
+          "url": "https://ibiuna.sp.gov.br/golpistas-estao-enviando-boletos-de-iptu-falsificados-em-ibiuna/"
+        },
+        {
+          "nome": "Código Tributário Nacional (arts. 205 e 206)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Receita Federal: certidão de débitos",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/#/home/cnpj"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "PGFN: Regularize",
+          "url": "https://www.regularize.pgfn.gov.br/"
+        },
+        {
+          "nome": "Portal do Simples Nacional",
+          "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/"
+        }
+      ]
+    },
+    {
       "cidade": "Igarassu",
       "uf": "PE",
       "situacao": "em produção",
@@ -1730,13 +2299,14 @@
     {
       "cidade": "Indaiatuba",
       "uf": "SP",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
         "Certidão de Valor Venal",
-        "Certidão Negativa de Débitos"
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos Imobiliário"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-indaiatuba",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-indaiatuba",
       "atualizadoEm": "2026-11-21",
       "fontesOficiais": [
         {
@@ -1852,6 +2422,80 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Itaguaí",
+      "uf": "RJ",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa por CNPJ",
+        "Verificação de Autenticidade"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-itaguai",
+      "api": "https://hathdata.com/api-cnd-itaguai",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Câmara de Itaguaí: Lei nº 2.032/1998 (Código Tributário)",
+          "url": "https://sapl.itaguai.rj.leg.br/norma/2654"
+        },
+        {
+          "nome": "Prefeitura de Itaguaí: Código Tributário digitalizado",
+          "url": "https://novoportal.itaguai.rj.gov.br/compendio/legislacao-tributaria-municipal/lei-2-032-de-29-de-dezembro-de-1998.pdf"
+        },
+        {
+          "nome": "Prefeitura de Itaguaí: Compêndio da Legislação Tributária",
+          "url": "https://novoportal.itaguai.rj.gov.br/compendio/legislacao-tributaria"
+        },
+        {
+          "nome": "Câmara de Itaguaí: Lei nº 3.734/2019 (certidões eletrônicas)",
+          "url": "https://sapl.itaguai.rj.leg.br/norma/1476"
+        },
+        {
+          "nome": "Câmara de Itaguaí: Lei nº 4.394/2026 (Refis)",
+          "url": "https://sapl.itaguai.rj.leg.br/norma/4506"
+        },
+        {
+          "nome": "Câmara de Itaguaí: Lei nº 3.561/2017 (protesto da Dívida Ativa)",
+          "url": "https://sapl.itaguai.rj.leg.br/norma/1723"
+        },
+        {
+          "nome": "Prefeitura de Itaguaí: notícia do Refis 2026",
+          "url": "https://novoportal.itaguai.rj.gov.br/noticias/novo-refis-2026-concede-ate-99-de-desconto-contribuinte-pode-aderir-pela-internet"
+        },
+        {
+          "nome": "SIARMNET: Verificação de Autenticidade",
+          "url": "https://siarm.itaguai.rj.gov.br/siarm/verificacao-documento/pessoa"
+        },
+        {
+          "nome": "SIARMNET: acesso ao Portal do Contribuinte",
+          "url": "https://siarm.itaguai.rj.gov.br/acesso/seguranca/login"
+        },
+        {
+          "nome": "SIARMNET: serviços da empresa",
+          "url": "https://siarm.itaguai.rj.gov.br/siarm/informacoes/3"
+        },
+        {
+          "nome": "SIARMNET: serviços do imóvel",
+          "url": "https://siarm.itaguai.rj.gov.br/siarm/informacoes/2"
+        },
+        {
+          "nome": "Prefeitura de Itaguaí: Carta de Serviços da Fazenda",
+          "url": "https://novoportal.itaguai.rj.gov.br/carta-de-servicos/fazenda"
+        },
+        {
+          "nome": "Prefeitura de Itaguaí: Carta de Serviços da Dívida Ativa",
+          "url": "https://novoportal.itaguai.rj.gov.br/carta-de-servicos/fazenda/divida-ativa.pdf"
+        },
+        {
+          "nome": "Prefeitura de Itaguaí: Carta de Serviços do ITBI",
+          "url": "https://novoportal.itaguai.rj.gov.br/carta-de-servicos/fazenda/itbi.pdf"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        }
+      ]
+    },
+    {
       "cidade": "Itaguara",
       "uf": "MG",
       "situacao": "sob demanda",
@@ -1959,6 +2603,85 @@
         {
           "nome": "Prefeitura de Itapema: atendimento via WhatsApp para consulta de débitos (2025)",
           "url": "https://www.itapema.sc.gov.br/noticia/prefeitura-de-itapema-lanca-atendimento-via-whatsapp-para-consultas-de-debitos-municipais/"
+        }
+      ]
+    },
+    {
+      "cidade": "Itapevi",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa da Empresa",
+        "Certidão Negativa de Imóvel",
+        "Consultar Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-itapevi",
+      "api": "https://hathdata.com/api-cnd-itapevi",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Itapevi: Secretaria de Fazenda e Patrimônio",
+          "url": "https://itapevi.sp.gov.br/secretaria-da-fazenda-e-patrimonio-2-2/"
+        },
+        {
+          "nome": "Prefeitura de Itapevi: Resolve Fácil",
+          "url": "https://itapevi.sp.gov.br/resolve-facil/"
+        },
+        {
+          "nome": "Prefeitura de Itapevi: Carta de Serviços",
+          "url": "https://itapevi.sp.gov.br/carta-de-servicos/"
+        },
+        {
+          "nome": "Lei Complementar nº 34/2005, texto original (Código Tributário Municipal)",
+          "url": "https://itapevi.sp.gov.br/wp-content/uploads/2019/02/lei_complementar_34-2005.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 34/2005, versão consolidada até 2015",
+          "url": "http://itapevi.sp.gov.br/wp-content/uploads/2019/04/lei-complementar-n34-de-23-de-dezembro-de-2005.pdf"
+        },
+        {
+          "nome": "Prefeitura de Itapevi: Leis Complementares de 1994 a 2026",
+          "url": "https://itapevi.sp.gov.br/leis-complementares-1994-2026/"
+        },
+        {
+          "nome": "Lei Complementar nº 126/2020 (altera o art. 408, parcelamento)",
+          "url": "https://itapevi.sp.gov.br/wp-content/uploads/2020/08/lei-complementar-126-de-2020-alteracao-art-408-do-ctm-prazo-de-inadimplencia-de-parcelamentos-ctm.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 223/2025 (altera o Código Tributário)",
+          "url": "https://itapevi.sp.gov.br/wp-content/uploads/2026/05/lei-complementar-223-de-2025-codigo-tributario.doc"
+        },
+        {
+          "nome": "Lei Complementar nº 214/2025 (REFIS 2025)",
+          "url": "https://itapevi.sp.gov.br/wp-content/uploads/2025/06/lei-complementar-214-de-2025-refis-2025.docx"
+        },
+        {
+          "nome": "Boletim de Inscrição, Alteração e Baixa Cadastral Mobiliária (BIA-CAMOB)",
+          "url": "http://itapevi.sp.gov.br/wp-content/uploads/2019/02/boletim-de-inscrio-de-alterao-e-de-baixa-cadastral-mobiliria-bia-camob.pdf"
+        },
+        {
+          "nome": "Diário Oficial de Itapevi",
+          "url": "https://itapevi.sp.gov.br/diario-oficial/"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        },
+        {
+          "nome": "Secretaria da Fazenda de São Paulo: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
         }
       ]
     },
@@ -2149,6 +2872,136 @@
         {
           "nome": "TJGO: certidão negativa e positiva pública",
           "url": "https://projudi.tjgo.jus.br/CertidaoNegativaPositivaPublica"
+        }
+      ]
+    },
+    {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos Mobiliários",
+        "Veracidade da Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-jacarei",
+      "api": "https://hathdata.com/api-cnd-jacarei",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Jacareí: Emissão da Certidão de Débitos de Tributos (Siap e-GOV)",
+          "url": "https://egov.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/baw/certidao.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Consultar Veracidade da Certidão",
+          "url": "https://egov.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/baw/veracidade_certidao.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Carta de Serviços, certidão negativa, positiva e positiva com efeito negativa",
+          "url": "https://www.jacarei.sp.gov.br/servico/certidao-negativa-positiva-e-positiva-com-efeito-negativa/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Carta de Serviços",
+          "url": "https://www.jacarei.sp.gov.br/servico/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Emissão de demonstrativo de débito",
+          "url": "https://www.jacarei.sp.gov.br/servico/emissao-de-demonstrativo-de-debito/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Débitos Anteriores (dívida ativa e cobrança amigável)",
+          "url": "https://siap.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/geda/geda_consulta.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: anistia de juros e multas 2026",
+          "url": "https://www.jacarei.sp.gov.br/prefeitura-de-jacarei-oferece-anistia-de-100-em-juros-e-multas-e-parcelamento-de-ate-24-vezes-para-contribuintes-regularizarem-dividas-com-o-municipio/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: adesão on-line à anistia",
+          "url": "https://siap.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/geda/geda_parcelamento.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Emissão de Boletos",
+          "url": "https://www.jacarei.sp.gov.br/emissao-de-boletos/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: segunda via de IPTU, ISS e taxas",
+          "url": "https://egov.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/2via/index.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: parcelamento de débitos não inscritos em dívida ativa",
+          "url": "https://www.jacarei.sp.gov.br/servico/parcelamento-de-debitos-nao-inscritos-em-divida-ativa/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: baixa de débitos inscritos indevidamente",
+          "url": "https://www.jacarei.sp.gov.br/servico/cancelamentos-de-debitos-inscritos-indevidamente-em-divida-ativa-substituido-para-baixa-de-debitos/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: remissão de débitos",
+          "url": "https://www.jacarei.sp.gov.br/servico/remissao-de-debitos/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Certidão de Valor Venal",
+          "url": "https://siap.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/baw/certidaoValorVenal.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Certidão de Cadastro / Tempo de Serviço",
+          "url": "https://egov.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/baw/certidaoTempoServico.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Ficha de Dados Cadastrais mobiliários",
+          "url": "https://egov.jacarei.sp.gov.br/pmjacarei/websis/siapegov/arrecadacao/iss/issqn_consulta_mobiliario.php"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Certidão de não cadastro mobiliário",
+          "url": "https://www.jacarei.sp.gov.br/servico/certidao-de-nao-cadastro-mobiliario/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Declaração de alvará de funcionamento",
+          "url": "https://www.jacarei.sp.gov.br/servico/declaracao-de-alvara-de-funcionamento/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Guia de ITBI",
+          "url": "https://www.jacarei.sp.gov.br/servico/emissao-de-guia-itbi-imposto-de-transmissao-de-bens-imoveis/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: ISSQN e ISS Online",
+          "url": "https://www.jacarei.sp.gov.br/issqn/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Domicílio Tributário Eletrônico",
+          "url": "https://www.jacarei.sp.gov.br/domicilio-tributario-eletronico/"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Manual do DTE para cidadãos e empresas",
+          "url": "https://www.jacarei.sp.gov.br/wp-content/uploads/2025/12/Manual-DTE-para-Cidadaos-e-Empresas-v1.pdf"
+        },
+        {
+          "nome": "Prefeitura de Jacareí: Secretaria de Finanças",
+          "url": "https://www.jacarei.sp.gov.br/a-prefeitura/secretarias/secretaria-de-financas/"
+        },
+        {
+          "nome": "Câmara Municipal de Jacareí",
+          "url": "https://www.jacarei.sp.leg.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Sefaz-SP: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
         }
       ]
     },
@@ -2382,6 +3235,20 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Júlio de Castilhos",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Situação Fiscal",
+        "Certidão Específica do Imóvel",
+        "CND - Autenticidade"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-julio-de-castilhos",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "Jundiaí",
       "uf": "SP",
       "situacao": "em produção",
@@ -2490,6 +3357,36 @@
       "api": null,
       "atualizadoEm": null,
       "fontesOficiais": []
+    },
+    {
+      "cidade": "Limeira",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos Mobiliários",
+        "Validação de Documentos Emitidos"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-limeira",
+      "api": "https://hathdata.com/api-cnd-limeira",
+      "atualizadoEm": "2026-11-19",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Limeira: Certidão On-line",
+          "url": "https://serv42.limeira.sp.gov.br/CertidaoOnline/inicio/"
+        },
+        {
+          "nome": "Prefeitura de Limeira: acesso digital aos tributos mobiliários",
+          "url": "https://www.limeira.sp.gov.br/imprensa/noticias/fazenda/prefeitura-de-limeira-orienta-contribuintes-sobre-acesso-digital-aos-tributos-mobiliarios"
+        },
+        {
+          "nome": "Prefeitura de Limeira: e-mail atualizado no cadastro mobiliário",
+          "url": "https://www.limeira.sp.gov.br/imprensa/noticias/fazenda/mobiliario-2026-prefeitura-de-limeira-reforca-importancia-do-e-mail-atualizado"
+        },
+        {
+          "nome": "Prefeitura de Limeira: Refis 2026",
+          "url": "https://www.limeira.sp.gov.br/imprensa/noticias/fazenda/prefeitura-de-limeira-lanca-refis-2026-com-parcelamentos-em-ate-27-vezes-veja-como-aderir"
+        }
+      ]
     },
     {
       "cidade": "Londrina",
@@ -2686,15 +3583,51 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Mauá",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa Débito Geral",
+        "Certidão Negativa Mobiliário",
+        "Certidão Negativa do Imóvel"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-maua",
+      "api": "https://hathdata.com/api-cnd-maua",
+      "atualizadoEm": "2026-11-19",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Mauá: Certidão Negativa de Débito Geral / Contribuinte",
+          "url": "https://www.maua.sp.gov.br/Servicos/Detalhes/138"
+        },
+        {
+          "nome": "Prefeitura de Mauá: Certidão Negativa de Débitos da Atividade",
+          "url": "https://www.maua.sp.gov.br/Servicos/Detalhes/7"
+        },
+        {
+          "nome": "Prefeitura de Mauá: Certidão Cadastral Mobiliária",
+          "url": "https://www.maua.sp.gov.br/Servicos/Detalhes/6"
+        },
+        {
+          "nome": "Prefeitura de Mauá: Validação de Documentos e Certidões",
+          "url": "https://www.maua.sp.gov.br/Servicos/Detalhes/20"
+        },
+        {
+          "nome": "Prefeitura de Mauá: Baixa de tributos mobiliários",
+          "url": "https://www.maua.sp.gov.br/Servicos/Detalhes/86"
+        }
+      ]
+    },
+    {
       "cidade": "Mogi das Cruzes",
       "uf": "SP",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos",
-        "CPOM"
+        "Certidão Negativa de Empresa",
+        "Certidão Negativa de Imóvel",
+        "Validar Autenticidade"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-mogi-das-cruzes",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-mogi-das-cruzes",
       "atualizadoEm": "2026-11-18",
       "fontesOficiais": [
         {
@@ -2883,6 +3816,209 @@
       "api": null,
       "atualizadoEm": null,
       "fontesOficiais": []
+    },
+    {
+      "cidade": "Nilópolis",
+      "uf": "RJ",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos Imobiliária",
+        "Veracidade da Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-nilopolis",
+      "api": "https://hathdata.com/api-cnd-nilopolis",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Nilópolis: site oficial",
+          "url": "https://nilopolis.rj.gov.br/"
+        },
+        {
+          "nome": "Secretaria Municipal de Fazenda: legislação tributária",
+          "url": "https://nilopolis.rj.gov.br/secretarias/fazenda/"
+        },
+        {
+          "nome": "Perguntas Frequentes da Fazenda",
+          "url": "https://nilopolis.rj.gov.br/perguntas-frequentes-fazenda/"
+        },
+        {
+          "nome": "Código Tributário do Município (LC nº 63/2004), texto compilado",
+          "url": "https://nilopolis.rj.gov.br/wp-content/uploads/2023/05/LEI-COMPLEMENTAR-No-63-DE-21-DE-DEZEMBRO-DE-2004-..pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 135/2017",
+          "url": "https://nilopolis.rj.gov.br/wp-content/uploads/2022/05/LEI-COMPLEMENTAR-No-135-DE-21-DE-SETEMBRO-DE-2017.pdf"
+        },
+        {
+          "nome": "Refis Nilopolitano Legal",
+          "url": "https://nilopolis.rj.gov.br/refis/"
+        },
+        {
+          "nome": "Lei Ordinária nº 7.063/2026 (Nilopolitano Legal)",
+          "url": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/06/L.O.-no-7.063-2026-Nilopolitano-Legal.pdf"
+        },
+        {
+          "nome": "Prefeitura de Nilópolis prorroga o Refis 2026",
+          "url": "https://nilopolis.rj.gov.br/prefeitura-de-nilopolis-prorroga-o-refis-2026/"
+        },
+        {
+          "nome": "Código Tributário Nacional, arts. 205 a 208",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Lei nº 14.133/2021, art. 68",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Sefaz-RJ: certidões de regularidade fiscal",
+          "url": "https://portal.fazenda.rj.gov.br/certidoes-de-regularidade-fiscal/emissao-e-autenticidade/"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        }
+      ]
+    },
+    {
+      "cidade": "Niterói",
+      "uf": "RJ",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos Municipais",
+        "Autenticidade da Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-niteroi",
+      "api": "https://hathdata.com/api-cnd-niteroi",
+      "atualizadoEm": "2026-11-10",
+      "fontesOficiais": [
+        {
+          "nome": "SMF Niterói: Emissão de Certidões de Débitos Municipais",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/certidao/"
+        },
+        {
+          "nome": "SMF Niterói: Verificação da Autenticidade de Certidão de Débitos Municipais",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/certidao/autenticidade.php"
+        },
+        {
+          "nome": "SMF Niterói: Certidões",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/certidoes-smf/"
+        },
+        {
+          "nome": "SMF Niterói: Certidões Mobiliárias",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/certidoes-mobiliarias/"
+        },
+        {
+          "nome": "SMF Niterói: Depósito Administrativo",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/deposito-administrativo/"
+        },
+        {
+          "nome": "SMF Niterói: Como Parcelar Débitos",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/parcelamento/"
+        },
+        {
+          "nome": "SMF Niterói: Processos e Formulários",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/processos-e-formularios/"
+        },
+        {
+          "nome": "SMF Niterói: tutorial da certidão mobiliária e imobiliária",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/certidao-mobiliaria-e-certidao-de-debitos-imobiliarios/"
+        },
+        {
+          "nome": "SMF Niterói: nota sobre a Lei nº 3.368/2018 (processo administrativo tributário)",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/niteroi-disciplina-regras-do-novo-processo-administrativo-tributario/"
+        },
+        {
+          "nome": "Prefeitura de Niterói: certidão de débitos imobiliários (e-cidade)",
+          "url": "https://portais.niteroi.rj.gov.br/e-cidadeonline/certidaoimovel003.php"
+        },
+        {
+          "nome": "Prefeitura de Niterói: autenticidade da certidão imobiliária (e-cidade)",
+          "url": "https://portais.niteroi.rj.gov.br/e-cidadeonline/certidaoautentica.php"
+        },
+        {
+          "nome": "Prefeitura de Niterói: Guia de Recolhimento Municipal",
+          "url": "https://grm.fazenda.niteroi.rj.gov.br/"
+        },
+        {
+          "nome": "PGM Niterói: canais de atendimento",
+          "url": "https://pgm.niteroi.rj.gov.br/canais-de-atendimento/"
+        },
+        {
+          "nome": "SMF Niterói: Alvará",
+          "url": "https://www.fazenda.niteroi.rj.gov.br/site/alvara/"
+        }
+      ]
+    },
+    {
+      "cidade": "Nova Lima",
+      "uf": "MG",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Plena de Débitos Municipais",
+        "CND Imóvel",
+        "Autenticidade CND"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-nova-lima",
+      "api": "https://hathdata.com/api-cnd-nova-lima",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Nova Lima",
+          "url": "https://www.novalima.mg.gov.br/inicio"
+        },
+        {
+          "nome": "Carta de Serviços (Portal de Atendimento 156)",
+          "url": "https://central156.novalima.mg.gov.br/carta-servicos/"
+        },
+        {
+          "nome": "Carta de Serviços, Emissão de Certidão Negativa (CND)",
+          "url": "https://central156.novalima.mg.gov.br/carta-servicos/detalhes-servico/7a509b4b-d480-4b3b-9280-e174dbd7db7a"
+        },
+        {
+          "nome": "Decreto nº 2.818/2007 (ITBI), publicado pela Prefeitura",
+          "url": "https://www.novalima.mg.gov.br/v1/storage/publications/itbi_1718808261256.pdf"
+        },
+        {
+          "nome": "Prefeitura de Nova Lima, canais de atendimento",
+          "url": "https://www.novalima.mg.gov.br/canais-de-atendimento"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "SEF-MG, Certidão de Débitos Tributários",
+          "url": "https://www2.fazenda.mg.gov.br/sol/ctrl/SOL/CDT/SERVICO_829"
+        },
+        {
+          "nome": "SEF-MG, página de certidão de débitos",
+          "url": "https://www.fazenda.mg.gov.br/empresas/certidao_debitos/"
+        },
+        {
+          "nome": "Receita Federal, certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa, CRF do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST, CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Governo de MG, Administração Fazendária",
+          "url": "https://www.mg.gov.br/instituicao_unidade/administracao-fazendaria-af-48"
+        }
+      ]
     },
     {
       "cidade": "Nova Serrana",
@@ -3132,6 +4268,60 @@
       ]
     },
     {
+      "cidade": "Poá",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Tributos Mobiliários",
+        "Autenticidade das Certidões"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-poa",
+      "api": "https://hathdata.com/api-cnd-poa",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Poá: página Certidões",
+          "url": "https://poa.sp.gov.br/certidoes/"
+        },
+        {
+          "nome": "Prefeitura de Poá: ISS",
+          "url": "https://poa.sp.gov.br/iss/"
+        },
+        {
+          "nome": "Prefeitura de Poá: IPTU",
+          "url": "https://poa.sp.gov.br/iptu/"
+        },
+        {
+          "nome": "Prefeitura de Poá: Dívida Ativa",
+          "url": "https://poa.sp.gov.br/divida-ativa/"
+        },
+        {
+          "nome": "REFIS 2026 (Prefeitura de Poá, 11/11/2026), adesão até 18/12/2026",
+          "url": "https://poa.sp.gov.br/prefeitura-de-poa-lanca-refis-2026-com-descontos-de-ate-100-em-juros-e-multas/"
+        },
+        {
+          "nome": "PIX para IPTU e tributos municipais (Prefeitura de Poá)",
+          "url": "https://poa.sp.gov.br/prefeitura-de-poa-passa-a-aceitar-pix-para-pagamento-do-iptu-e-demais-tributos-municipais/"
+        },
+        {
+          "nome": "Telefones úteis da Prefeitura de Poá",
+          "url": "https://poa.sp.gov.br/telefones-uteis/"
+        },
+        {
+          "nome": "Requerimento Padrão (Prefeitura de Poá)",
+          "url": "https://poa.sp.gov.br/wp-content/uploads/2024/04/Requerimento-Padrao-Novo.pdf"
+        },
+        {
+          "nome": "Publicações oficiais do Município de Poá",
+          "url": "https://poa.sp.gov.br/diario-oficial/"
+        },
+        {
+          "nome": "Código Tributário Nacional, arts. 205 e 206 (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
       "cidade": "Ponta Grossa",
       "uf": "PR",
       "situacao": "em produção",
@@ -3345,6 +4535,121 @@
         {
           "nome": "Prefeitura de Ribeirão Preto: emissão da certidão negativa de IPTU",
           "url": "https://www.ribeiraopreto.sp.gov.br/fazenda/certidao-negativa-debitos-iptu"
+        }
+      ]
+    },
+    {
+      "cidade": "Rio Claro",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos Mobiliários",
+        "Certidão Negativa de Imóvel",
+        "Validar Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-rio-claro",
+      "api": "https://hathdata.com/api-cnd-rio-claro",
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Rio Claro: Portal de Serviços, Arrecadação e Tributação",
+          "url": "https://rioclaro.sp.gov.br/portal-de-servicos/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: Portal de Tributos (certidões, débitos e guias)",
+          "url": "https://www2.rioclaro.sp.gov.br/ifgrp/"
+        },
+        {
+          "nome": "Atende Fácil: Novo procedimento para emissão de certidões mobiliárias (PDF)",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/anexos/000192_000001_20240109123733.pdf"
+        },
+        {
+          "nome": "Atende Fácil: passo a passo anexo à certidão negativa de débitos mobiliários (PDF)",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/anexos/000108_000001_20240109111140.pdf"
+        },
+        {
+          "nome": "Guia de Serviços: Certidão negativa de débitos mobiliários em dívida ativa",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/pesquisa/modelo.php?codigo=108"
+        },
+        {
+          "nome": "Guia de Serviços: Certidão negativa de débitos imobiliários com ou sem imóveis",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/pesquisa/modelo.php?codigo=192"
+        },
+        {
+          "nome": "Guia de Serviços: Certidão de valor venal",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/pesquisa/modelo.php?codigo=134"
+        },
+        {
+          "nome": "Guia de Serviços: Certidão de 1º lançamento",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/pesquisa/modelo.php?codigo=52"
+        },
+        {
+          "nome": "Guia de Serviços: Certidão explicativa",
+          "url": "https://www.atendefacil.rc.sp.gov.br/servicos/pesquisa/modelo.php?codigo=163"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: Laudo de valor venal",
+          "url": "https://sistemas.rioclaro.sp.gov.br/laudovv/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: ISSQN, Legislação",
+          "url": "https://www2.rioclaro.sp.gov.br/issqn-legislacao/issqn-legislacao.php"
+        },
+        {
+          "nome": "Lei Municipal nº 5.102/2017 (ISSQN)",
+          "url": "https://www2.rioclaro.sp.gov.br/issqn-legislacao/pdf/LEI51022017.pdf"
+        },
+        {
+          "nome": "Lei Municipal nº 6.028/2025 (altera a Tabela I da Lei nº 5.102/2017)",
+          "url": "https://www2.rioclaro.sp.gov.br/issqn-legislacao/pdf/LEI602812122025ISSALIQUOTAS.pdf"
+        },
+        {
+          "nome": "Decreto nº 9.460/2011 (NFS-e)",
+          "url": "https://rioclaro.sp.gov.br/wp-content/uploads/2023/03/decreto_9460_2011.pdf"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: Refis 2025 (Lei nº 6.009/2025)",
+          "url": "https://rioclaro.sp.gov.br/economia-e-financas/prefeitura-fara-novo-refis-de-3-de-novembro-a-10-de-dezembro/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: adesão ao Refis 2025 no Atende Fácil",
+          "url": "https://rioclaro.sp.gov.br/fundacao-de-saude/descontos-pelo-refis-deverao-ser-solicitados-no-atende-facil/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: pagamento de tributos com cartão de crédito",
+          "url": "https://rioclaro.sp.gov.br/economia-e-financas/contribuintes-de-rio-claro-agora-podem-pagar-prefeitura-tambem-com-cartao-de-credito/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: parcelamento do ITBI",
+          "url": "https://rioclaro.sp.gov.br/economia-e-financas/em-rio-claro-itbi-pode-ser-pago-em-ate-cinco-vezes/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: alerta sobre falsas intimações de dívida",
+          "url": "https://rioclaro.sp.gov.br/economia-e-financas/prefeitura-orienta-contra-falsas-intimacoes-e-cobrancas-de-dividas-com-o-municipio/"
+        },
+        {
+          "nome": "Prefeitura de Rio Claro: postos do Atende Fácil",
+          "url": "https://rioclaro.sp.gov.br/administracao/regiao-sul-de-rio-claro-ganha-posto-do-atende-facil/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966), Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Secretaria da Fazenda e Planejamento de SP: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Caixa: consulta de regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: certidão negativa de débitos trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
         }
       ]
     },
@@ -3822,6 +5127,20 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Santo Anastácio",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Tributos Municipais",
+        "Débitos em Aberto",
+        "Autenticidade de Documentos"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-santo-anastacio",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "Santo André",
       "uf": "SP",
       "situacao": "em produção",
@@ -4284,6 +5603,64 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Serra",
+      "uf": "ES",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Empresa",
+        "Certidão Negativa de Imóvel"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-serra",
+      "api": "https://hathdata.com/api-cnd-serra",
+      "atualizadoEm": "2026-11-10",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Serra (ES): Emissão de Certidão de Débitos Tributários (Carta de Serviços)",
+          "url": "https://www.serra.es.gov.br/servicos/detalhes/386"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Código Tributário, Lei nº 3.833/2011",
+          "url": "https://legislacao.serra.es.gov.br/Arquivo/Documents/legislacao/html/L38332011.html"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Parcelamento de Débitos (Carta de Serviços)",
+          "url": "https://www.serra.es.gov.br/servicos/detalhes/391"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Emissão de Documento de Arrecadação e Dívida Ativa",
+          "url": "https://www.serra.es.gov.br/servicos/detalhes/387"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Plantão Fiscal",
+          "url": "https://www.serra.es.gov.br/servicos/detalhes/388"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Cadastro de pessoa jurídica (não MEI)",
+          "url": "https://www.serra.es.gov.br/servicos/detalhes/383"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Secretaria Municipal da Fazenda (SEFA)",
+          "url": "https://sefa.serra.es.gov.br"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Carta de Serviços",
+          "url": "https://www.serra.es.gov.br/site/guiadeservicos"
+        },
+        {
+          "nome": "Prefeitura de Serra (ES): Legislação municipal",
+          "url": "https://legislacao.serra.es.gov.br/"
+        },
+        {
+          "nome": "Governo do Espírito Santo: Simplifica ES",
+          "url": "https://www.simplifica.es.gov.br/"
+        },
+        {
+          "nome": "SEFAZ-ES: emissão de certidões",
+          "url": "https://sefaz.es.gov.br/emissao-de-certidoes"
+        }
+      ]
+    },
+    {
       "cidade": "Sorocaba",
       "uf": "SP",
       "situacao": "em produção",
@@ -4323,6 +5700,143 @@
         {
           "nome": "Prefeitura de Suzano: serviços ao cidadão",
           "url": "https://suzano.sp.gov.br/servicos-e-informacoes-ao-cidadao/"
+        }
+      ]
+    },
+    {
+      "cidade": "Taboão da Serra",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa do Mobiliário",
+        "Autenticidade das Certidões"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-taboao-da-serra",
+      "api": "https://hathdata.com/api-cnd-taboao-da-serra",
+      "atualizadoEm": "2026-11-20",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Taboão da Serra: portal Atende",
+          "url": "https://atende.ts.sp.gov.br/"
+        },
+        {
+          "nome": "Atende: Certidão Negativa do Mobiliário",
+          "url": "https://atende.ts.sp.gov.br/servicos/cert_negativa_m.php"
+        },
+        {
+          "nome": "Atende: Certidão Negativa do Imobiliário",
+          "url": "https://atende.ts.sp.gov.br/servicos/cert_negativa.php"
+        },
+        {
+          "nome": "Atende: Autenticidade de Certidões",
+          "url": "https://atende.ts.sp.gov.br/servicos/autenticacao_certificado.php"
+        },
+        {
+          "nome": "Atende: Consulta Número Inscrição Municipal - CCM",
+          "url": "https://atende.ts.sp.gov.br/servicos/consulta_ccm.php"
+        },
+        {
+          "nome": "Atende: Ficha Cadastral Mobiliária",
+          "url": "https://atende.ts.sp.gov.br/servicos/ficha_cadastral_mobiliaria.php"
+        },
+        {
+          "nome": "Atende: Extrato de Débito Mobiliário",
+          "url": "https://atende.ts.sp.gov.br/servicos/ex_debitos_m.php"
+        },
+        {
+          "nome": "Atende: Boleto do Mobiliário",
+          "url": "https://atende.ts.sp.gov.br/servicos/boleto_mobiliario.php"
+        },
+        {
+          "nome": "Atende: Termo de cancelamento CCM",
+          "url": "https://atende.ts.sp.gov.br/servicos/termo_cancelamento_mobiliario.php"
+        },
+        {
+          "nome": "Atende: segunda via do parcelamento de dívidas",
+          "url": "https://atende.ts.sp.gov.br/servicos/parcela_divida.php"
+        },
+        {
+          "nome": "Prefeitura de Taboão da Serra: Secretaria da Fazenda",
+          "url": "https://www.ts.sp.gov.br/portal/secretarias/52/secretaria-da-fazenda---smf"
+        },
+        {
+          "nome": "Imprensa Oficial de Taboão da Serra (Diário Oficial)",
+          "url": "https://www.ts.sp.gov.br/portal/diario-oficial"
+        },
+        {
+          "nome": "Imprensa Oficial nº 1361 (26/06/2026): Lei Complementar nº 443/2026",
+          "url": "https://www.ts.sp.gov.br/uploads/ediCAo_1361_26_06_2026_26043515.pdf"
+        },
+        {
+          "nome": "Prefeitura de Taboão da Serra: vencimento dos carnês de tributos mobiliários",
+          "url": "https://www.ts.sp.gov.br/portal/noticias/0/3/1615/vencimento-dos-carnes-de-tributos-mobiliarios-acontece-em-10-de-agosto-em-taboao-da-serra/"
+        },
+        {
+          "nome": "Prefeitura de Taboão da Serra: site oficial",
+          "url": "https://www.ts.sp.gov.br/"
+        },
+        {
+          "nome": "Câmara Municipal de Taboão da Serra",
+          "url": "https://camarataboao.sp.gov.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Lei nº 14.133/2021 (Licitações e Contratos)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Secretaria da Fazenda de SP: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Caixa: regularidade do empregador (FGTS)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Junta Comercial do Estado de São Paulo",
+          "url": "https://www.jucesp.sp.gov.br/"
+        },
+        {
+          "nome": "Câmara de Taboão da Serra: PLC nº 8/2021 (cita a positiva com efeitos de negativa da LC 193/2009)",
+          "url": "https://camarataboao.sp.gov.br/wp-content/uploads/2021/12/PLC_008-2021.pdf"
+        }
+      ]
+    },
+    {
+      "cidade": "Taubaté",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos do Devedor",
+        "Certidão Imobiliária",
+        "Certidão Mobiliária"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-taubate",
+      "api": "https://hathdata.com/api-cnd-taubate",
+      "atualizadoEm": "2026-11-19",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Taubaté: site oficial (Serviços Online)",
+          "url": "https://www.taubate.sp.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Taubaté: programa de anistia com descontos de juros e multas",
+          "url": "https://www.taubate.sp.gov.br/noticias/fazenda/prefeitura-de-taubate-lanca-programa-de-anistia-com-descontos-de-ate-100-de-juros-e-multas-e-opcao-de-parcelamento"
+        },
+        {
+          "nome": "Prefeitura de Taubaté: Emissor Nacional para Nota Fiscal de Serviços",
+          "url": "https://www.taubate.sp.gov.br/noticias/fazenda/taubate-adota-sistema-do-emissor-nacional-para-nota-fiscal-de-servicos"
         }
       ]
     },
@@ -4469,6 +5983,31 @@
       ],
       "guia": null,
       "api": null,
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
+      "cidade": "Valinhos",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Validar Certidão (Mobiliário e ISSQN)"
+      ],
+      "guia": null,
+      "api": null,
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
+      "cidade": "Vargem Grande Paulista",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débito",
+        "Verificação de Certidões"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-vargem-grande-paulista",
       "atualizadoEm": null,
       "fontesOficiais": []
     }

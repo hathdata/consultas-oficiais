@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-11-30",
-  "total": 775,
+  "geradoEm": "2026-12-02",
+  "total": 784,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -3775,46 +3775,7 @@
       "pagina": "https://hathdata.com/api-sao-leopoldo-validar-certidao"
     },
     {
-      "nome": "Prefeitura / SP / Hortolândia / Certidão Negativa de Débitos",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "SP"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
       "nome": "Prefeitura / SP / Indaiatuba / Certidão de Valor Venal",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "SP"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "Prefeitura / SP / Indaiatuba / Certidão Negativa de Débitos",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "SP"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "Prefeitura / SP / Mogi das Cruzes / Certidão Negativa de Débitos",
       "orgao": "Prefeitura",
       "esfera": "municipal",
       "ufs": [
@@ -6433,6 +6394,170 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-gafi-jurisdicoes-de-alto-risco"
+    },
+    {
+      "nome": "Prefeitura / RJ / Itaguaí / Certidão Negativa por CNPJ",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "RJ"
+      ],
+      "entrada": [
+        "CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-itaguai"
+    },
+    {
+      "nome": "Prefeitura / RJ / Itaguaí / Verificação de Autenticidade",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "RJ"
+      ],
+      "entrada": [
+        "CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-itaguai-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / RJ / Niterói / Autenticidade da Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "RJ"
+      ],
+      "entrada": [
+        "Número",
+        "Código de autenticidade"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-niteroi-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SP / Caieiras / Certidão Negativa de Débitos Imobiliário",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Registro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-caieiras-certidao-imobiliaria"
+    },
+    {
+      "nome": "Prefeitura / SP / Caieiras / Autenticidade das Certidões",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Número/ano",
+        "Código de autenticidade"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-caieiras-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SP / Ferraz de Vasconcelos / Certidão Negativa do Imobiliário",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Código do imóvel",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-ferraz-de-vasconcelos-certidao-imobiliaria"
+    },
+    {
+      "nome": "Prefeitura / SP / Ferraz de Vasconcelos / Autenticidade das Certidões",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Número/ano",
+        "Tipo"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-ferraz-de-vasconcelos-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SP / Jacareí / Certidão de Débitos Mobiliários",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-jacarei"
+    },
+    {
+      "nome": "Prefeitura / SP / Jacareí / Veracidade da Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-jacarei-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SP / Mauá / Certidão Negativa do Imóvel",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Setor",
+        "Quadra",
+        "Lote"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-maua-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SP / Mauá / Validar Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Chancela"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-maua-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SP / Poá / Autenticidade das Certidões",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Número/ano",
+        "Código de autenticidade"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-poa-validar-certidao"
     },
     {
       "nome": "SEFAZ / Todas as UFs / Certidão Negativa de Débitos Estaduais (ICMS)",

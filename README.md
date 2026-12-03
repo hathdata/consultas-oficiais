@@ -10,22 +10,22 @@ páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
 
 | Arquivo | O que tem | Registros |
 | --- | --- | --- |
-| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 775 |
-| [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 125 (81 em produção, 21 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 5.189 |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.579 |
+| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 784 |
+| [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 152 (111 em produção, 21 estados) |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 5.209 |
+| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.658 |
 
 **Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Mapa do site**, página por página: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 30/11/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 02/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas por esfera
 
 | Esfera | Consultas |
 | --- | --- |
 | Judiciário | 269 |
-| Municipal | 256 |
+| Municipal | 265 |
 | Federal | 130 |
 | Estadual | 113 |
 | Internacional | 7 |
@@ -34,11 +34,11 @@ Atualizado em 30/11/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 
 | Tipo | Páginas |
 | --- | --- |
+| Consulta por órgão | 501 |
 | Guia de cidade | 487 |
-| Consulta por órgão | 450 |
 | Consulta: comarca do TJMG | 298 |
 | Guia e página de produto | 148 |
-| API de CND por cidade | 81 |
+| API de CND por cidade | 109 |
 | CND estadual | 27 |
 | Artigo | 25 |
 | Integração RD Station CRM | 22 |
@@ -59,6 +59,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Salvador | BA | Certidão Negativa de Débitos; NFS-e (Nota Fiscal Eletrônica de Serviços) | [guia](https://hathdata.com/certidao-negativa-municipal-salvador) |
 | Fortaleza | CE | Certidão Negativa de Débitos; Certidão Negativa de Débitos de IPTU; Certidão Negativa de Débitos de ISS | [guia](https://hathdata.com/certidao-negativa-municipal-fortaleza) |
 | Aracruz | ES | Certidão Negativa de Débitos (CNPJ) | [guia](https://hathdata.com/certidao-negativa-municipal-aracruz) |
+| Serra | ES | Certidão Negativa de Empresa; Certidão Negativa de Imóvel | [guia](https://hathdata.com/certidao-negativa-municipal-serra) |
 | Goiânia | GO | Certidão Negativa de Débitos; Comprovante de Pagamento; Certidão Conjunta de Débitos Mobiliários (CAE) | [guia](https://hathdata.com/certidoes-prefeitura-de-goiania) |
 | São Luís | MA | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-sao-luis) |
 | Belo Horizonte | MG | Certidão Negativa de Débitos; Certidão de Quitação de IPTU e Taxas; Certidão de Quitação de ISS | [guia](https://hathdata.com/certidao-negativa-municipal-belo-horizonte) |
@@ -67,6 +68,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Coqueiral | MG | Certidão de Débitos Municipais (CNPJ); Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-coqueiral) |
 | Divinópolis | MG | Certidão Negativa de Débitos; Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-divinopolis) |
 | Montes Claros | MG | Certidão Negativa de Débitos; Certidão Negativa de Débitos do Imóvel; Autenticidade da CND | [guia](https://hathdata.com/certidao-negativa-municipal-montes-claros) |
+| Nova Lima | MG | Certidão Plena de Débitos Municipais; CND Imóvel; Autenticidade CND | [guia](https://hathdata.com/certidao-negativa-municipal-nova-lima) |
 | Ribeirão das Neves | MG | Certidão Negativa de Débitos; Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-ribeirao-das-neves) |
 | Santana da Vargem | MG | Certidão Negativa de Débitos; CND do Imóvel | [guia](https://hathdata.com/certidao-negativa-municipal-santana-da-vargem) |
 | Santana do Paraíso | MG | Certidão Negativa de Débitos (CNPJ); Certidão Negativa de Débitos (Inscrição Econômica); Alvará de Localização e Funcionamento | [guia](https://hathdata.com/certidao-negativa-municipal-santana-do-paraiso) |
@@ -76,6 +78,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Cuiabá | MT | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-cuiaba) |
 | Ipiranga do Norte | MT | Certidão Negativa de Débitos (CNPJ); Certidão de Dados do Econômico; Alvará de Funcionamento | [guia](https://hathdata.com/certidao-negativa-municipal-ipiranga-do-norte) |
 | Barcarena | PA | Certidão de Débitos de Tributos (CNPJ) | [guia](https://hathdata.com/certidao-negativa-municipal-barcarena) |
+| Canaã dos Carajás | PA | Certidão Negativa de Débitos; Autenticidade de Documentos | [guia](https://hathdata.com/certidao-negativa-municipal-canaa-dos-carajas) |
 | Igarassu | PE | Certidão Negativa Mercantil; Validar Certidão Mercantil; Histórico de Certidões Mercantis | [guia](https://hathdata.com/certidao-negativa-municipal-igarassu) |
 | Recife | PE | Certidão Negativa de Débitos; CPOM; NFS-e (Nota Fiscal Eletrônica de Serviços) | [guia](https://hathdata.com/certidoes-prefeitura-do-recife) |
 | Cascavel | PR | Certidão Negativa de Débitos; Certidão Negativa de Débitos do Imóvel; Certidão Negativa de Débitos do Cadastro Econômico | [guia](https://hathdata.com/certidao-negativa-municipal-cascavel) |
@@ -90,6 +93,9 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | São José dos Pinhais | PR | Certidão Negativa de Débitos; Certidão Socioeconômica; Certidão Imobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-sao-jose-dos-pinhais) |
 | Campos dos Goytacazes | RJ | Certidão Negativa de Débitos (empresa); CND Imobiliária; Certidão de Quitação de ITBI | [guia](https://hathdata.com/certidao-negativa-municipal-campos-dos-goytacazes) |
 | Duque de Caxias | RJ | Certidão Negativa de Débitos (CNPJ) | [guia](https://hathdata.com/certidao-negativa-municipal-duque-de-caxias) |
+| Itaguaí | RJ | Certidão Negativa por CNPJ; Verificação de Autenticidade | [guia](https://hathdata.com/certidao-negativa-municipal-itaguai) |
+| Nilópolis | RJ | Certidão de Débitos Imobiliária; Veracidade da Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-nilopolis) |
+| Niterói | RJ | Certidão de Débitos Municipais; Autenticidade da Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-niteroi) |
 | Rio de Janeiro | RJ | NFS-e (Nota Fiscal Eletrônica de Serviços); Certidão de Situação Fiscal do ISS; Certidão de Dívida Ativa (PGM) | [guia](https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro) |
 | Seropédica | RJ | Certidão Negativa de Débitos; Certidão Negativa de Quitação Fiscal Imobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-seropedica) |
 | Natal | RN | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-natal) |
@@ -114,18 +120,34 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Palhoça | SC | Certidão Negativa de Débitos; Guias de IPTU | [guia](https://hathdata.com/certidao-negativa-municipal-palhoca) |
 | São Francisco do Sul | SC | Certidão Negativa de Débitos (CNPJ); Autenticidade de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-sao-francisco-do-sul) |
 | São José | SC | Certidão Negativa de Débitos; Guias de ISS e Taxas | [guia](https://hathdata.com/certidao-negativa-municipal-sao-jose) |
+| Atibaia | SP | Certidão Negativa de Imóvel; Validação de Documentos | [guia](https://hathdata.com/certidao-negativa-municipal-atibaia) |
 | Barueri | SP | Certidão de Débitos ISS/Taxas | [guia](https://hathdata.com/certidao-negativa-municipal-barueri) |
+| Bertioga | SP | Certidão Negativa de Contribuinte; Certidão Negativa de Empresa; Validar Autenticidade | [guia](https://hathdata.com/certidao-negativa-municipal-bertioga) |
+| Caieiras | SP | Certidão Negativa de Tributos Mobiliários; Certidão Negativa de Débitos Imobiliário; Autenticidade das Certidões | [guia](https://hathdata.com/certidao-negativa-municipal-caieiras) |
 | Campinas | SP | Certidão Negativa de Débitos; CPOM | [guia](https://hathdata.com/certidao-negativa-municipal-campinas) |
+| Caraguatatuba | SP | Certidão Devedor; Certidão Imobiliária; Certidão Mobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-caraguatatuba) |
 | Catanduva | SP | CND por Inscrição Municipal; CND de Imóvel Urbano | [guia](https://hathdata.com/certidao-negativa-municipal-catanduva) |
 | Cotia | SP | Certidão de Débitos Mobiliária; Ficha do Cadastro Mobiliário | [guia](https://hathdata.com/certidao-negativa-municipal-cotia) |
+| Diadema | SP | Certidão de Débitos Contribuinte Geral; Autenticação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-diadema) |
+| Ferraz de Vasconcelos | SP | Certidão Negativa do Mobiliário; Certidão Negativa do Imobiliário; Autenticidade das Certidões | [guia](https://hathdata.com/certidao-negativa-municipal-ferraz-de-vasconcelos) |
 | Franca | SP | Ficha da Situação Cadastral de Empresa; Rol Nominal Mobiliário; Certidão de Valor Venal | [guia](https://hathdata.com/certidao-negativa-municipal-franca) |
 | Guarulhos | SP | Certidão Negativa de Débitos; Certidão de Cadastramento Mobiliário; Comprovante de Inscrição e de Situação Cadastral | [guia](https://hathdata.com/certidao-negativa-municipal-guarulhos) |
+| Hortolândia | SP | Certidão Negativa de Débitos; Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-hortolandia) |
+| Ibiúna | SP | Certidão Negativa de ISS; Certidão Negativa de IPTU; Autenticidade | [guia](https://hathdata.com/certidao-negativa-municipal-ibiuna) |
+| Indaiatuba | SP | Certidão de Valor Venal; Certidão Negativa de Débitos; Certidão de Débitos Imobiliário | [guia](https://hathdata.com/certidao-negativa-municipal-indaiatuba) |
+| Itapevi | SP | Certidão Negativa da Empresa; Certidão Negativa de Imóvel; Consultar Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-itapevi) |
 | Itaquaquecetuba | SP | Certidão Negativa da Empresa; Certidão Negativa de Imóvel; Certidão de Valor Venal | [guia](https://hathdata.com/certidao-negativa-municipal-itaquaquecetuba) |
 | Itu | SP | Certidão Negativa de Débitos; Certidão por Cadastro (mobiliário ou imobiliário); Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-itu) |
+| Jacareí | SP | Certidão de Débitos Mobiliários; Veracidade da Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-jacarei) |
 | Jundiaí | SP | Certidão Negativa de Débitos Municipais (CNPJ); Certidão Negativa de Débitos Mobiliários (ISSQN/Alvará/Multa); Certidão de Contribuinte Mobiliário | [guia](https://hathdata.com/certidao-negativa-municipal-jundiai) |
+| Limeira | SP | Certidão Negativa de Débitos Mobiliários; Validação de Documentos Emitidos | [guia](https://hathdata.com/certidao-negativa-municipal-limeira) |
+| Mauá | SP | Certidão Negativa Débito Geral; Certidão Negativa Mobiliário; Certidão Negativa do Imóvel | [guia](https://hathdata.com/certidao-negativa-municipal-maua) |
+| Mogi das Cruzes | SP | Certidão Negativa de Empresa; Certidão Negativa de Imóvel; Validar Autenticidade | [guia](https://hathdata.com/certidao-negativa-municipal-mogi-das-cruzes) |
 | Osasco | SP | Cadastro Mobiliário de Contribuinte (CMC); Certidão de Tributos Municipais pela Inscrição; Certidão de Não-Inscrição | [guia](https://hathdata.com/certidao-negativa-municipal-osasco) |
+| Poá | SP | Certidão Negativa de Tributos Mobiliários; Autenticidade das Certidões | [guia](https://hathdata.com/certidao-negativa-municipal-poa) |
 | Praia Grande | SP | Certidão de Débitos Mobiliários; Autenticidade das Certidões | [guia](https://hathdata.com/certidao-negativa-municipal-praia-grande) |
 | Ribeirão Preto | SP | Certidão de Situação Cadastral; Pesquisa de Certidões; Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-ribeirao-preto) |
+| Rio Claro | SP | Certidão Negativa de Débitos Mobiliários; Certidão Negativa de Imóvel; Validar Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-rio-claro) |
 | Santana de Parnaíba | SP | Certidão do Cadastro Mobiliário | [guia](https://hathdata.com/certidao-negativa-municipal-santana-de-parnaiba) |
 | Santo André | SP | Certidão de Regularidade Fiscal Mobiliária e Imobiliária; Certidão de Cadastro Mobiliário; Certidão de Débitos, Cadastro (pelo documento) | [guia](https://hathdata.com/certidao-negativa-municipal-santo-andre) |
 | Santos | SP | Certidão de Inexistência de Firma; Certidão de Tributos Mobiliários; Certidão de Existência de Firma | [guia](https://hathdata.com/certidao-negativa-municipal-santos) |
@@ -134,6 +156,8 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | São Bernardo do Campo | SP | Certidão Negativa de Débitos; Certidão Negativa Imobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-sao-bernardo-do-campo) |
 | São Caetano do Sul | SP | Certidão Negativa da Empresa; Certidão Negativa de Imóvel; Certidão de Valor Venal | [guia](https://hathdata.com/certidao-negativa-municipal-sao-caetano-do-sul) |
 | São Paulo | SP | Dívida Ativa (CCM); AIT; AIT (Últimos 36 meses) | [guia](https://hathdata.com/certidao-negativa-municipal-sao-paulo) |
+| Taboão da Serra | SP | Certidão Negativa do Mobiliário; Autenticidade das Certidões | [guia](https://hathdata.com/certidao-negativa-municipal-taboao-da-serra) |
+| Taubaté | SP | Certidão de Débitos do Devedor; Certidão Imobiliária; Certidão Mobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-taubate) |
 | Palmas | TO | Certidão de Situação Fiscal; Certidão de Lançamento do Imóvel; Certidão de Decadência | [guia](https://hathdata.com/certidao-negativa-municipal-palmas) |
 
 A lista completa, com as cidades sob demanda, está em [`dados/prefeituras.json`](dados/prefeituras.json) e na
