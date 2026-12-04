@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-02",
-  "total": 784,
+  "geradoEm": "2026-12-04",
+  "total": 783,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -370,28 +370,6 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-ibama-autuacoes"
-    },
-    {
-      "nome": "IBAMA / Certidão de Débitos",
-      "orgao": "IBAMA",
-      "esfera": "federal",
-      "ufs": [],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-ibama-certidao-de-debitos"
-    },
-    {
-      "nome": "IBAMA / Certificado de Regularidade",
-      "orgao": "IBAMA",
-      "esfera": "federal",
-      "ufs": [],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-ibama-certificado-de-regularidade"
     },
     {
       "nome": "IBAMA / Consulta de Embargos (áreas embargadas)",
@@ -5323,6 +5301,18 @@
       ],
       "situacao": "sob demanda",
       "pagina": null
+    },
+    {
+      "nome": "SENATRAN / Consultar Recall Pendente",
+      "orgao": "SENATRAN",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "Placa",
+        "Chassi"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-recall"
     },
     {
       "nome": "SINTEGRA / AC",

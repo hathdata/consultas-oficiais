@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-02",
-  "total": 5209,
+  "geradoEm": "2026-12-04",
+  "total": 5213,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -4876,6 +4876,14 @@
       "dominio": "cnj.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-candeias-ba"
+      ]
+    },
+    {
+      "url": "https://colaboragov.sei.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=7",
+      "nome": "SEI ColaboraGov: Pesquisa Pública de processos",
+      "dominio": "colaboragov.sei.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sei-colaboragov-processos"
       ]
     },
     {
@@ -14115,6 +14123,14 @@
       ]
     },
     {
+      "url": "https://portalservicos.senatran.serpro.gov.br/#/veiculos/recall",
+      "nome": "SENATRAN: Portal de Serviços, Consultar Recall Pendente",
+      "dominio": "portalservicos.senatran.serpro.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-senatran-recall"
+      ]
+    },
+    {
       "url": "https://portalsiat.sorocaba.sp.gov.br/dsf_sod_portal/inicial.do",
       "nome": "Prefeitura de Sorocaba, Sefaz: Portal de Serviços SIAT",
       "dominio": "portalsiat.sorocaba.sp.gov.br",
@@ -19616,6 +19632,14 @@
       ]
     },
     {
+      "url": "https://sei.cade.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+      "nome": "CADE: SEI, Pesquisa Pública de processos",
+      "dominio": "sei.cade.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cade-sei-processos"
+      ]
+    },
+    {
       "url": "https://sei.estancia.se.gov.br/",
       "nome": "SEI da Prefeitura de Estância",
       "dominio": "sei.estancia.se.gov.br",
@@ -20217,11 +20241,12 @@
       ]
     },
     {
-      "url": "https://servicos.ibama.gov.br/sicafiext/",
+      "url": "https://servicos.ibama.gov.br/sicafiext/sistema.php",
       "nome": "Ibama: Sicafi, Certidão Negativa de Débito",
       "dominio": "servicos.ibama.gov.br",
       "citadaEm": [
-        "https://hathdata.com/api-ibama-certidao-de-debitos"
+        "https://hathdata.com/api-ibama-certidao-de-debitos",
+        "https://hathdata.com/api-ibama-validar-certidao-de-debitos"
       ]
     },
     {
@@ -32166,7 +32191,8 @@
       "nome": "gov.br: Emitir certidão negativa ou positiva de débitos perante o Ibama",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/api-ibama-certidao-de-debitos"
+        "https://hathdata.com/api-ibama-certidao-de-debitos",
+        "https://hathdata.com/api-ibama-validar-certidao-de-debitos"
       ]
     },
     {
@@ -37657,6 +37683,14 @@
       ]
     },
     {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12529.htm",
+      "nome": "Planalto: Lei de Defesa da Concorrência (Lei nº 12.529/2011)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cade-sei-processos"
+      ]
+    },
+    {
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12714.htm",
       "nome": "Planalto: Lei 12.714/2012 (acompanhamento da execução das penas)",
       "dominio": "www.planalto.gov.br",
@@ -38554,6 +38588,7 @@
         "https://hathdata.com/api-antt-multa-evasao-de-pedagio",
         "https://hathdata.com/api-der-sp-dare",
         "https://hathdata.com/api-radar-serpro-multas",
+        "https://hathdata.com/api-senatran-recall",
         "https://hathdata.com/multas-de-veiculos-da-empresa",
         "https://hathdata.com/debitos-de-veiculos-da-frota",
         "https://hathdata.com/licenciamento-de-frota",

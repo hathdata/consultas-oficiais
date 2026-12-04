@@ -2,15 +2,15 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-02",
-  "total": 1658,
+  "geradoEm": "2026-12-04",
+  "total": 1662,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
     "API de CND por cidade": 109,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 501,
+    "consulta por órgão": 505,
     "consulta: comarca do TJMG": 298,
     "guia de cidade": 487,
     "guia e página de produto": 148,
@@ -1271,9 +1271,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1380+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1384+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1380+ consultas oficiais coletadas por automação em órgãos públicos, 1261+ com documento em PDF emitido na própria fonte e 15.042+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1384+ consultas oficiais coletadas por automação em órgãos públicos, 1265+ com documento em PDF emitido na própria fonte e 15.086+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -2171,6 +2171,15 @@
       "consultas": [
         "BSM / Processos Administrativos Disciplinares (PAD)"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-cade-sei-processos",
+      "tipo": "consulta por órgão",
+      "titulo": "API SEI CADE: processos da empresa por CNPJ ou nome",
+      "h1": "API SEI do CADE: os processos em que a empresa aparece",
+      "descricao": "",
+      "atualizadoEm": "2026-12-04",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-caieiras-certidao-imobiliaria",
@@ -3598,11 +3607,9 @@
       "tipo": "consulta por órgão",
       "titulo": "API Ibama certidão negativa de débitos pelo CNPJ (Sicafi)",
       "h1": "API Ibama certidão de débitos: a CND do Sicafi",
-      "descricao": "API da certidão negativa de débitos do Ibama: pelo Sicafi, envie o CNPJ e receba a certidão em PDF ou a indicação de que há débito, caso em que a positiva se pede ao Ibama.",
-      "atualizadoEm": "2026-10-27",
-      "consultas": [
-        "IBAMA / Certidão de Débitos"
-      ]
+      "descricao": "",
+      "atualizadoEm": "2026-12-04",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-ibama-certidao-de-embargos",
@@ -3618,11 +3625,9 @@
       "tipo": "consulta por órgão",
       "titulo": "API Ibama certificado de regularidade CTF pelo CNPJ",
       "h1": "API Ibama CR: o Cadastro Técnico Federal em dia",
-      "descricao": "API da consulta pública do Certificado de Regularidade do Ibama (CTF/APP): envie o CNPJ e receba a situação do CR em tempo real, válido ou não, com as atividades declaradas e a validade.",
-      "atualizadoEm": "2026-10-27",
-      "consultas": [
-        "IBAMA / Certificado de Regularidade"
-      ]
+      "descricao": "",
+      "atualizadoEm": "2026-12-04",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-ibama-consulta-de-embargos",
@@ -3645,6 +3650,15 @@
       "consultas": [
         "IBAMA / Visualizar Embargo Vigente"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-ibama-validar-certidao-de-debitos",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão negativa de débito do Ibama (Sicafi)",
+      "h1": "Validar certidão de débitos do Ibama: número e documento do titular",
+      "descricao": "",
+      "atualizadoEm": "2026-12-04",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-ibiuna-certidao-de-imovel",
@@ -6150,6 +6164,26 @@
       "atualizadoEm": "2026-10-29",
       "consultas": [
         "SEFAZ / TO / Certidão Negativa de Débitos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sei-colaboragov-processos",
+      "tipo": "consulta por órgão",
+      "titulo": "API SEI ColaboraGov: processos da PGFN e ministérios",
+      "h1": "API SEI ColaboraGov: processos de 13 órgãos federais",
+      "descricao": "",
+      "atualizadoEm": "2026-12-04",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-senatran-recall",
+      "tipo": "consulta por órgão",
+      "titulo": "API recall de veículo: recall pendente por placa ou chassi",
+      "h1": "API de recall: o veículo tem recall pendente?",
+      "descricao": "API da consulta de recall pendente da SENATRAN: envie a placa ou o chassi e receba se o veículo tem recall não atendido, com a montadora, o defeito e a data, e a tela oficial em PDF.",
+      "atualizadoEm": "2026-12-04",
+      "consultas": [
+        "SENATRAN / Consultar Recall Pendente"
       ]
     },
     {
@@ -15521,7 +15555,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1380+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1384+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -15593,7 +15627,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.380+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.384+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },
