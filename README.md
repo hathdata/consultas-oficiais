@@ -10,35 +10,35 @@ páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
 
 | Arquivo | O que tem | Registros |
 | --- | --- | --- |
-| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 783 |
-| [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 152 (111 em produção, 21 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 5.213 |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.662 |
+| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 788 |
+| [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 161 (120 em produção, 21 estados) |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 5.232 |
+| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.728 |
 
 **Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Mapa do site**, página por página: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 05/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 07/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas por esfera
 
 | Esfera | Consultas |
 | --- | --- |
+| Municipal | 284 |
 | Judiciário | 269 |
-| Municipal | 265 |
 | Federal | 129 |
-| Estadual | 113 |
+| Estadual | 99 |
 | Internacional | 7 |
 
 ## Páginas do site por tipo
 
 | Tipo | Páginas |
 | --- | --- |
-| Consulta por órgão | 505 |
+| Consulta por órgão | 567 |
 | Guia de cidade | 487 |
 | Consulta: comarca do TJMG | 298 |
 | Guia e página de produto | 148 |
-| API de CND por cidade | 109 |
+| API de CND por cidade | 113 |
 | CND estadual | 27 |
 | Artigo | 25 |
 | Integração RD Station CRM | 22 |
@@ -106,6 +106,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Biguaçu | SC | Certidão Negativa de Débitos; Guias de ISS e Alvará | [guia](https://hathdata.com/certidao-negativa-municipal-biguacu) |
 | Blumenau | SC | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-blumenau) |
 | Brusque | SC | Certidão Negativa de Débitos; Certidão Negativa de Débitos do Imóvel; Autenticidade de Certidão Negativa | [guia](https://hathdata.com/certidao-negativa-municipal-brusque) |
+| Chapecó | SC | Certidão Negativa de Tributos Municipais; Certidão de Débitos de Imóvel; Certidão de Cadastro Mobiliário | [guia](https://hathdata.com/certidao-negativa-municipal-chapeco) |
 | Criciúma | SC | Certidão Negativa de Débitos; Validação de Documentos | [guia](https://hathdata.com/certidao-negativa-municipal-criciuma) |
 | Florianópolis | SC | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-florianopolis) |
 | Garopaba | SC | Guias de ISS e Alvará; Certidão Negativa de Débitos; Certidão Negativa de Débitos do Imóvel | [guia](https://hathdata.com/certidao-negativa-municipal-garopaba) |

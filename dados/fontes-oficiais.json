@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-05",
-  "total": 5213,
+  "geradoEm": "2026-12-07",
+  "total": 5232,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -1019,6 +1019,14 @@
       "dominio": "app1.sefaz.mt.gov.br",
       "citadaEm": [
         "https://hathdata.com/siag-mt"
+      ]
+    },
+    {
+      "url": "https://appasp.sefaz.go.gov.br/Sintegra/Consulta/default.html",
+      "nome": "Economia-GO: Consulta Pública ao Cadastro de Contribuintes (CCE)",
+      "dominio": "appasp.sefaz.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-go-inscricao-estadual"
       ]
     },
     {
@@ -4040,7 +4048,8 @@
       "nome": "Prefeitura de Chapecó: Emissão de Certidão de Situação Fiscal (CND)",
       "dominio": "chapeco.sc.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-chapeco"
+        "https://hathdata.com/certidao-negativa-municipal-chapeco",
+        "https://hathdata.com/api-cnd-chapeco"
       ]
     },
     {
@@ -5388,6 +5397,14 @@
       ]
     },
     {
+      "url": "https://consultapublica.sefaz.ce.gov.br/sintegra/preparar-consultar",
+      "nome": "SEFAZ-CE: Consultas Públicas, SINTEGRA",
+      "dominio": "consultapublica.sefaz.ce.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ce-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://consumo.tributos.gov.br/servico/regime-ibs-cbs",
       "nome": "Opção pelo regime regular de IBS e CBS no Simples Nacional",
       "dominio": "consumo.tributos.gov.br",
@@ -5469,6 +5486,14 @@
         "https://hathdata.com/certidao-negativa-municipal-rio-largo",
         "https://hathdata.com/certidao-negativa-municipal-palmeira-dos-indios",
         "https://hathdata.com/api-sefaz-al-certidao"
+      ]
+    },
+    {
+      "url": "https://contribuinte.sefaz.al.gov.br/fic/#/fic",
+      "nome": "SEFAZ/AL: Portal do Contribuinte, Ficha Cadastral (FIC)",
+      "dominio": "contribuinte.sefaz.al.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-al-inscricao-estadual"
       ]
     },
     {
@@ -5763,7 +5788,11 @@
       "nome": "SVRS: Cadastro Centralizado de Contribuintes (CCC)",
       "dominio": "dfe-portal.svrs.rs.gov.br",
       "citadaEm": [
-        "https://hathdata.com/consulta-sintegra"
+        "https://hathdata.com/consulta-sintegra",
+        "https://hathdata.com/api-sefaz-mg-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-pe-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-pi-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-se-inscricao-estadual"
       ]
     },
     {
@@ -6380,6 +6409,14 @@
       "dominio": "efisco.sefaz.pe.gov.br",
       "citadaEm": [
         "https://hathdata.com/cnd-estadual-pe"
+      ]
+    },
+    {
+      "url": "https://efisco.sefaz.pe.gov.br/sfi_trb_gsn/PRConsultarCadSimplesNacionalPeriodo",
+      "nome": "SEFAZ-PE: e-Fisco, Cadastro de Períodos do Simples Nacional",
+      "dominio": "efisco.sefaz.pe.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-pe-simples-nacional-periodos"
       ]
     },
     {
@@ -11693,6 +11730,14 @@
       ]
     },
     {
+      "url": "https://online.sefaz.am.gov.br/sintegra/index.asp",
+      "nome": "SEFAZ/AM: SINTEGRA/AM, Consulta Pública ao Cadastro",
+      "dominio": "online.sefaz.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-am-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://ouvidoria.barradogarcas.mt.gov.br/Carta-Servicos/Servico/Divisao-de-divida-ativa-2880",
       "nome": "Carta de Serviços: Divisão de Dívida Ativa",
       "dominio": "ouvidoria.barradogarcas.mt.gov.br",
@@ -13476,9 +13521,10 @@
     },
     {
       "url": "https://portal.sefaz.ba.gov.br/scripts/cadastro/cadastroBa/consultaBa.asp",
-      "nome": "Sefaz-BA: consulta de cadastro",
+      "nome": "SEFAZ-BA: Consulta Básica ao Cadastro do ICMS da Bahia",
       "dominio": "portal.sefaz.ba.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-sefaz-ba-inscricao-estadual",
         "https://hathdata.com/consulta-inscricao-estadual"
       ]
     },
@@ -13767,6 +13813,14 @@
       ]
     },
     {
+      "url": "https://portalapp.sefaz.rr.gov.br/siate/servlet/wp_siate_consultasintegra",
+      "nome": "SEFAZ/RR: Consulta Pública do SINTEGRA",
+      "dominio": "portalapp.sefaz.rr.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-rr-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://portalaquisicoes.seplag.mt.gov.br/acesso-do-fornecedor",
       "nome": "SEPLAG-MT: acesso do fornecedor",
       "dominio": "portalaquisicoes.seplag.mt.gov.br",
@@ -13869,6 +13923,14 @@
         "https://hathdata.com/validar-certidao",
         "https://hathdata.com/cnd-estadual-ro",
         "https://hathdata.com/api-sefaz-ro-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://portalcontribuinte.sefin.ro.gov.br/Publico/parametropublica.jsp",
+      "nome": "SEFIN/RO: Portal do Contribuinte, Consulta Pública à REDESIM",
+      "dominio": "portalcontribuinte.sefin.ro.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ro-inscricao-estadual"
       ]
     },
     {
@@ -15984,6 +16046,14 @@
       "dominio": "russasdigital.russas.ce.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-russas"
+      ]
+    },
+    {
+      "url": "https://s1-internet.sefaz.es.gov.br/sintegra/",
+      "nome": "SEFAZ/ES: SINTEGRA/ICMS, Consulta Pública ao Cadastro",
+      "dominio": "s1-internet.sefaz.es.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-es-inscricao-estadual"
       ]
     },
     {
@@ -19376,6 +19446,14 @@
       ]
     },
     {
+      "url": "https://sefazonline.ac.gov.br/sefazonline/app.wmsintegralista",
+      "nome": "SEFAZ/AC: Sefaz Online, Consulta Sintegra",
+      "dominio": "sefazonline.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ac-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://sefazweb.camacari.ba.gov.br/dividas/emitirCertidaoDebitoPublica.tela",
       "nome": "Sefaz Camaçari: emissão pública de certidões",
       "dominio": "sefazweb.camacari.ba.gov.br",
@@ -20192,6 +20270,14 @@
       "dominio": "servicos.dnit.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-dnit-certidao-de-multas"
+      ]
+    },
+    {
+      "url": "https://servicos.efazenda.ms.gov.br/consultapublica/Home/Index",
+      "nome": "SEFAZ/MS: Consulta Pública do Cadastro Fiscal",
+      "dominio": "servicos.efazenda.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ms-inscricao-estadual"
       ]
     },
     {
@@ -22625,6 +22711,14 @@
       ]
     },
     {
+      "url": "https://sintegra.sefaz.to.gov.br/",
+      "nome": "SEFAZ-TO: SINTEGRA/ICMS, Consulta Pública ao Cadastro",
+      "dominio": "sintegra.sefaz.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-to-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://sirece.tjce.jus.br/sirece-web/nova/solicitacao.jsf",
       "nome": "TJCE: SIRECE, solicitação de certidão",
       "dominio": "sirece.tjce.jus.br",
@@ -22980,6 +23074,14 @@
         "https://hathdata.com/certidao-negativa-municipal-balsas",
         "https://hathdata.com/certidao-negativa-municipal-santa-ines-ma",
         "https://hathdata.com/api-sefaz-ma-certidao"
+      ]
+    },
+    {
+      "url": "https://sistemas1.sefaz.ma.gov.br/sintegra/jsp/consultaSintegra/consultaSintegraFiltro.jsf",
+      "nome": "SEFAZ/MA: Consulta SINTEGRA/ICMS",
+      "dominio": "sistemas1.sefaz.ma.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ma-inscricao-estadual"
       ]
     },
     {
@@ -23524,6 +23626,14 @@
         "https://hathdata.com/certidao-negativa-municipal-maringa",
         "https://hathdata.com/api-cnd-maringa",
         "https://hathdata.com/api-maringa-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://sucief-sincad-web.fazenda.rj.gov.br/sincad-web/index.jsf",
+      "nome": "SEFAZ-RJ: SINCAD, Cadastro de Contribuintes do ICMS",
+      "dominio": "sucief-sincad-web.fazenda.rj.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-rj-inscricao-estadual"
       ]
     },
     {
@@ -24738,6 +24848,14 @@
       ]
     },
     {
+      "url": "https://uvt.sefaz.rn.gov.br/#/services/consultaContribuinte",
+      "nome": "SEFAZ/RN: UVT, Consulta Contribuinte",
+      "dominio": "uvt.sefaz.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-rn-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://valenca.rj.gov.br/carta-de-servico/emitir-certidao-negativa-de-debitos-municipais72",
       "nome": "Prefeitura de Valença: carta de serviço Emitir Certidão Negativa de Débitos Municipais",
       "dominio": "valenca.rj.gov.br",
@@ -25214,6 +25332,14 @@
         "https://hathdata.com/cnd-estadual-df",
         "https://hathdata.com/api-sefaz-df-certidao",
         "https://hathdata.com/api-sefaz-df-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://ww1.receita.fazenda.df.gov.br/icms/sintegra-consulta",
+      "nome": "Receita do DF: Portal de Serviços da Receita, Consulta ao SINTEGRA",
+      "dominio": "ww1.receita.fazenda.df.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-df-inscricao-estadual"
       ]
     },
     {
@@ -27393,9 +27519,11 @@
     },
     {
       "url": "https://www.cadesp.fazenda.sp.gov.br/Pages/Cadastro/Consultas/ConsultaPublica/ConsultaPublica.aspx",
-      "nome": "Sefaz-SP: consulta pública do Cadesp",
+      "nome": "Sefaz-SP: CADESP, Consulta Pública ao Cadastro de Contribuintes do ICMS",
       "dominio": "www.cadesp.fazenda.sp.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-sefaz-sp-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-sp-validar-comprovante-de-inscricao",
         "https://hathdata.com/consulta-inscricao-estadual"
       ]
     },
@@ -38399,6 +38527,7 @@
         "https://hathdata.com/api-santana-da-vargem-certidao-de-imovel",
         "https://hathdata.com/api-cnd-niteroi",
         "https://hathdata.com/api-cnd-serra",
+        "https://hathdata.com/api-cnd-porto-belo",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj",
         "https://hathdata.com/ipva-de-frota",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
@@ -41439,6 +41568,14 @@
       ]
     },
     {
+      "url": "https://www.sefaz.ap.gov.br/sate/seg/SEGf_AcessarFuncao.jsp?cdFuncao=CAD_011",
+      "nome": "SEFAZ/AP: SATE, Emitir FIC (Ficha de Inscrição do Contribuinte)",
+      "dominio": "www.sefaz.ap.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ap-inscricao-estadual"
+      ]
+    },
+    {
       "url": "https://www.sefaz.ap.gov.br/sate/seg/SEGf_AcessarFuncao.jsp?cdFuncao=DIA_060",
       "nome": "SEFAZ-AP: emitir certidão de débito",
       "dominio": "www.sefaz.ap.gov.br",
@@ -41554,6 +41691,14 @@
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-dourados",
         "https://hathdata.com/certidao-negativa-municipal-ponta-pora"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.mt.gov.br/cadastro/emissaocartao/emissaocartaocontribuinteacessodireto",
+      "nome": "SEFAZ/MT: Comprovante de Inscrição Estadual e Situação Cadastral",
+      "dominio": "www.sefaz.mt.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-mt-inscricao-estadual"
       ]
     },
     {
@@ -42138,11 +42283,23 @@
       ]
     },
     {
+      "url": "http://www.sintegra.fazenda.pr.gov.br/sintegra/",
+      "nome": "SEFA/PR: SINTEGRA/PR, Consulta Pública ao Cadastro",
+      "dominio": "www.sintegra.fazenda.pr.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-pr-inscricao-estadual"
+      ]
+    },
+    {
       "url": "http://www.sintegra.gov.br/",
       "nome": "SINTEGRA: cadastros estaduais por UF",
       "dominio": "www.sintegra.gov.br",
       "citadaEm": [
         "https://hathdata.com/consulta-sintegra",
+        "https://hathdata.com/api-sefaz-mg-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-pe-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-pi-inscricao-estadual",
+        "https://hathdata.com/api-sefaz-se-inscricao-estadual",
         "https://hathdata.com/consulta-empresarial-cnpj",
         "https://hathdata.com/enriquecimento-de-base-cnpj",
         "https://hathdata.com/consulta-cnpj"
@@ -45466,6 +45623,14 @@
       "dominio": "www4.sefaz.pb.gov.br",
       "citadaEm": [
         "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://www4.sefaz.pb.gov.br/sintegra",
+      "nome": "SER/PB: SINTEGRA/ICMS, Consulta Pública ao Cadastro da Paraíba",
+      "dominio": "www4.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-pb-inscricao-estadual"
       ]
     },
     {

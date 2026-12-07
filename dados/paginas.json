@@ -2,15 +2,15 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-05",
-  "total": 1662,
+  "geradoEm": "2026-12-07",
+  "total": 1728,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
-    "API de CND por cidade": 109,
+    "API de CND por cidade": 113,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 505,
+    "consulta por órgão": 567,
     "consulta: comarca do TJMG": 298,
     "guia de cidade": 487,
     "guia e página de produto": 148,
@@ -113,6 +113,15 @@
       "consultas": [
         "Prefeitura / SC / Blumenau / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-bombinhas",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bombinhas (SC): certidão de 30 dias",
+      "h1": "API de CND de Bombinhas: validade curta, débito à vista",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-cnd-brasilia",
@@ -403,6 +412,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-guabiruba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Guabiruba (SC): 90 dias pelo CNPJ",
+      "h1": "API de CND de Guabiruba: para quase qualquer CNPJ",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-guarapuava",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Guarapuava (PR): sem vínculo, sai positiva",
@@ -666,8 +684,8 @@
       "url": "https://hathdata.com/api-cnd-municipal",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND municipal: certidão da prefeitura por CNPJ",
-      "h1": "API de CND municipal: 152 prefeituras pelo CNPJ",
-      "descricao": "API de CND municipal: 152 prefeituras em 21 estados, 111 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
+      "h1": "API de CND municipal: 161 prefeituras pelo CNPJ",
+      "descricao": "API de CND municipal: 161 prefeituras em 21 estados, 120 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
       "atualizadoEm": "2026-10-13",
       "consultas": []
     },
@@ -767,6 +785,15 @@
         "Prefeitura / RS / Porto Alegre / Certidão Negativa de Débitos",
         "Prefeitura / RS / Porto Alegre / Comprovante de Inscrição do ISSQN"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-porto-belo",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Porto Belo (SC): 120 dias pelo CNPJ",
+      "h1": "API de CND de Porto Belo: três situações, 120 dias",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-cnd-praia-grande",
@@ -933,6 +960,15 @@
       "h1": "API de CND de São Francisco do Sul: tributos e dívida ativa",
       "descricao": "API da Certidão Negativa de Débitos de São Francisco do Sul (SC) pelo CNPJ: tributos municipais, inscritos ou não em dívida ativa, 60 dias e número para autenticar.",
       "atualizadoEm": "2026-11-06",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-sao-joao-batista",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de São João Batista (SC) pelo CNPJ",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
       "consultas": []
     },
     {
@@ -1271,9 +1307,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1384+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1434+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1384+ consultas oficiais coletadas por automação em órgãos públicos, 1265+ com documento em PDF emitido na própria fonte e 15.086+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1434+ consultas oficiais coletadas por automação em órgãos públicos, 1315+ com documento em PDF emitido na própria fonte e 15.631+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -2068,6 +2104,46 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-barra-velha-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa de empresa em Barra Velha (SC)",
+      "h1": "Certidão de baixa de Barra Velha (SC): empresa baixada, papel na mão",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-barra-velha-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Barra Velha e ITBI",
+      "h1": "Certidão do imóvel de Barra Velha (SC): o imóvel e seus responsáveis",
+      "descricao": "API da certidão de débitos do imóvel de Barra Velha (SC), pelo cadastro ou pela inscrição, com os responsáveis do imóvel, e da quitação de ITBI.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Barra Velha / Certidão de Débitos do Imóvel e Quitação de ITBI"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-barra-velha-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Barra Velha: número ou identificador",
+      "h1": "Validar certidão de Barra Velha (SC): a validade oficial, sem fuso",
+      "descricao": "API das conferências de Barra Velha (SC): pelo número/ano, com a validade oficial da grade, pelo identificador, com o PDF original, e a lista das CNDs de um documento.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Barra Velha / Autenticidade de Certidão"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-barra-velha-valor-venal",
+      "tipo": "consulta por órgão",
+      "titulo": "Valor venal de imóvel em Barra Velha (SC) pela API",
+      "h1": "Certidão de valor venal de Barra Velha (SC): quanto vale cada imóvel para a prefeitura",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-bcb-inabilitados-e-proibidos",
       "tipo": "consulta por órgão",
       "titulo": "API Inabilitados e Proibidos do Banco Central",
@@ -2149,6 +2225,66 @@
       "descricao": "",
       "atualizadoEm": "2026-10-28",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-bombinhas-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa de empresa em Bombinhas (SC)",
+      "h1": "Certidão de baixa de Bombinhas (SC): a atividade encerrada no papel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-bombinhas-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão do cadastro econômico de Bombinhas (SC)",
+      "h1": "Certidão do cadastro econômico de Bombinhas (SC): a certidão do estabelecimento",
+      "descricao": "API da certidão de débitos por cadastro econômico de Bombinhas (SC): o número da atividade no município, negativa ou positiva, com 30 dias.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Bombinhas / Certidão de Débitos do Econômico"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-bombinhas-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Bombinhas e ITBI",
+      "h1": "Certidão do imóvel de Bombinhas (SC): casa de praia com certidão",
+      "descricao": "API da certidão de débitos do imóvel de Bombinhas (SC), pelo cadastro ou pela inscrição imobiliária, e da Declaração de Quitação de ITBI.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Bombinhas / Certidão de Débitos do Imóvel e Quitação de ITBI"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-bombinhas-certidao-negativa-de-cadastro",
+      "tipo": "consulta por órgão",
+      "titulo": "Negativa de Cadastro de Bombinhas (SC) pela API",
+      "h1": "Negativa de Cadastro de Bombinhas (SC): quando a CND não existe",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-bombinhas-comprovante-de-inscricao",
+      "tipo": "consulta por órgão",
+      "titulo": "Comprovante de inscrição municipal de Bombinhas",
+      "h1": "Comprovante de inscrição de Bombinhas (SC): a prova de que está ativa",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-bombinhas-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Bombinhas pelo número e ano",
+      "h1": "Validar certidão de Bombinhas (SC): conferir e listar",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Bombinhas / Autenticidade de Certidão"
+      ]
     },
     {
       "url": "https://hathdata.com/api-brusque-validar-certidao",
@@ -2611,6 +2747,46 @@
       "atualizadoEm": "2026-10-27",
       "consultas": [
         "Portal da Transparência / Renúncias Fiscais por CNPJ"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-chapeco-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa da inscrição municipal de Chapecó",
+      "h1": "Certidão de baixa de inscrição de Chapecó (SC): a certidão da empresa encerrada",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-chapeco-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de débitos de imóvel de Chapecó (SC)",
+      "h1": "Certidão de débitos de imóvel de Chapecó (SC): a certidão de um imóvel",
+      "descricao": "API da Certidão de Débitos de Imóvel de Chapecó (SC): pelo código do imóvel ou pela inscrição imobiliária, no SigCorp, com a recusa quando o imóvel não existe.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Chapecó / Certidão de Débitos de Imóvel"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-chapeco-certidao-mobiliaria",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de cadastro mobiliário de Chapecó (SC)",
+      "h1": "Certidão de cadastro mobiliário de Chapecó (SC): a prova de inscrição da empresa",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-chapeco-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Chapecó pelo código de controle",
+      "h1": "Validar certidão de Chapecó (SC): conferir sem emitir outra",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Chapecó / Consulta Autenticidade"
       ]
     },
     {
@@ -3528,6 +3704,28 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-guabiruba-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Guabiruba (SC)",
+      "h1": "Certidão do imóvel de Guabiruba (SC): a certidão de um imóvel",
+      "descricao": "API da certidão de débitos do imóvel de Guabiruba (SC), pelo cadastro imobiliário ou pela inscrição, na finalidade Imobiliária do autoatendimento.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Guabiruba / Certidão de Débitos do Imóvel"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-guabiruba-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Guabiruba pelo número e ano",
+      "h1": "Validar certidão de Guabiruba (SC): o número basta",
+      "descricao": "API da Consulta e Autenticidade da CND de Guabiruba (SC): o número/ano devolve o nome mascarado e o PDF original, idêntico ao emitido.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Guabiruba / Autenticidade de Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-guarapuava-certidao-de-imovel",
       "tipo": "consulta por órgão",
       "titulo": "Certidão de imóvel de Guarapuava (PR): API da imobiliária",
@@ -3763,6 +3961,53 @@
       "consultas": [
         "Prefeitura / PE / Igarassu / Validar Certidão Positiva de Débitos Imobiliários"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-ilhota-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa de atividade em Ilhota (SC)",
+      "h1": "Certidão de baixa de atividade de Ilhota (SC): cada atividade encerrada",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-ilhota-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "CND de econômico de Ilhota (SC) pelo CNPJ",
+      "h1": "CND de econômico de Ilhota (SC): a certidão de cada atividade",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-ilhota-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "CND de imóvel de Ilhota (SC): por dono ou inscrição",
+      "h1": "CND de imóvel de Ilhota (SC): cinco jeitos de achar o imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-ilhota-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Ilhota pelo código de controle",
+      "h1": "Validar certidão de Ilhota (SC): conferir o prazo na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Ilhota / Validação de Documentos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-ilhota-valor-venal",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão fiscal venal de Ilhota (SC): valor do imóvel",
+      "h1": "Certidão fiscal venal de Ilhota (SC): terreno, construção e valor venal",
+      "descricao": "API da certidão fiscal venal de Ilhota (SC): área do terreno, valor do terreno, da construção e valor venal de cada imóvel, pelo dono ou pela inscrição.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-imbituba-validar-certidao",
@@ -4896,6 +5141,48 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-penha-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa de empresa em Penha (SC)",
+      "h1": "Certidão de baixa de Penha (SC): a baixa, ou a falta dela",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-penha-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão do cadastro econômico de Penha (SC)",
+      "h1": "Certidão do cadastro econômico de Penha (SC): uma atividade, uma certidão",
+      "descricao": "API da certidão de débitos por cadastro econômico de Penha (SC): a atividade inscrita no município, pelo número do cadastro, com o PDF da prefeitura.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Penha / Certidão de Débitos do Econômico"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-penha-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de débitos de imóvel em Penha (SC) e ITBI",
+      "h1": "Certidão do imóvel de Penha (SC): o imóvel e a quitação do ITBI",
+      "descricao": "API da certidão de débitos do imóvel de Penha (SC), pelo cadastro ou pela inscrição imobiliária, e da Declaração de Quitação de ITBI pelo lançamento.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Penha / Certidão de Débitos do Imóvel e Quitação de ITBI"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-penha-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Penha (SC): número ou identificador",
+      "h1": "Validar certidão de Penha (SC): o original pelos dois caminhos",
+      "descricao": "API das conferências de Penha (SC): por número/ano e pelo identificador, as duas devolvem o PDF original; mais a lista das CNDs emitidas para um documento.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Penha / Autenticidade de Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-pf-antecedentes-criminais",
       "tipo": "consulta por órgão",
       "titulo": "API Certidão de Antecedentes Criminais da Polícia Federal",
@@ -4954,6 +5241,46 @@
       "h1": "Validar certidão de Porto Alegre (RS): o código só vale com o documento certo",
       "descricao": "",
       "atualizadoEm": "2026-11-18",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-porto-belo-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa de empresa em Porto Belo (SC)",
+      "h1": "Certidão de baixa de Porto Belo (SC): o encerramento da atividade",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-porto-belo-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Porto Belo e ITBI",
+      "h1": "Certidão do imóvel de Porto Belo (SC): o imóvel e o ITBI dele",
+      "descricao": "API da certidão de débitos do imóvel de Porto Belo (SC), pelo cadastro ou pela inscrição, e da Declaração de Quitação de ITBI pelo número do lançamento.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Porto Belo / Certidão de Débitos do Imóvel e Quitação de ITBI"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-porto-belo-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Porto Belo: número ou código",
+      "h1": "Validar certidão de Porto Belo (SC): duas formas de conferir",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Porto Belo / Autenticidade de Certidão"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-porto-belo-valor-venal",
+      "tipo": "consulta por órgão",
+      "titulo": "Valor venal de imóvel em Porto Belo (SC) pela API",
+      "h1": "Certidão de valor venal de Porto Belo (SC): o valor venal de cada imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
       "consultas": []
     },
     {
@@ -5624,6 +5951,26 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sao-joao-batista-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "CND de econômico de São João Batista (SC)",
+      "h1": "CND de econômico de São João Batista (SC): uma certidão por atividade",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sao-joao-batista-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de São João Batista (SC)",
+      "h1": "Validar certidão de São João Batista (SC): no prazo ou vencida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / São João Batista / Validação de Documentos"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sao-jose-dos-pinhais-certidao-de-imovel",
       "tipo": "consulta por órgão",
       "titulo": "Certidão de imóvel de São José dos Pinhais (PR) via API",
@@ -5726,6 +6073,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-ac-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual AC: Sefaz Online do Acre",
+      "h1": "Inscrição estadual do Acre (SEFAZ/AC): grade e comprovante",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-al-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API de CND Estadual de Alagoas (SEFAZ-AL) pelo CNPJ",
@@ -5734,6 +6090,28 @@
       "atualizadoEm": "2026-10-29",
       "consultas": [
         "SEFAZ / AL / Certidão Negativa de Débitos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-al-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual AL: CACEAL e Ficha Cadastral",
+      "h1": "Inscrição estadual de Alagoas (SEFAZ/AL): o CACEAL e a FIC em PDF",
+      "descricao": "API da inscrição estadual de Alagoas (SEFAZ/AL) pelo CNPJ ou IE: situação da IE, regime e atividades. Em Alagoas a inscrição é o CACEAL.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / AL"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-am-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual AM: consulta pública da SEFAZ/AM",
+      "h1": "Inscrição estadual do Amazonas (SEFAZ/AM): lista e ficha de cada IE",
+      "descricao": "API da inscrição estadual do Amazonas (SEFAZ/AM) pelo CNPJ ou IE: situação da IE, regime e atividades.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / AM"
       ]
     },
     {
@@ -5746,6 +6124,15 @@
       "consultas": [
         "SEFAZ / AP / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-ap-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual AP: FIC do SATE da SEFAZ/AP",
+      "h1": "Inscrição estadual do Amapá (SEFAZ/AP): a FIC com os responsáveis",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-sefaz-ap-validar-certidao",
@@ -5770,6 +6157,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-ba-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual BA: consulta ao cadastro do ICMS",
+      "h1": "Inscrição estadual da Bahia (SEFAZ-BA): a consulta básica da SEFAZ-BA",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-ce-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API de CND Estadual do Ceará (SEFAZ-CE)",
@@ -5779,6 +6175,17 @@
       "consultas": [
         "SEFAZ / CE / Certidao de Regularidade",
         "SEFAZ / CE / Certidão Negativa de Débitos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-ce-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual CE: CGF e obrigações de EFD",
+      "h1": "Inscrição estadual do Ceará (SEFAZ-CE): a CGF com EFD e CT-e",
+      "descricao": "API da inscrição estadual do Ceará (SEFAZ-CE) pelo CNPJ ou IE: situação da IE, regime e atividades. No Ceará a inscrição estadual é a CGF.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / CE"
       ]
     },
     {
@@ -5803,6 +6210,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-df-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual DF: CF/DF e situação no SINTEGRA",
+      "h1": "Inscrição estadual do Distrito Federal (Receita do DF): o CF/DF de cada estabelecimento",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-df-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Validar Certidão da Receita do Distrito Federal",
@@ -5822,6 +6238,17 @@
       "atualizadoEm": "2026-10-29",
       "consultas": [
         "SEFAZ / ES / Certidão Negativa de Débitos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-es-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual ES: consulta e devedor contumaz",
+      "h1": "Inscrição estadual do Espírito Santo (SEFAZ/ES): com o aviso de devedor contumaz",
+      "descricao": "API da inscrição estadual do Espírito Santo (SEFAZ/ES) pelo CNPJ ou IE: situação da IE, regime e atividades.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / ES"
       ]
     },
     {
@@ -5847,6 +6274,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-go-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual GO: CCE e propriedade rural",
+      "h1": "Inscrição estadual de Goiás (Economia-GO): o CCE, inclusive das fazendas",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-go-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Validar Certidão de Débitos da SEFAZ-GO pelo número",
@@ -5869,6 +6305,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-ma-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual MA: SINTEGRA/ICMS do Maranhão",
+      "h1": "Inscrição estadual do Maranhão (SEFAZ/MA): IE, centralizadora e obrigações",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-mg-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API CDT de Minas Gerais (SEF-MG) com e-CNPJ",
@@ -5880,6 +6325,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-mg-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual MG: situação da IE pelo CNPJ",
+      "h1": "Inscrição estadual de Minas Gerais (SEF/MG): habilitada ou não, pelo CCC",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-ms-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API de CND Estadual MS: Certidão Tributária SEFAZ e PGE",
@@ -5888,6 +6342,17 @@
       "atualizadoEm": "2026-10-28",
       "consultas": [
         "SEFAZ / MS / Certidão Negativa de Débitos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-ms-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual MS: comprovante da SEFAZ/MS",
+      "h1": "Inscrição estadual de Mato Grosso do Sul (SEFAZ/MS): tela e comprovante de cada IE",
+      "descricao": "API da inscrição estadual de Mato Grosso do Sul (SEFAZ/MS) pelo CNPJ ou IE: situação da IE, regime e atividades.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / MS"
       ]
     },
     {
@@ -5912,6 +6377,15 @@
         "SEFAZ / MT / Certidão Negativa de Débitos",
         "SEFAZ / MT / Reimpressão de Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-mt-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual MT: comprovante em PDF da SEFAZ",
+      "h1": "Inscrição estadual de Mato Grosso (SEFAZ/MT): o comprovante original em PDF",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-sefaz-mt-validar-certidao",
@@ -5948,6 +6422,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-pb-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual PB: cadastro da SER/PB",
+      "h1": "Inscrição estadual da Paraíba (SER/PB): um campo para os três documentos",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-pb-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Validar Certidão de Débito da Paraíba (SEFAZ-PB)",
@@ -5957,6 +6440,35 @@
       "consultas": [
         "SEFAZ / PB / Validação de Certidão de Débito"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-pe-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual PE: situação da IE no CCC",
+      "h1": "Inscrição estadual de Pernambuco (SEFAZ-PE): a IE pelo cadastro centralizado",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-pe-simples-nacional-periodos",
+      "tipo": "consulta por órgão",
+      "titulo": "Períodos do Simples Nacional e SIMEI pelo e-Fisco",
+      "h1": "Períodos do Simples Nacional no e-Fisco (SEFAZ-PE): todos os períodos de uma empresa",
+      "descricao": "API da consulta de períodos do Simples Nacional do e-Fisco da SEFAZ-PE: pela raiz do CNPJ, todos os períodos SINAC e SIMEI, com início, fim e cancelamento.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / PE / Períodos do Simples Nacional (e-Fisco)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-pi-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual PI: a IE do Piauí pelo CCC",
+      "h1": "Inscrição estadual do Piauí (SEFAZ-PI): depois do fim da consulta da SEFAZ",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-sefaz-pr-certidao",
@@ -5969,6 +6481,15 @@
         "SEFAZ / PR / CADIN",
         "SEFAZ / PR / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-pr-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual PR: CAD/ICMS e produtor rural",
+      "h1": "Inscrição estadual do Paraná (SEFA/PR): empresa e produtor rural",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-sefaz-rj-autenticidade-certidao",
@@ -5999,6 +6520,15 @@
       "h1": "API Certidão Conjunta de Regularidade Fiscal do RJ (SEFAZ e PGE): Fazenda e Dívida Ativa num só PDF",
       "descricao": "",
       "atualizadoEm": "2026-11-21",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-rj-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual RJ: SINCAD e certidão de baixa",
+      "h1": "Inscrição estadual do Rio de Janeiro (SEFAZ-RJ): o CISC e a certidão de baixa",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
       "consultas": []
     },
     {
@@ -6046,6 +6576,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-rn-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual RN: consulta contribuinte da UVT",
+      "h1": "Inscrição estadual do Rio Grande do Norte (SEFAZ/RN): a ficha da UVT, com contador",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-rn-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Validar Certidão Conjunta do RN (SET-RN)",
@@ -6066,6 +6605,15 @@
       "consultas": [
         "SEFAZ / RO / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-ro-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual RO: consulta da SEFIN/RO",
+      "h1": "Inscrição estadual de Rondônia (SEFIN/RO): a consulta pública da REDESIM",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-sefaz-ro-validar-certidao",
@@ -6090,6 +6638,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-rr-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual RR: SINTEGRA da SEFAZ/RR",
+      "h1": "Inscrição estadual de Roraima (SEFAZ/RR): ativo, baixado ou cancelado",
+      "descricao": "API da inscrição estadual de Roraima (SEFAZ/RR) pelo CNPJ ou IE: situação da IE, regime e atividades.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / RR"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-rr-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Validar CND Estadual de Roraima (SEFAZ-RR)",
@@ -6108,7 +6667,8 @@
       "descricao": "API da Consulta Pública ao CGCTE, o Cadastro Geral de Contribuintes de Tributos Estaduais do Rio Grande do Sul: envie o CNPJ ou a inscrição estadual e receba os dados do contribuinte na Receita Estadual.",
       "atualizadoEm": "2026-10-27",
       "consultas": [
-        "SEFAZ / RS / Consulta Pública ao CGCTE"
+        "SEFAZ / RS / Consulta Pública ao CGCTE",
+        "SINTEGRA / RS"
       ]
     },
     {
@@ -6145,6 +6705,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-se-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual SE: a IE de Sergipe pelo CCC",
+      "h1": "Inscrição estadual de Sergipe (SEFAZ/SE): sem a consulta pública da SEFAZ",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-sp-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API de CND Estadual de São Paulo (Certidão Única SEFAZ/PGE)",
@@ -6153,6 +6722,28 @@
       "atualizadoEm": "2026-10-28",
       "consultas": [
         "SEFAZ / SP / Certidão Negativa de Débitos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-sp-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual SP: CADESP pelo CNPJ, IE ou NIRE",
+      "h1": "Inscrição estadual de São Paulo (Sefaz-SP): o CADESP com código de controle",
+      "descricao": "API da inscrição estadual de São Paulo (Sefaz-SP) pelo CNPJ, IE ou NIRE: situação da IE, regime e atividades. O CADESP é o cadastro de contribuintes do ICMS de São Paulo.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / SP"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-sp-validar-comprovante-de-inscricao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar comprovante do CADESP pelo código de controle",
+      "h1": "Validação do comprovante do CADESP (Sefaz-SP): a consulta de outro, conferida na fonte",
+      "descricao": "API da validação e reemissão do código de controle do CADESP (Sefaz-SP): o CNPJ e o código dizem se a consulta existiu e devolvem o comprovante reemitido.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "SINTEGRA / SP / Validação do código de controle"
       ]
     },
     {
@@ -6165,6 +6756,15 @@
       "consultas": [
         "SEFAZ / TO / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-to-inscricao-estadual",
+      "tipo": "consulta por órgão",
+      "titulo": "Inscrição estadual TO: SINTEGRA da SEFAZ-TO",
+      "h1": "Inscrição estadual do Tocantins (SEFAZ-TO): com o motivo da não habilitação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-sei-colaboragov-processos",
@@ -6378,6 +6978,57 @@
       "atualizadoEm": "2026-10-27",
       "consultas": [
         "TCU / Lista de Licitantes Inidôneos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-tijucas-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa da empresa em Tijucas (SC)",
+      "h1": "Certidão de baixa de Tijucas (SC): a baixa do cadastro econômico",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-tijucas-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de débitos do cadastro econômico de Tijucas",
+      "h1": "Certidão do cadastro econômico de Tijucas (SC): a certidão de uma atividade",
+      "descricao": "API da certidão de débitos por cadastro econômico de Tijucas (SC): o número da atividade no município, com nome fantasia e atividade principal lidos do PDF.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Tijucas / Certidão de Débitos do Econômico"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-tijucas-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão negativa de imóvel de Tijucas (SC)",
+      "h1": "Certidão negativa do imóvel de Tijucas (SC): a certidão do lote",
+      "descricao": "API da certidão de débitos do imóvel de Tijucas (SC): pelo cadastro imobiliário ou pela inscrição, com matrícula, quadra, lote e endereço lidos do PDF.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Tijucas / Certidão de Débitos do Imóvel"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-tijucas-certidao-negativa-de-cadastro",
+      "tipo": "consulta por órgão",
+      "titulo": "Negativa de Cadastro de Tijucas: quem não é contribuinte",
+      "h1": "Negativa de Cadastro de Tijucas (SC): a certidão de quem não tem cadastro",
+      "descricao": "",
+      "atualizadoEm": "2026-12-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-tijucas-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Tijucas pelo identificador",
+      "h1": "Validar certidão de Tijucas (SC): o PDF original de volta",
+      "descricao": "API da Autenticidade de Documentos de Tijucas (SC): o identificador impresso no topo do PDF devolve o PDF original guardado pela prefeitura, idêntico ao emitido.",
+      "atualizadoEm": "2026-12-07",
+      "consultas": [
+        "Prefeitura / SC / Tijucas / Autenticidade de Documentos"
       ]
     },
     {
@@ -15555,7 +16206,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1384+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1434+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -15627,7 +16278,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.384+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.434+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },

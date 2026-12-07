@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-05",
-  "total": 783,
+  "geradoEm": "2026-12-07",
+  "total": 788,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -5315,20 +5315,6 @@
       "pagina": "https://hathdata.com/api-senatran-recall"
     },
     {
-      "nome": "SINTEGRA / AC",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "AC"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
       "nome": "SINTEGRA / AL",
       "orgao": "SINTEGRA",
       "esfera": "estadual",
@@ -5336,11 +5322,11 @@
         "AL"
       ],
       "entrada": [
-        "IE",
-        "CNPJ"
+        "CNPJ",
+        "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-al-inscricao-estadual"
     },
     {
       "nome": "SINTEGRA / AM",
@@ -5353,35 +5339,8 @@
         "CNPJ",
         "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / AP",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "AP"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / BA",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "BA"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-am-inscricao-estadual"
     },
     {
       "nome": "SINTEGRA / CE",
@@ -5394,22 +5353,8 @@
         "CNPJ",
         "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / DF",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "DF"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-ce-inscricao-estadual"
     },
     {
       "nome": "SINTEGRA / ES",
@@ -5422,36 +5367,8 @@
         "CNPJ",
         "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / GO",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "GO"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / MA",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "MA"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-es-inscricao-estadual"
     },
     {
       "nome": "SINTEGRA / MS",
@@ -5464,22 +5381,8 @@
         "CNPJ",
         "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / MT",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "MT"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-ms-inscricao-estadual"
     },
     {
       "nome": "SINTEGRA / PA",
@@ -5496,88 +5399,17 @@
       "pagina": null
     },
     {
-      "nome": "SINTEGRA / PB",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "PB"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / PE",
+      "nome": "SINTEGRA / PE / Períodos do Simples Nacional (e-Fisco)",
       "orgao": "SINTEGRA",
       "esfera": "estadual",
       "ufs": [
         "PE"
       ],
       "entrada": [
-        "CNPJ",
-        "IE"
+        "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / PR",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "PR"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / RJ",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "RJ"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / RN",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "RN"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / RO",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "RO"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-pe-simples-nacional-periodos"
     },
     {
       "nome": "SINTEGRA / RR",
@@ -5590,8 +5422,8 @@
         "CNPJ",
         "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-rr-inscricao-estadual"
     },
     {
       "nome": "SINTEGRA / RS",
@@ -5604,36 +5436,8 @@
         "CNPJ",
         "IE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / SC",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "SC"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / SE",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "SE"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-rs-cgcte"
     },
     {
       "nome": "SINTEGRA / SP",
@@ -5644,10 +5448,25 @@
       ],
       "entrada": [
         "CNPJ",
-        "IE"
+        "IE",
+        "NIRE"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-sp-inscricao-estadual"
+    },
+    {
+      "nome": "SINTEGRA / SP / Validação do código de controle",
+      "orgao": "SINTEGRA",
+      "esfera": "estadual",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "CNPJ",
+        "Código de controle"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-sp-validar-comprovante-de-inscricao"
     },
     {
       "nome": "SINTEGRA / SUFRAMA",
@@ -5656,20 +5475,6 @@
       "ufs": [],
       "entrada": [
         "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
-      "nome": "SINTEGRA / TO",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [
-        "TO"
-      ],
-      "entrada": [
-        "CNPJ",
-        "IE"
       ],
       "situacao": "sob demanda",
       "pagina": null
@@ -6375,6 +6180,236 @@
       "pagina": "https://hathdata.com/api-garopaba-validar-certidao"
     },
     {
+      "nome": "Prefeitura / SC / Tijucas / Certidão de Débitos do Imóvel",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-tijucas-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Tijucas / Certidão de Débitos do Econômico",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro econômico"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-tijucas-certidao-de-empresa"
+    },
+    {
+      "nome": "Prefeitura / SC / Tijucas / Autenticidade de Documentos",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Identificador"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-tijucas-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Porto Belo / Certidão de Débitos do Imóvel e Quitação de ITBI",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-porto-belo-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Porto Belo / Autenticidade de Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Número/ano",
+        "Código de controle"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-porto-belo-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Bombinhas / Certidão de Débitos do Imóvel e Quitação de ITBI",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-bombinhas-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Bombinhas / Certidão de Débitos do Econômico",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro econômico"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-bombinhas-certidao-de-empresa"
+    },
+    {
+      "nome": "Prefeitura / SC / Bombinhas / Autenticidade de Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Número/ano"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-bombinhas-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Barra Velha / Certidão de Débitos do Imóvel e Quitação de ITBI",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-barra-velha-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Barra Velha / Autenticidade de Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Número/ano",
+        "Identificador"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-barra-velha-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Guabiruba / Certidão de Débitos do Imóvel",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-guabiruba-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Guabiruba / Autenticidade de Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Número/ano"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-guabiruba-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Penha / Certidão de Débitos do Imóvel e Quitação de ITBI",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-penha-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Penha / Certidão de Débitos do Econômico",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Cadastro econômico"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-penha-certidao-de-empresa"
+    },
+    {
+      "nome": "Prefeitura / SC / Penha / Autenticidade de Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Número/ano",
+        "Identificador"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-penha-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / São João Batista / Validação de Documentos",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Código de controle"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sao-joao-batista-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Ilhota / Validação de Documentos",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Código de controle"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-ilhota-validar-certidao"
+    },
+    {
       "nome": "Risco-país / GAFI/FATF, jurisdições de alto risco",
       "orgao": "Risco-país",
       "esfera": "internacional",
@@ -6424,6 +6459,33 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-niteroi-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / Chapecó / Certidão de Débitos de Imóvel",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Código do imóvel",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-chapeco-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / SC / Chapecó / Consulta Autenticidade",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Código de controle"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-chapeco-validar-certidao"
     },
     {
       "nome": "Prefeitura / SP / Caieiras / Certidão Negativa de Débitos Imobiliário",

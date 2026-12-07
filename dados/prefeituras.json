@@ -2,10 +2,10 @@
   "fonte": "https://hathdata.com",
   "descricao": "Prefeituras atendidas, com a guia de cada cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-05",
-  "total": 152,
+  "geradoEm": "2026-12-07",
+  "total": 161,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
-  "producao": 111,
+  "producao": 120,
   "estados": 21,
   "prefeituras": [
     {
@@ -443,6 +443,20 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Barra Velha",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos do Imóvel e Quitação de ITBI",
+        "Certidão de Valor Venal"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-barra-velha",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "Barueri",
       "uf": "SP",
       "situacao": "em produção",
@@ -657,6 +671,20 @@
           "url": "https://www.blumenau.sc.gov.br/secao/servicos/412"
         }
       ]
+    },
+    {
+      "cidade": "Bombinhas",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos do Imóvel e Quitação de ITBI",
+        "Certidão de Débitos do Econômico"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-bombinhas",
+      "atualizadoEm": null,
+      "fontesOficiais": []
     },
     {
       "cidade": "Brusque",
@@ -1249,6 +1277,101 @@
       "api": null,
       "atualizadoEm": null,
       "fontesOficiais": []
+    },
+    {
+      "cidade": "Chapecó",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Tributos Municipais",
+        "Certidão de Débitos de Imóvel",
+        "Certidão de Cadastro Mobiliário"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-chapeco",
+      "api": "https://hathdata.com/api-cnd-chapeco",
+      "atualizadoEm": "2026-11-21",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Chapecó: Emissão de Certidão de Situação Fiscal (CND)",
+          "url": "https://chapeco.sc.gov.br/conteudo/637/emissao-de-certidao-de-situacao-fiscal-cnd"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Diretoria de Tributos e Fiscalização",
+          "url": "https://chapeco.sc.gov.br/conteudo/620/diretoria-de-tributos-e-fiscalizaCAo"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Emissão de Certidão de Empresa",
+          "url": "https://chapeco.sc.gov.br/conteudo/638/emissao-de-certidao-de-empresa"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Emissão de Certidão de Cadastro Econômico",
+          "url": "https://chapeco.sc.gov.br/conteudo/639/emissao-de-certidao-de-cadastro-economico"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Consulta de Débitos Tributários",
+          "url": "https://chapeco.sc.gov.br/conteudo/640/consulta-de-debitos-tributarios"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Parcelamento de Débitos Tributários",
+          "url": "https://chapeco.sc.gov.br/conteudo/645/parcelamento-de-debitos-tributarios"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Protocolo de Baixa de inscrição",
+          "url": "https://chapeco.sc.gov.br/conteudo/646/protocolo-de-baixa-de-pessoa-fisica-e-juridica"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Reclamação à Junta de Recursos Tributários",
+          "url": "https://www.chapeco.sc.gov.br/conteudo/257/protocolo-de-reclamaCAo-A-junta-de-recursos-tributArios"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Requerimentos da Secretaria de Fazenda",
+          "url": "https://www.chapeco.sc.gov.br/conteudo/258/requerimentos"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Devolução ou Compensação de valores",
+          "url": "https://chapeco.sc.gov.br/conteudo/623/devolucao-ou-compensacao-de-valores-pagos-incorreta-ou-indevidamente"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Certidão de Cadastramento",
+          "url": "https://chapeco.sc.gov.br/conteudo/622/certidao-de-cadastramento"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Emissão da Guia de ITBI",
+          "url": "https://chapeco.sc.gov.br/conteudo/624/emissao-da-guia-de-recolhimento-do-de-itbi"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Simplifica Chapecó",
+          "url": "https://chapeco.sc.gov.br/conteudo/619/simplifica-chapeco-cadastro-de-empresas-viabilidade-e-alvaras"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Perguntas e Respostas Frequentes da Fiscalização (PDF)",
+          "url": "https://web.chapeco.sc.gov.br/documentos/Fiscaliza%C3%A7%C3%A3o/Perguntas%20e%20Respostas%20Frequentes.pdf"
+        },
+        {
+          "nome": "Prefeitura de Chapecó: Decreto nº 14.208/2005 (cita a Lei nº 170/1983)",
+          "url": "https://web.chapeco.sc.gov.br/documentos/Microempresas/Decreto%2014208%202005.pdf"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "SEF/SC: Certidão Negativa de Débitos Fiscais",
+          "url": "https://www.sef.sc.gov.br/servicos/servico/14/CND_-_Certid%C3%A3o_Negativa_de_D%C3%A9bitos_Fiscais"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: regularidade do empregador (FGTS)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        }
+      ]
     },
     {
       "cidade": "Colombo",
@@ -2039,6 +2162,20 @@
       ]
     },
     {
+      "cidade": "Guabiruba",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos do Imóvel",
+        "Autenticidade de Certidão"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-guabiruba",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "Guarapuava",
       "uf": "PR",
       "situacao": "em produção",
@@ -2280,6 +2417,20 @@
       ],
       "guia": null,
       "api": null,
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
+      "cidade": "Ilhota",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "CND de Econômico",
+        "CND de Imóvel"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-ilhota",
       "atualizadoEm": null,
       "fontesOficiais": []
     },
@@ -4268,6 +4419,20 @@
       ]
     },
     {
+      "cidade": "Penha",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos do Imóvel e Quitação de ITBI",
+        "Certidão de Débitos do Econômico"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-penha",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "Poá",
       "uf": "SP",
       "situacao": "em produção",
@@ -4363,6 +4528,20 @@
       "guia": "https://hathdata.com/certidao-negativa-municipal-porto-alegre",
       "api": "https://hathdata.com/api-cnd-porto-alegre",
       "atualizadoEm": "2026-11-10",
+      "fontesOficiais": []
+    },
+    {
+      "cidade": "Porto Belo",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos do Imóvel e Quitação de ITBI",
+        "Certidão de Valor Venal"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-porto-belo",
+      "atualizadoEm": null,
       "fontesOficiais": []
     },
     {
@@ -5370,6 +5549,20 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "São João Batista",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "CND de Econômico",
+        "CND de Imóvel"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-sao-joao-batista",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
+    {
       "cidade": "São José",
       "uf": "SC",
       "situacao": "em produção",
@@ -5839,6 +6032,20 @@
           "url": "https://www.taubate.sp.gov.br/noticias/fazenda/taubate-adota-sistema-do-emissor-nacional-para-nota-fiscal-de-servicos"
         }
       ]
+    },
+    {
+      "cidade": "Tijucas",
+      "uf": "SC",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débitos do Imóvel",
+        "Certidão de Débitos do Econômico"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-tijucas",
+      "atualizadoEm": null,
+      "fontesOficiais": []
     },
     {
       "cidade": "Touros",
