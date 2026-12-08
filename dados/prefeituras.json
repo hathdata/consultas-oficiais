@@ -2,7 +2,7 @@
   "fonte": "https://hathdata.com",
   "descricao": "Prefeituras atendidas, com a guia de cada cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-07",
+  "geradoEm": "2026-12-08",
   "total": 161,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "producao": 120,
@@ -6161,15 +6161,15 @@
       "fontesOficiais": [
         {
           "nome": "Prefeitura de Uberlândia (MG): Certidão de Débitos (portal SIAT)",
-          "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu&acronym=CERT_NEG"
+          "url": "https://cidadao.uberlandia.mg.gov.br/certidoes-publicas"
         },
         {
           "nome": "Prefeitura de Uberlândia (MG): Confirmar Autenticidade Certidão",
-          "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu&acronym=VALIDAR"
+          "url": "https://cidadao.uberlandia.mg.gov.br/certidoes-publicas"
         },
         {
           "nome": "Prefeitura de Uberlândia (MG): portal de serviços SIAT",
-          "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu"
+          "url": "https://cidadao.uberlandia.mg.gov.br/certidoes-publicas"
         },
         {
           "nome": "Prefeitura de Uberlândia (MG): Código Tributário Municipal consolidado e legislação complementar (até dezembro de 2021)",

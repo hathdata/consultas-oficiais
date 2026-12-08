@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-07",
-  "total": 5232,
+  "geradoEm": "2026-12-08",
+  "total": 5236,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -4393,6 +4393,18 @@
       ]
     },
     {
+      "url": "https://cidadao.uberlandia.mg.gov.br/certidoes-publicas",
+      "nome": "Prefeitura de Uberlândia (MG): Certidão de Débitos (portal SIAT)",
+      "dominio": "cidadao.uberlandia.mg.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-uberlandia",
+        "https://hathdata.com/certidao-negativa-municipal-uberlandia",
+        "https://hathdata.com/certidao-negativa-municipal-uberlandia",
+        "https://hathdata.com/api-cnd-uberlandia",
+        "https://hathdata.com/api-uberlandia-validar-certidao"
+      ]
+    },
+    {
       "url": "https://cidadaoonline.barretos.sp.gov.br/app/pages/certidao/negativa-debito",
       "nome": "Certidão Negativa de Débitos Municipal",
       "dominio": "cidadaoonline.barretos.sp.gov.br",
@@ -4933,6 +4945,14 @@
       "dominio": "compras.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/cagef-mg"
+      ]
+    },
+    {
+      "url": "https://comprot.fazenda.gov.br/comprotegov/site/index.html#ajax/processo-consulta.html",
+      "nome": "Ministério da Fazenda: COMPROT, Consulta de Processo",
+      "dominio": "comprot.fazenda.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-comprot-consulta-de-processo"
       ]
     },
     {
@@ -6139,6 +6159,14 @@
       "dominio": "divulgacandcontas.tse.jus.br",
       "citadaEm": [
         "https://hathdata.com/api-tse-candidaturas"
+      ]
+    },
+    {
+      "url": "https://divulgacandcontas.tse.jus.br/divulga/#/home",
+      "nome": "TSE: Divulgação de Candidaturas e Contas Eleitorais",
+      "dominio": "divulgacandcontas.tse.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tse-doadores-e-fornecedores"
       ]
     },
     {
@@ -13958,6 +13986,14 @@
       ]
     },
     {
+      "url": "https://portaldatransparencia.gov.br/busca",
+      "nome": "CGU: Portal da Transparência, busca",
+      "dominio": "portaldatransparencia.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cgu-busca-portal-da-transparencia"
+      ]
+    },
+    {
       "url": "https://portaldatransparencia.gov.br/cartoes/consulta",
       "nome": "CGU: Portal da Transparência, Cartões de Pagamento",
       "dominio": "portaldatransparencia.gov.br",
@@ -14025,6 +14061,7 @@
         "https://hathdata.com/api-cgu-cepim",
         "https://hathdata.com/api-cgu-acordos-de-leniencia",
         "https://hathdata.com/api-cgu-sancoes-portal-da-transparencia",
+        "https://hathdata.com/api-cgu-busca-portal-da-transparencia",
         "https://hathdata.com/consulta-empresarial-cnpj",
         "https://hathdata.com/risco-de-terceiros",
         "https://hathdata.com/monitoramento-de-fornecedores",
@@ -14198,46 +14235,6 @@
       "dominio": "portalsiat.sorocaba.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-sorocaba"
-      ]
-    },
-    {
-      "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do",
-      "nome": "Prefeitura de Uberlândia: portal SIAT",
-      "dominio": "portalsiat.uberlandia.mg.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/api-cnd-uberlandia"
-      ]
-    },
-    {
-      "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu",
-      "nome": "Prefeitura de Uberlândia (MG): portal de serviços SIAT",
-      "dominio": "portalsiat.uberlandia.mg.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-uberlandia"
-      ]
-    },
-    {
-      "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu&acronym=CERT_NEG",
-      "nome": "Prefeitura de Uberlândia (MG): Certidão de Débitos (portal SIAT)",
-      "dominio": "portalsiat.uberlandia.mg.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-uberlandia"
-      ]
-    },
-    {
-      "url": "http://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu&acronym=VALIDAR",
-      "nome": "Prefeitura de Uberlândia (MG): Confirmar Autenticidade Certidão",
-      "dominio": "portalsiat.uberlandia.mg.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-uberlandia"
-      ]
-    },
-    {
-      "url": "https://portalsiat.uberlandia.mg.gov.br/dsf_udi_portal/inicial.do?evento=montaMenu&acronym=VALIDAR",
-      "nome": "Prefeitura de Uberlândia: portal SIAT, Validar Certidões",
-      "dominio": "portalsiat.uberlandia.mg.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/api-uberlandia-validar-certidao"
       ]
     },
     {
@@ -32215,7 +32212,8 @@
       "nome": "gov.br: Consultar processo",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/api-receita-e-processo"
+        "https://hathdata.com/api-receita-e-processo",
+        "https://hathdata.com/api-comprot-consulta-de-processo"
       ]
     },
     {
@@ -32444,6 +32442,14 @@
       "citadaEm": [
         "https://hathdata.com/consulta-cnd-automatizada",
         "https://hathdata.com/api-cnd"
+      ]
+    },
+    {
+      "url": "https://www.gov.br/pt-br/servicos/realizar-cadastro-de-pessoas-juridicas-para-usufruto-dos-beneficios-fiscais-da-zona-franca-de-manaus",
+      "nome": "gov.br: Cadastro de pessoas jurídicas para os benefícios fiscais da Zona Franca de Manaus",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-suframa-situacao-cadastral"
       ]
     },
     {
@@ -32777,6 +32783,14 @@
       "dominio": "www.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-antt-multa-evasao-de-pedagio"
+      ]
+    },
+    {
+      "url": "https://www.gov.br/suframa/pt-br/sistemas/cadsuf/manual-cadsuf.pdf",
+      "nome": "SUFRAMA: Manual do CADSUF",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-suframa-situacao-cadastral"
       ]
     },
     {
@@ -37874,6 +37888,14 @@
       ]
     },
     {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13165.htm",
+      "nome": "Planalto: Lei nº 13.165/2015 (reforma eleitoral)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tse-doadores-e-fornecedores"
+      ]
+    },
+    {
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
       "nome": "Decreto nº 9.203/2017, art. 2º",
       "dominio": "www.planalto.gov.br",
@@ -38722,6 +38744,14 @@
         "https://hathdata.com/debitos-de-veiculos-da-frota",
         "https://hathdata.com/licenciamento-de-frota",
         "https://hathdata.com/ipva-de-frota"
+      ]
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
+      "nome": "Planalto: Lei nº 9.504/1997 (Lei das Eleições)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tse-doadores-e-fornecedores"
       ]
     },
     {
@@ -45631,6 +45661,14 @@
       "dominio": "www4.sefaz.pb.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-sefaz-pb-inscricao-estadual"
+      ]
+    },
+    {
+      "url": "https://www4.suframa.gov.br/cadsuf/#/situacao-cadastral",
+      "nome": "SUFRAMA: CADSUF, Consultar Situação Cadastral",
+      "dominio": "www4.suframa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-suframa-situacao-cadastral"
       ]
     },
     {

@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-07",
-  "total": 788,
+  "geradoEm": "2026-12-08",
+  "total": 786,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -217,17 +217,6 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-crf-fgts"
-    },
-    {
-      "nome": "Comprot / Processo",
-      "orgao": "Comprot",
-      "esfera": "federal",
-      "ufs": [],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
     },
     {
       "nome": "Conselho Federal de Contabilidade / Cadastro de Profissionais e Empresas",
@@ -5467,17 +5456,6 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-sefaz-sp-validar-comprovante-de-inscricao"
-    },
-    {
-      "nome": "SINTEGRA / SUFRAMA",
-      "orgao": "SINTEGRA",
-      "esfera": "estadual",
-      "ufs": [],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
     },
     {
       "nome": "SINTEGRA / Unificada",

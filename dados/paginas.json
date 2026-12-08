@@ -2,15 +2,15 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-07",
-  "total": 1728,
+  "geradoEm": "2026-12-08",
+  "total": 1731,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
     "API de CND por cidade": 113,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 567,
+    "consulta por órgão": 570,
     "consulta: comarca do TJMG": 298,
     "guia de cidade": 487,
     "guia e página de produto": 148,
@@ -1307,9 +1307,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1434+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1436+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1434+ consultas oficiais coletadas por automação em órgãos públicos, 1315+ com documento em PDF emitido na própria fonte e 15.631+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1436+ consultas oficiais coletadas por automação em órgãos públicos, 1317+ com documento em PDF emitido na própria fonte e 15.652+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -2627,6 +2627,15 @@
       "consultas": [
         "Portal da Transparência / Acordos de Leniência"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-cgu-busca-portal-da-transparencia",
+      "tipo": "consulta por órgão",
+      "titulo": "Busca no Portal da Transparência por CNPJ: API da CGU",
+      "h1": "Busca do Portal da Transparência: tudo o que cita o CNPJ, numa chamada",
+      "descricao": "",
+      "atualizadoEm": "2026-12-08",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-cgu-cartoes-de-pagamento",
@@ -6883,6 +6892,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-suframa-situacao-cadastral",
+      "tipo": "consulta por órgão",
+      "titulo": "SUFRAMA situação cadastral: consulta CADSUF por CNPJ",
+      "h1": "Situação cadastral na SUFRAMA: inscrição e credenciamento no CADSUF",
+      "descricao": "",
+      "atualizadoEm": "2026-12-08",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-suica-sancoes",
       "tipo": "consulta por órgão",
       "titulo": "API Sanções da Suíça: SECO, pessoas e empresas sancionadas",
@@ -7664,6 +7682,15 @@
       "h1": "API Certidões Eleitorais (TSE): cinco em uma API",
       "descricao": "API das certidões eleitorais do TSE: quitação eleitoral, crimes eleitorais, negativa de alistamento, dados do eleitor e ausência de débito da última eleição, emitidas no Autoatendimento Eleitoral.",
       "atualizadoEm": "2026-10-27",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-tse-doadores-e-fornecedores",
+      "tipo": "consulta por órgão",
+      "titulo": "Doadores e fornecedores de campanha TSE: consulta por CNPJ",
+      "h1": "Doadores e fornecedores de campanha: o CNPJ nas contas eleitorais do TSE",
+      "descricao": "",
+      "atualizadoEm": "2026-12-08",
       "consultas": []
     },
     {
@@ -16206,7 +16233,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1434+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1436+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -16278,7 +16305,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.434+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.436+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },
