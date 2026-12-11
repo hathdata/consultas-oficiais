@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-08",
-  "total": 786,
+  "geradoEm": "2026-12-11",
+  "total": 802,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -1040,30 +1040,56 @@
       "pagina": "https://hathdata.com/certidao-negativa-municipal-manaus"
     },
     {
-      "nome": "Prefeitura / AP / Macapá / Certidão Negativa de Débitos",
+      "nome": "Prefeitura / AP / Macapá / Validação de Certidão",
       "orgao": "Prefeitura",
       "esfera": "municipal",
       "ufs": [
         "AP"
       ],
       "entrada": [
-        "CNPJ"
+        "Código de validação"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-macapa-validar-certidao"
     },
     {
-      "nome": "Prefeitura / AP / Santana / Certidão Negativa de Débitos",
+      "nome": "Prefeitura / AP / Santana / Autenticidade de Documentos",
       "orgao": "Prefeitura",
       "esfera": "municipal",
       "ufs": [
         "AP"
       ],
       "entrada": [
-        "CNPJ"
+        "Código de autenticidade"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-santana-ap-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / AP / Mazagão / Autenticidade de Documento",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "AP"
+      ],
+      "entrada": [
+        "Código de autenticidade"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-mazagao-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / AP / Amapá / Autenticidade de Documento",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "AP"
+      ],
+      "entrada": [
+        "Código de autenticidade"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-amapa-validar-certidao"
     },
     {
       "nome": "Prefeitura / BA / Ilheus / Certidão Negativa de Débitos",
@@ -2420,17 +2446,18 @@
       "pagina": null
     },
     {
-      "nome": "Prefeitura / RN / Natal / Certidão Negativa de Débitos",
+      "nome": "Prefeitura / RN / Natal / Validar Certidão (Fazenda, Imóvel, Baixa e CADIN)",
       "orgao": "Prefeitura",
       "esfera": "municipal",
       "ufs": [
         "RN"
       ],
       "entrada": [
-        "CNPJ"
+        "Número",
+        "Código de validação"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-natal"
+      "pagina": "https://hathdata.com/api-natal-validar-certidao"
     },
     {
       "nome": "Prefeitura / RN / Touros / Certidão Negativa de Débitos",
@@ -5262,10 +5289,10 @@
       "ufs": [],
       "entrada": [
         "CNPJ",
-        "Página"
+        "Placa"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-frota-do-cnpj"
     },
     {
       "nome": "SENATRAN / Pedágio Eletrônico (Free Flow) / Detalhes",
@@ -5274,10 +5301,10 @@
       "ufs": [],
       "entrada": [
         "CNPJ",
-        "Chave Passagem"
+        "Passagem"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-pedagio-free-flow"
     },
     {
       "nome": "SENATRAN / Pedágio Eletrônico (Free Flow) / Listagem",
@@ -5286,10 +5313,10 @@
       "ufs": [],
       "entrada": [
         "CNPJ",
-        "Pagina"
+        "Placa"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-pedagio-free-flow"
     },
     {
       "nome": "SENATRAN / Consultar Recall Pendente",
@@ -5302,6 +5329,54 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-senatran-recall"
+    },
+    {
+      "nome": "SENATRAN / SNE / Painel da frota do CNPJ",
+      "orgao": "SENATRAN",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "CNPJ",
+        "e-CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-painel-da-frota"
+    },
+    {
+      "nome": "SENATRAN / SNE / Multas da frota (NIC, ações, desconto de 40%)",
+      "orgao": "SENATRAN",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "CNPJ",
+        "Placa"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-multas-da-frota"
+    },
+    {
+      "nome": "SENATRAN / SNE / Prazos, avisos e mensagens",
+      "orgao": "SENATRAN",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "CNPJ",
+        "Placa"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-prazos-e-avisos"
+    },
+    {
+      "nome": "SENATRAN / SNE / Documentos (NA, NP, boleto, foto, CRLV-e)",
+      "orgao": "SENATRAN",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "CNPJ",
+        "Referência"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-senatran-documentos-da-frota"
     },
     {
       "nome": "SINTEGRA / AL",
@@ -5458,6 +5533,17 @@
       "pagina": "https://hathdata.com/api-sefaz-sp-validar-comprovante-de-inscricao"
     },
     {
+      "nome": "SINTEGRA / EX (empresa domiciliada no exterior)",
+      "orgao": "SINTEGRA",
+      "esfera": "estadual",
+      "ufs": [],
+      "entrada": [
+        "CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sintegra-ex"
+    },
+    {
       "nome": "SINTEGRA / Unificada",
       "orgao": "SINTEGRA",
       "esfera": "estadual",
@@ -5550,6 +5636,18 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-tcu-certidao-consolidada"
+    },
+    {
+      "nome": "STF / Certidão de Objeto e Pé",
+      "orgao": "Tribunais superiores e outros",
+      "esfera": "judiciario",
+      "ufs": [],
+      "entrada": [
+        "Classe",
+        "Número do processo"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-stf-certidao-objeto-e-pe"
     },
     {
       "nome": "TJDF / Nada Consta",
@@ -6015,6 +6113,29 @@
       "pagina": "https://hathdata.com/api-radar-serpro-multas"
     },
     {
+      "nome": "PRF / CPAG / Multas por veículo",
+      "orgao": "PRF",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "Placa",
+        "RENAVAM"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-prf-multas"
+    },
+    {
+      "nome": "Pedágio free flow / Pedágio Digital, Siga Fácil (ARTESP) e CSG",
+      "orgao": "Pedágio free flow",
+      "esfera": "federal",
+      "ufs": [],
+      "entrada": [
+        "Placa"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-pedagio-free-flow"
+    },
+    {
       "nome": "CVM / Suspensão de Atividades (intermediação irregular)",
       "orgao": "CVM",
       "esfera": "federal",
@@ -6397,6 +6518,86 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-gafi-jurisdicoes-de-alto-risco"
+    },
+    {
+      "nome": "Prefeitura / MA / Caxias / Validação de Certidão de Débitos",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "MA"
+      ],
+      "entrada": [
+        "Número da certidão"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-caxias-ma-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / PB / Campina Grande / Autenticidade de Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "PB"
+      ],
+      "entrada": [
+        "Código de verificação"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-campina-grande-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / PB / João Pessoa / Validar Certidão",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "PB"
+      ],
+      "entrada": [
+        "Número da certidão",
+        "Código de autenticidade"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-joao-pessoa-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / PR / Telêmaco Borba / Certidão de Débito do Imóvel",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "PR"
+      ],
+      "entrada": [
+        "Cadastro imobiliário",
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-telemaco-borba-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / PR / Telêmaco Borba / Certidão de Tributos Mobiliários (Cadastro Econômico)",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "PR"
+      ],
+      "entrada": [
+        "Cadastro econômico"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-telemaco-borba-certidao-de-empresa"
+    },
+    {
+      "nome": "Prefeitura / PR / Telêmaco Borba / Autenticidade de Certidão Negativa de Débitos",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "PR"
+      ],
+      "entrada": [
+        "Número/ano"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-telemaco-borba-validar-certidao"
     },
     {
       "nome": "Prefeitura / RJ / Itaguaí / Certidão Negativa por CNPJ",

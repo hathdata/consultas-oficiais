@@ -2,12 +2,25 @@
   "fonte": "https://hathdata.com",
   "descricao": "Prefeituras atendidas, com a guia de cada cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-08",
-  "total": 161,
+  "geradoEm": "2026-12-11",
+  "total": 167,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
-  "producao": 120,
+  "producao": 128,
   "estados": 21,
   "prefeituras": [
+    {
+      "cidade": "Amapá",
+      "uf": "AP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Autenticidade de Documento"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-amapa",
+      "atualizadoEm": null,
+      "fontesOficiais": []
+    },
     {
       "cidade": "Anápolis",
       "uf": "GO",
@@ -854,6 +867,33 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Campina Grande",
+      "uf": "PB",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos (contribuinte)",
+        "Certidão de Débitos do Imóvel",
+        "Autenticidade de Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-campina-grande",
+      "api": "https://hathdata.com/api-cnd-campina-grande",
+      "atualizadoEm": "2026-11-10",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Campina Grande: Certidão de Débitos",
+          "url": "https://campinagrande.pb.gov.br/certidao-de-debitos/"
+        },
+        {
+          "nome": "Prefeitura de Campina Grande, Carta de Serviços: Certidão Negativa de Débitos",
+          "url": "https://campinagrande.pb.gov.br/cartadeservico/certidao-negativa-de-debitos/"
+        },
+        {
+          "nome": "Prefeitura de Campina Grande: Código Tributário Municipal, LC nº 116 atualizada",
+          "url": "https://campinagrande.pb.gov.br/codigo-tributario-municipal-lei-complementar-n-116-atualizada/"
+        }
+      ]
+    },
+    {
       "cidade": "Campinas",
       "uf": "SP",
       "situacao": "em produção",
@@ -1246,6 +1286,56 @@
         {
           "nome": "Sefin Caucaia: Nota Fiscal de Serviços Avulsa pelo Emissor Nacional",
           "url": "https://sefin.caucaia.ce.gov.br/caucaia-passa-a-emitir-nota-fiscal-de-servicos-avulsa-pelo-emissor-nacional-em-20-de-novembro/"
+        }
+      ]
+    },
+    {
+      "cidade": "Caxias",
+      "uf": "MA",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Débitos Municipais",
+        "Validação de Certidão de Débitos"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-caxias-ma",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura Municipal de Caxias (MA)",
+          "url": "https://caxias.ma.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Caxias: Sistema Tributário Municipal",
+          "url": "https://caxias.ma.gov.br/sistema-tributario-municipal/"
+        },
+        {
+          "nome": "Lei Complementar nº 022/2009 (Código Tributário do Município de Caxias)",
+          "url": "https://caxias.ma.gov.br/wp-content/uploads/2017/08/CTM-CAXIAS-022-2009-digitalizado.pdf"
+        },
+        {
+          "nome": "Leis que alteraram ou regulamentam o Código Tributário (arquivo da Prefeitura)",
+          "url": "https://caxias.ma.gov.br/wp-content/uploads/2019/09/legislacoes-que-alteraramregulamentam-o-codigo-tributa%CC%81rio-municipal.zip"
+        },
+        {
+          "nome": "Secretaria Municipal de Administração, Finanças, Planejamento e Gestão Fazendária",
+          "url": "https://caxias.ma.gov.br/secretaria-municipal-de-administracao-financas-planejamento-e-gestao-fazendaria/"
+        },
+        {
+          "nome": "Transação por Adesão 2026 (notícia oficial)",
+          "url": "https://caxias.ma.gov.br/2026/06/18/prefeitura-de-caxias-lanca-programa-inedito-com-ate-100-de-desconto-para-quitacao-de-dividas-municipais/"
+        },
+        {
+          "nome": "Diário Oficial do Município de Caxias",
+          "url": "https://caxias.ma.gov.br/dom/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "SEFAZ-MA",
+          "url": "https://portal.sefaz.ma.gov.br/"
         }
       ]
     },
@@ -1656,6 +1746,42 @@
         {
           "nome": "Prefeitura de Curitiba: CND Cidadão, validar ou consultar certidão",
           "url": "https://cnd-cidadao.curitiba.pr.gov.br/Certidao/ValidarCertidao"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Decreto nº 619/2021 (arts. 1º, 2º, 5º, 7º a 19)",
+          "url": "https://mid.curitiba.pr.gov.br/2021/00312231.pdf"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Decreto nº 48/2023, altera os arts. 1º, 5º e 14 do Decreto 619/2021",
+          "url": "https://mid.curitiba.pr.gov.br/2023/00392508.pdf"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Instrução Normativa nº 002/2021-SMF (itens 1.1, 2, 3, 5 e 8)",
+          "url": "https://mid.curitiba.pr.gov.br/2021/00312230.pdf"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Lei Complementar nº 134/2022, art. 6º, II (revoga o inciso XIII e os §§ 6º e 7º do art. 8º da LC 40/2001)",
+          "url": "https://mid.curitiba.pr.gov.br/2022/00361219.pdf"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Lei Complementar nº 40/2001, art. 92 (prazo de impugnação)",
+          "url": "https://mid.curitiba.pr.gov.br/2020/00293800.pdf"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Consulta de Débitos do Contribuinte (CDC)",
+          "url": "https://cdc.curitiba.pr.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Curitiba: Autorização Digital (procuração eletrônica da SMF)",
+          "url": "https://autorizacaodigital.curitiba.pr.gov.br"
+        },
+        {
+          "nome": "Planalto: Código Tributário Nacional, arts. 205 a 208",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Planalto: Lei nº 9.051/1995 (certidões para defesa de direitos)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9051.htm"
         }
       ]
     },
@@ -1950,6 +2076,30 @@
         {
           "nome": "Sefin Fortaleza: Consultas (processo, DAM, Simples Nacional)",
           "url": "https://www.sefin.fortaleza.ce.gov.br/servicos/1064"
+        },
+        {
+          "nome": "Código Tributário do Município de Fortaleza (LC nº 159/2013, atualizado até a LC nº 452/2025), arts. 142 a 145, 195 e 207 a 212-A",
+          "url": "https://www.sefin.fortaleza.ce.gov.br/anexoCT/24/fak3yj2cw.3541423/pdf/C%C3%B3digo%20Tribut%C3%A1rio%20do%20Munic%C3%ADpio%20de%20Fortaleza%20atualizado%20at%C3%A9%20Dez-2025%20-%20LC%20452-2025"
+        },
+        {
+          "nome": "Regulamento do Código Tributário de Fortaleza (Decreto nº 13.716/2015, consolidado), arts. 36, 205, 206, 240 a 242 e 534 a 563",
+          "url": "https://www.sefin.fortaleza.ce.gov.br/anexoCT/27/fjkmz54o4.20c1003/pdf/Regulamento%20CTMF%20-%20Consolidado%20at%C3%A9%2026-12-2023%2C%20anotado%20e%20comentado"
+        },
+        {
+          "nome": "GRPFOR: Validação de Certidão",
+          "url": "https://grpfor.sefin.fortaleza.ce.gov.br/grpfor/pagesPublic/certidoes/validarCertidaoPesquisa.seam"
+        },
+        {
+          "nome": "Sefin Fortaleza: Certidões",
+          "url": "https://www.sefin.fortaleza.ce.gov.br/servicos/1062"
+        },
+        {
+          "nome": "Sefin Fortaleza: Certidão Negativa (tipos e validade)",
+          "url": "https://www.sefin.fortaleza.ce.gov.br/Canal/16/Generico/1160/Ler"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966), arts. 205, 206 e 208",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
         }
       ]
     },
@@ -3329,14 +3479,73 @@
       ]
     },
     {
+      "cidade": "João Pessoa",
+      "uf": "PB",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão de Regularidade Fiscal (Pessoa)",
+        "Validar Certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-joao-pessoa",
+      "api": "https://hathdata.com/api-cnd-joao-pessoa",
+      "atualizadoEm": "2026-11-10",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de João Pessoa: Secretaria da Receita Municipal",
+          "url": "https://www.joaopessoa.pb.gov.br/secretaria/serem/"
+        },
+        {
+          "nome": "Portal de Serviços: Certidão Baixa da Inscrição Municipal",
+          "url": "https://receita.joaopessoa.pb.gov.br/dsf_jpa_portal/inicial.do?evento=montaMenu&acronym=CERTIDAOBAIXAINSCRICAOMUNICIPAL"
+        },
+        {
+          "nome": "Portal de Serviços: Comprovante de Inscrição e de Situação Cadastral",
+          "url": "https://receita.joaopessoa.pb.gov.br/dsf_jpa_portal/inicial.do?evento=montaMenu&acronym=COMPROVANTEINSCRICAOESITUACAOMUNICIPAL"
+        },
+        {
+          "nome": "Receita Municipal de João Pessoa: consulta de legislação (LC nº 53/2008, atualizada, arts. 40, 40-A, 43 a 46, 104 a 107-I, 132 a 143, 151, 152, 161 e 308)",
+          "url": "https://www.joaopessoa.pb.gov.br/pc/consultaLegislacao.xhtml?tipo=1"
+        },
+        {
+          "nome": "Portal de Serviços da Receita Municipal de João Pessoa",
+          "url": "https://receita.joaopessoa.pb.gov.br/portal-serem"
+        },
+        {
+          "nome": "Portal de Serviços: Certidão de regularidade fiscal - Imóvel",
+          "url": "https://receita.joaopessoa.pb.gov.br/dsf_jpa_portal/inicial.do?evento=montaMenu&acronym=EMITIRCERTIDAOFINANCEIRAIMO"
+        },
+        {
+          "nome": "Receita Municipal de João Pessoa: Domicílio Tributário Eletrônico (DTE)",
+          "url": "https://receita.joaopessoa.pb.gov.br/dte/paginas/portal"
+        },
+        {
+          "nome": "Receita Municipal de João Pessoa: ITBI-e",
+          "url": "https://receita.joaopessoa.pb.gov.br/itbi/paginas/portal/index.html"
+        },
+        {
+          "nome": "Prefeitura de João Pessoa: Secretaria da Receita Municipal",
+          "url": "https://www.joaopessoa.pb.gov.br/secretaria/serem/"
+        },
+        {
+          "nome": "Código Tributário Nacional, arts. 130, 151, 205 e 206",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Lei Complementar nº 116/2003, arts. 3º, 4º e 6º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+        }
+      ]
+    },
+    {
       "cidade": "Joinville",
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "Certidão Negativa de Débitos",
+        "Consulta de Débitos (parcelas em aberto e guia)"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-joinville",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-joinville",
       "atualizadoEm": "2026-11-10",
       "fontesOficiais": [
         {
@@ -3580,12 +3789,14 @@
     {
       "cidade": "Macapá",
       "uf": "AP",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "Emissão de Certidão (CND)",
+        "Certidão Nada Consta",
+        "Validação de Certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-macapa",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-macapa",
       "atualizadoEm": "2026-11-10",
       "fontesOficiais": [
         {
@@ -3668,6 +3879,46 @@
         {
           "nome": "DT-e de Manaus: acesso",
           "url": "https://dme.manaus.am.gov.br/login"
+        },
+        {
+          "nome": "Diário Oficial do Município de Manaus, edição 6354 (17/07/2026): Decreto nº 6.842/2026",
+          "url": "https://dom.manaus.am.gov.br/pdf/2026/julho/DOM%206354%2017.07.2026%20CAD%201.pdf"
+        },
+        {
+          "nome": "Diário Oficial do Município de Manaus, edição 6355 (20/07/2026): Decreto nº 6.844/2026 e Regulamento do ISSQN, arts. 4º a 6º",
+          "url": "https://dom.manaus.am.gov.br/pdf/2026/julho/DOM%206355%2020.07.2026%20CAD%201.pdf"
+        },
+        {
+          "nome": "Decreto nº 7.007/2003 (texto original, arts. 42 a 46)",
+          "url": "https://manausatende.manaus.am.gov.br/storage/webdisco/2021/05/12/outros/7acbdcd6199d612aac636d5d519738d9.pdf"
+        },
+        {
+          "nome": "Semef Atende: carta de serviço da emissão de CND",
+          "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=257"
+        },
+        {
+          "nome": "Semef Atende: carta de serviço da Validação da CND",
+          "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=1415"
+        },
+        {
+          "nome": "Semef Atende: carta da positiva com efeito de negativa (empresas)",
+          "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=1414"
+        },
+        {
+          "nome": "Lei nº 14.133/2021, art. 68, III (habilitação fiscal)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        },
+        {
+          "nome": "Código Tributário Nacional, arts. 151, 205 e 206",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Lei nº 6.830/1980 (execução fiscal), art. 9º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm"
+        },
+        {
+          "nome": "Lei Complementar nº 116/2003, arts. 3º, 4º e 6º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
         }
       ]
     },
@@ -3767,6 +4018,19 @@
           "url": "https://www.maua.sp.gov.br/Servicos/Detalhes/86"
         }
       ]
+    },
+    {
+      "cidade": "Mazagão",
+      "uf": "AP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Tributos Municipais",
+        "Autenticidade de Documento"
+      ],
+      "guia": null,
+      "api": "https://hathdata.com/api-cnd-mazagao",
+      "atualizadoEm": null,
+      "fontesOficiais": []
     },
     {
       "cidade": "Mogi das Cruzes",
@@ -3932,10 +4196,12 @@
       "uf": "RN",
       "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "Certidão de Débitos com a Fazenda Municipal",
+        "Certidão do CADIN Municipal",
+        "Certidão Imobiliária"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-natal",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-natal",
       "atualizadoEm": "2026-11-10",
       "fontesOficiais": [
         {
@@ -3953,6 +4219,38 @@
         {
           "nome": "Câmara Municipal do Natal",
           "url": "https://www.cmnat.rn.gov.br/"
+        },
+        {
+          "nome": "SEFIN Natal: página da secretaria, com o menu Certidões, Pendências e Devedores Inscritos",
+          "url": "https://natal.rn.gov.br/sefin/"
+        },
+        {
+          "nome": "SEFIN Natal: legislação tributária (Código Tributário e regulamentos)",
+          "url": "https://natal.rn.gov.br/sefin/legislacao.php"
+        },
+        {
+          "nome": "Lei nº 3.882/1989, Código Tributário do Município do Natal (versão da SEFIN): arts. 19, 58 e 59",
+          "url": "https://www.natal.rn.gov.br/sefin/legislacao/lei/lei3.882_39.pdf"
+        },
+        {
+          "nome": "Decreto nº 13.861/2026, parcelamento de créditos da Fazenda Municipal: arts. 1º, 3º, 4º, 6º e 8º",
+          "url": "https://www.natal.rn.gov.br/sefin/legislacao/decreto/decreto13861_2026.pdf"
+        },
+        {
+          "nome": "SEFIN Natal: Refis ISS Natal (Decreto nº 13.896/2026)",
+          "url": "https://natal.rn.gov.br/sefin/noticia.php?id=605255"
+        },
+        {
+          "nome": "SEFIN Natal: prazo final para parcelamentos em atraso (até 28/12/2026)",
+          "url": "https://natal.rn.gov.br/sefin/noticia.php?id=605268"
+        },
+        {
+          "nome": "Portal Directa da Prefeitura do Natal (acesso público)",
+          "url": "https://directa.natal.rn.gov.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966), arts. 151, 205 e 206",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
         }
       ]
     },
@@ -4848,6 +5146,14 @@
         {
           "nome": "SMFP: pedido de certidão de ISS",
           "url": "https://www2.rio.rj.gov.br/smf/forms/pesquisa.asp"
+        },
+        {
+          "nome": "Planalto: Código Tributário Nacional, arts. 205 a 208",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Diário Oficial do Município do Rio: Decreto Rio nº 53.949/2024 (Certidão de Visto Fiscal do ISS; Decreto 14.602/1996)",
+          "url": "https://doweb.rio.rj.gov.br/apifront/portal/edicoes/imprimir_materia/1033481/6376"
         }
       ]
     },
@@ -5140,6 +5446,46 @@
         {
           "nome": "Sefaz Salvador: emissão da Certidão de Baixa",
           "url": "https://servicosweb.sefaz.salvador.ba.gov.br/websitev2/Sistemas/CertidaoBaixa/Modulos/Principal/CertidaoBaixaEmissao.aspx"
+        },
+        {
+          "nome": "Lei nº 7.186/2006, Código Tributário e de Rendas do Município de Salvador (consolidado pela Sefaz): arts. 99-A, 126, 228 a 234, 277, 279, 280 e 281",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/storage/10753/CTRMS---CONSOLIDADO---ate-9.989-2026-e-Dec.-41.304.2025---COM-ATUALIZA%C3%87%C3%83O-ISEN%C3%87%C3%83O.pdf"
+        },
+        {
+          "nome": "Instrução Normativa Conjunta SEFAZ/PGMS nº 009/2022, arts. 1º, 4º, 5º e 6º",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/storage/6822/09-22---SEFAZ-PGMS.pdf"
+        },
+        {
+          "nome": "Sefaz Salvador: Certidão de Regularidade Fiscal de Imóvel",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/servico/certidao-regularidade-fiscal-imovel"
+        },
+        {
+          "nome": "Sefaz Salvador: sistema de emissão da certidão de imóvel (número da inscrição)",
+          "url": "https://servicosweb.sefaz.salvador.ba.gov.br/websitev2/Sistemas/CertidaoDebito/Modulos/Principal/CertidaoDebitoEmissaoFrm.aspx"
+        },
+        {
+          "nome": "PGMS: Certidão Negativa de Dívida Ativa para Inventário (novo canal Salvador Digital)",
+          "url": "https://www.pgms.salvador.ba.gov.br/portalpgms/solicitacao-certidao-negativa-divida-ativa-inventario/"
+        },
+        {
+          "nome": "Sefaz Salvador: Relatório de Pendências e Certidão",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/servico/relatorio-de-pendencias-e-certidao"
+        },
+        {
+          "nome": "Sefaz Salvador: CADIN Municipal (Lei nº 8.421/2013 e Decreto nº 24.419/2013)",
+          "url": "https://cadin.sefaz.salvador.ba.gov.br/CADIN/"
+        },
+        {
+          "nome": "Sefaz Salvador: serviços de ITIV",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/servico/ITIV"
+        },
+        {
+          "nome": "Sefaz Salvador: zonas de competência dos cartórios de registro de imóveis",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/servico/cartorios"
+        },
+        {
+          "nome": "Sefaz Salvador: emissão do DAM ISS para empresas sediadas fora de Salvador (LC nº 157/2016)",
+          "url": "https://www2.sefaz.salvador.ba.gov.br/servico/emissao-dam-iss"
         }
       ]
     },
@@ -5247,14 +5593,88 @@
     {
       "cidade": "Santana",
       "uf": "AP",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "Certidão Negativa de Débitos",
+        "Autenticidade de Documentos"
       ],
-      "guia": null,
+      "guia": "https://hathdata.com/certidao-negativa-municipal-santana-ap",
       "api": null,
-      "atualizadoEm": null,
-      "fontesOficiais": []
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Santana: site oficial",
+          "url": "https://santana.ap.gov.br/"
+        },
+        {
+          "nome": "Lei Complementar nº 59/2024: página em Atos Normativos",
+          "url": "https://santana.ap.gov.br/atos_normativos/lei-complementar-no-59-2024-institui-o-codigo-tributario-do-municipio-de-santana/"
+        },
+        {
+          "nome": "Lei Complementar nº 59/2024: texto assinado (PDF)",
+          "url": "https://santana.ap.gov.br/wp-content/uploads/2025/02/LEI-COMP-59_24-CODIGO-TRIBUTARIO.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 004/2010 (código revogado)",
+          "url": "https://santana.ap.gov.br/wp-content/uploads/2023/02/CODIGO-TRIBUTARIO-DE-SANTANA-LC-004-2010.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 65/2025",
+          "url": "https://santana.ap.gov.br/atos_normativos/lei-complementar-n-65-2025-pms-altera-o-codigo-tributario-municipal-2/"
+        },
+        {
+          "nome": "Lei Complementar nº 72/2025",
+          "url": "https://santana.ap.gov.br/atos_normativos/lei-complementar-no-72-2025-alteracao-do-codigo-tributario-municipal-de-santana/"
+        },
+        {
+          "nome": "Lei Complementar nº 75/2025",
+          "url": "https://santana.ap.gov.br/atos_normativos/lei-complementar-n-75-2025-altera-a-lei-complementar-no-59-de-30-de-dezembro-de-2024-codigo-tributario-municipal-de-santana/"
+        },
+        {
+          "nome": "Lei Complementar nº 083/2026 (REFIS 2026): página",
+          "url": "https://santana.ap.gov.br/atos_normativos/lei-complementar-n-083-2026-pms-institui-o-programa-de-recuperacao-fiscal-no-ambito-do-municipio-de-santana-refis-dispondo-sobre-o-parcelamento-e-o-desconto-nas-multas-e-juros-dos-debitos/"
+        },
+        {
+          "nome": "Lei Complementar nº 083/2026 (REFIS 2026): texto (PDF)",
+          "url": "https://santana.ap.gov.br/wp-content/uploads/2026/06/PROGRAMA_DE_RECUPERACAO_FISCAL_NO_AMBITO_DO_MUNICIPIO_DE_SANTANA.pdf"
+        },
+        {
+          "nome": "Prefeitura de Santana: Leis Complementares",
+          "url": "https://santana.ap.gov.br/normativa/lei/leicomplementar/"
+        },
+        {
+          "nome": "Prefeitura de Santana: Diário Oficial",
+          "url": "https://santana.ap.gov.br/diario-oficial/"
+        },
+        {
+          "nome": "Prefeitura de Santana: lançamento da Central de Atendimento ao Contribuinte",
+          "url": "https://santana.ap.gov.br/prefeitura-de-santana-lanca-a-central-de-atendimento-ao-contribuinte/"
+        },
+        {
+          "nome": "Prefeitura de Santana: Programa de Incentivo à Regularização Fiscal (2025)",
+          "url": "https://santana.ap.gov.br/prefeitura-de-santana-lanca-programa-de-incentivo-a-regularizacao-fiscal/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Lei nº 14.133/2021",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: CRF do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        }
+      ]
     },
     {
       "cidade": "Santana da Vargem",
@@ -6030,6 +6450,57 @@
         {
           "nome": "Prefeitura de Taubaté: Emissor Nacional para Nota Fiscal de Serviços",
           "url": "https://www.taubate.sp.gov.br/noticias/fazenda/taubate-adota-sistema-do-emissor-nacional-para-nota-fiscal-de-servicos"
+        }
+      ]
+    },
+    {
+      "cidade": "Telêmaco Borba",
+      "uf": "PR",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão Negativa de Débitos",
+        "Certidão de Débito do Imóvel",
+        "Certidão de Tributos Mobiliários (Cadastro Econômico)"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-telemaco-borba",
+      "api": "https://hathdata.com/api-cnd-telemaco-borba",
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Telêmaco Borba: site oficial",
+          "url": "https://telemacoborba.pr.gov.br/"
+        },
+        {
+          "nome": "Câmara Municipal (SAPL): Lei nº 1.190/1998, Código Tributário",
+          "url": "https://sapl.telemacoborba.pr.leg.br/norma/227"
+        },
+        {
+          "nome": "Câmara Municipal (SAPL): Lei nº 1.362/2002, que criou o art. 29-A",
+          "url": "https://sapl.telemacoborba.pr.leg.br/norma/394"
+        },
+        {
+          "nome": "Câmara Municipal (SAPL): Lei Complementar nº 90/2021",
+          "url": "https://sapl.telemacoborba.pr.leg.br/norma/2415"
+        },
+        {
+          "nome": "Câmara Municipal (SAPL): Lei nº 2.578/2025, transação",
+          "url": "https://sapl.telemacoborba.pr.leg.br/norma/2807"
+        },
+        {
+          "nome": "Prefeitura: Código Tributário com alterações",
+          "url": "https://telemacoborba.pr.gov.br/index.php/lei-1190-1998"
+        },
+        {
+          "nome": "Prefeitura: Legislação Tributária",
+          "url": "https://telemacoborba.pr.gov.br/index.php/servicos/empresas/legislacao-tributaria"
+        },
+        {
+          "nome": "Prefeitura: Decreto nº 32.933/2026 (NFS-e no Emissor Nacional)",
+          "url": "https://telemacoborba.pr.gov.br/images/pdfs/financas/D-32933-2026.pdf"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
         }
       ]
     },

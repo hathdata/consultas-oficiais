@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-08",
-  "total": 5236,
+  "geradoEm": "2026-12-11",
+  "total": 5326,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -20,6 +20,30 @@
       "dominio": "aacpdappls.net.ms.gov.br",
       "citadaEm": [
         "https://hathdata.com/compras-ms"
+      ]
+    },
+    {
+      "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7a2675fdf26e910204256b1f005348a7/d3cc39d3a6aeeda803256cc20066f1fb?OpenDocument",
+      "nome": "Regulamento do ICMS de MS, arts. 177 a 183 (Das Certidões Negativas)",
+      "dominio": "aacpdappls.net.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
+      "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/C%C3%B3digo%20Tribut%C3%A1rio?OpenView&ExpandView",
+      "nome": "Lei nº 1.810/1997 (código tributário de MS), Capítulo XIV, arts. 294 a 301",
+      "dominio": "aacpdappls.net.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
+      "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/e5c724b4c70cb1da04256b1f005348a8/4c0944085a3e821504257d9e003e80b0?OpenDocument",
+      "nome": "Resolução Conjunta SEFAZ/PGE nº 12/2014, consolidada",
+      "dominio": "aacpdappls.net.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
       ]
     },
     {
@@ -244,6 +268,14 @@
       "dominio": "acessoainformacao.senhordobonfim.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-senhor-do-bonfim"
+      ]
+    },
+    {
+      "url": "https://agencia.ac.gov.br/secretaria-da-fazenda-anuncia-alteracoes-que-facilitam-emissao-de-certidao-negativa-de-debitos-fiscais-estaduais/",
+      "nome": "Agência de Notícias do Acre: nova versão da CND (15/04/2025)",
+      "dominio": "agencia.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
       ]
     },
     {
@@ -485,6 +517,14 @@
       "dominio": "altamira.pa.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-altamira"
+      ]
+    },
+    {
+      "url": "https://amapa.ap.gov.br/",
+      "nome": "Prefeitura de Amapá (AP)",
+      "dominio": "amapa.ap.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-amapa"
       ]
     },
     {
@@ -1879,6 +1919,22 @@
       ]
     },
     {
+      "url": "https://auniao.pb.gov.br/servicos/doe/2013/setembro/diario-oficial-28-09-2013.pdf",
+      "nome": "Diário Oficial da Paraíba de 28/09/2013: publicação da Lei nº 10.094/2013",
+      "dominio": "auniao.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://autorizacaodigital.curitiba.pr.gov.br",
+      "nome": "Prefeitura de Curitiba: Autorização Digital (procuração eletrônica da SMF)",
+      "dominio": "autorizacaodigital.curitiba.pr.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba"
+      ]
+    },
+    {
       "url": "https://avare.sp.gov.br/divida-ativa-saiba-como-regularizar-situacao-e-evitar-inclusao-no-cadin/",
       "nome": "Prefeitura de Avaré: como regularizar a dívida ativa",
       "dominio": "avare.sp.gov.br",
@@ -1908,6 +1964,30 @@
       "dominio": "baixada.sei.rj.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-japeri"
+      ]
+    },
+    {
+      "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei2623_2022_44459.pdf",
+      "nome": "Decreto estadual nº 2.623/2022 (PA), regulamento do CADIN-PA, arts. 10 a 12",
+      "dominio": "bancodeleis.alepa.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pa"
+      ]
+    },
+    {
+      "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei6166_1998_95799.pdf",
+      "nome": "Lei estadual nº 6.166/1998 (PA), arts. 1º e 2º: validade de 180 dias e cassação",
+      "dominio": "bancodeleis.alepa.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pa"
+      ]
+    },
+    {
+      "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei8873_2019_64722.pdf",
+      "nome": "Lei estadual nº 8.873/2019 (PA), CADIN-PA, arts. 3º, 5º, 8º e 9º",
+      "dominio": "bancodeleis.alepa.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pa"
       ]
     },
     {
@@ -2124,6 +2204,22 @@
       "dominio": "belojardim.pe.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-belo-jardim"
+      ]
+    },
+    {
+      "url": "https://belt.al.ce.gov.br/index.php/legislacao-do-ceara/organizacao-tematica/direitos-humanos-e-cidadania/item/5974-lei-n-16-381-de-25-10-17-republicado-no-d-o-14-11-17",
+      "nome": "Lei estadual nº 16.381/2017 (Ceará), arts. 1º, 3º, 5º e 6º: garantia, positiva com efeito de negativa e suspensão no CADINE",
+      "dominio": "belt.al.ce.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ce"
+      ]
+    },
+    {
+      "url": "https://belt.al.ce.gov.br/index.php/legislacao-do-ceara/organizacao-tematica/orcamento-financas-e-tributacao/item/download/1366_28dc18992c79c07e95499b088684b6de",
+      "nome": "Lei estadual nº 12.411/1995 (Ceará), arts. 1º a 3º: CADINE e impedimentos",
+      "dominio": "belt.al.ce.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ce"
       ]
     },
     {
@@ -2648,6 +2744,14 @@
       ]
     },
     {
+      "url": "https://cadin.sefaz.salvador.ba.gov.br/CADIN/",
+      "nome": "Sefaz Salvador: CADIN Municipal (Lei nº 8.421/2013 e Decreto nº 24.419/2013)",
+      "dominio": "cadin.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
+      ]
+    },
+    {
       "url": "https://cajamar.sp.gov.br/carta-de-servicos/impostos-taxas-e-cadastro/empresa-mei-e-autonomo/certidao-negativa-de-debitos-taxas-e-issqn/",
       "nome": "Carta de Serviços: Certidão Negativa de Débitos, Taxas e ISSQN",
       "dominio": "cajamar.sp.gov.br",
@@ -2932,7 +3036,8 @@
       "nome": "Prefeitura de Campina Grande: Certidão de Débitos",
       "dominio": "campinagrande.pb.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-campina-grande"
+        "https://hathdata.com/certidao-negativa-municipal-campina-grande",
+        "https://hathdata.com/api-cnd-campina-grande"
       ]
     },
     {
@@ -3452,7 +3557,8 @@
       "nome": "Prefeitura de Caxias: Sistema Tributário Municipal",
       "dominio": "caxias.ma.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-caxias-ma"
+        "https://hathdata.com/certidao-negativa-municipal-caxias-ma",
+        "https://hathdata.com/api-cnd-caxias-ma"
       ]
     },
     {
@@ -3485,6 +3591,14 @@
       "dominio": "ccm.prefeitura.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/inscricao-municipal-pelo-cnpj"
+      ]
+    },
+    {
+      "url": "https://cdc.curitiba.pr.gov.br/",
+      "nome": "Prefeitura de Curitiba: Consulta de Débitos do Contribuinte (CDC)",
+      "dominio": "cdc.curitiba.pr.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba"
       ]
     },
     {
@@ -3650,17 +3764,21 @@
     },
     {
       "url": "https://centraldeajuda.serpro.gov.br/consultasenatran/infracao/",
-      "nome": "Serpro: dados do RENAINF",
+      "nome": "Serpro: Central de Ajuda da Consulta Senatran, infrações",
       "dominio": "centraldeajuda.serpro.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-documentos-da-frota",
         "https://hathdata.com/multas-de-veiculos-da-empresa"
       ]
     },
     {
       "url": "https://centraldeajuda.serpro.gov.br/sne/",
-      "nome": "Serpro: central de ajuda do SNE",
+      "nome": "Serpro: Central de Ajuda do SNE",
       "dominio": "centraldeajuda.serpro.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-painel-da-frota",
+        "https://hathdata.com/api-senatran-multas-da-frota",
+        "https://hathdata.com/api-senatran-prazos-e-avisos",
         "https://hathdata.com/multas-de-veiculos-da-empresa"
       ]
     },
@@ -3909,6 +4027,26 @@
       "dominio": "certidoes.ji-parana.ro.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-ji-parana"
+      ]
+    },
+    {
+      "url": "https://certidoes.stf.jus.br/",
+      "nome": "STF: Certidões, pedido de certidão",
+      "dominio": "certidoes.stf.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-stf-certidao-de-distribuicao",
+        "https://hathdata.com/api-stf-certidao-criminal",
+        "https://hathdata.com/api-stf-certidao-eleitoral",
+        "https://hathdata.com/api-stf-certidao-advogado",
+        "https://hathdata.com/api-stf-certidao-objeto-e-pe"
+      ]
+    },
+    {
+      "url": "https://certidoes.stf.jus.br/acompanhamento-de-pedido",
+      "nome": "STF: Certidões, acompanhamento de pedido",
+      "dominio": "certidoes.stf.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-stf-certidao-advogado"
       ]
     },
     {
@@ -4366,6 +4504,14 @@
       ]
     },
     {
+      "url": "https://cidadao.joinville.sc.gov.br/cidadao/joinville/portal/servicos/debitos?params=Ng%3D%3D",
+      "nome": "Prefeitura de Joinville: Portal do Cidadão, Consulta de Débitos",
+      "dominio": "cidadao.joinville.sc.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-joinville-debitos-em-aberto"
+      ]
+    },
+    {
       "url": "https://cidadao.maringa.pr.gov.br/portal-contribuinte/autenticar-documento",
       "nome": "Prefeitura de Maringá (PR): Autenticar Documento",
       "dominio": "cidadao.maringa.pr.gov.br",
@@ -4653,9 +4799,10 @@
     },
     {
       "url": "https://cnd.pbh.gov.br/CNDOnline/",
-      "nome": "Prefeitura de Belo Horizonte: CND Online (modalidades, autenticação, 2ª via, pendências do Simples Nacional)",
+      "nome": "Prefeitura de Belo Horizonte: CND Online",
       "dominio": "cnd.pbh.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-belo-horizonte",
         "https://hathdata.com/api-cnd-municipal",
         "https://hathdata.com/api-cnd-belo-horizonte",
@@ -5385,6 +5532,7 @@
       "dominio": "consultapublica.sefaz.ce.gov.br",
       "citadaEm": [
         "https://hathdata.com/cnd-estadual-ce",
+        "https://hathdata.com/cnd-estadual-ce",
         "https://hathdata.com/certidao-negativa-municipal-maracanau",
         "https://hathdata.com/certidao-negativa-municipal-crato",
         "https://hathdata.com/certidao-negativa-municipal-itapipoca",
@@ -5412,6 +5560,7 @@
       "dominio": "consultapublica.sefaz.ce.gov.br",
       "citadaEm": [
         "https://hathdata.com/validar-certidao",
+        "https://hathdata.com/cnd-estadual-ce",
         "https://hathdata.com/cnd-estadual-ce",
         "https://hathdata.com/api-sefaz-ce-validar-certidao"
       ]
@@ -5589,6 +5738,14 @@
         "https://hathdata.com/certidao-negativa-municipal-cotia",
         "https://hathdata.com/api-cotia-ficha-cadastral",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj"
+      ]
+    },
+    {
+      "url": "https://cpag.prf.gov.br/multas",
+      "nome": "PRF: CPAG, Consulta e Pagamento de Multas",
+      "dominio": "cpag.prf.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-prf-multas"
       ]
     },
     {
@@ -6137,6 +6294,19 @@
       ]
     },
     {
+      "url": "https://directa.natal.rn.gov.br/",
+      "nome": "Portal Directa da Prefeitura do Natal (acesso público)",
+      "dominio": "directa.natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal",
+        "https://hathdata.com/api-cnd-natal",
+        "https://hathdata.com/api-natal-certidao-cadin",
+        "https://hathdata.com/api-natal-certidao-de-imovel",
+        "https://hathdata.com/api-natal-certidao-de-baixa",
+        "https://hathdata.com/api-natal-validar-certidao"
+      ]
+    },
+    {
       "url": "https://dividaaberta.pgfn.gov.br/",
       "nome": "PGFN: Dívida Aberta (consulta de inscritos em dívida ativa da União)",
       "dominio": "dividaaberta.pgfn.gov.br",
@@ -6232,6 +6402,22 @@
       "dominio": "dom.cidadeocidental.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-cidade-ocidental"
+      ]
+    },
+    {
+      "url": "https://dom.manaus.am.gov.br/pdf/2026/julho/DOM%206354%2017.07.2026%20CAD%201.pdf",
+      "nome": "Diário Oficial do Município de Manaus, edição 6354 (17/07/2026): Decreto nº 6.842/2026",
+      "dominio": "dom.manaus.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus"
+      ]
+    },
+    {
+      "url": "https://dom.manaus.am.gov.br/pdf/2026/julho/DOM%206355%2020.07.2026%20CAD%201.pdf",
+      "nome": "Diário Oficial do Município de Manaus, edição 6355 (20/07/2026): Decreto nº 6.844/2026 e Regulamento do ISSQN, arts. 4º a 6º",
+      "dominio": "dom.manaus.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus"
       ]
     },
     {
@@ -6331,6 +6517,14 @@
       ]
     },
     {
+      "url": "https://doweb.rio.rj.gov.br/apifront/portal/edicoes/imprimir_materia/1033481/6376",
+      "nome": "Diário Oficial do Município do Rio: Decreto Rio nº 53.949/2024 (Certidão de Visto Fiscal do ISS; Decreto 14.602/1996)",
+      "dominio": "doweb.rio.rj.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro"
+      ]
+    },
+    {
       "url": "https://dte.lucasdorioverde.mt.gov.br/portal/login",
       "nome": "DT-e, Domicílio Tributário Eletrônico",
       "dominio": "dte.lucasdorioverde.mt.gov.br",
@@ -6408,6 +6602,30 @@
       "dominio": "ecidadao.setelagoas.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-sete-lagoas"
+      ]
+    },
+    {
+      "url": "https://ecidadeonline.campinagrande.pb.gov.br/certidaoautentica.php?aWRfdXN1YXJpbz0mbm9tZXVzdWFyaW89",
+      "nome": "e-Cidade Online de Campina Grande: autenticidade de certidão",
+      "dominio": "ecidadeonline.campinagrande.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-campina-grande-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://ecidadeonline.campinagrande.pb.gov.br/certidaoimovel003.php?aWRfdXN1YXJpbz0mbm9tZXVzdWFyaW89",
+      "nome": "e-Cidade Online de Campina Grande: certidão por imóvel",
+      "dominio": "ecidadeonline.campinagrande.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-campina-grande-certidao-de-imovel"
+      ]
+    },
+    {
+      "url": "https://ecidadeonline.campinagrande.pb.gov.br/certidaonome003.php?aWRfdXN1YXJpbz0mbm9tZXVzdWFyaW89",
+      "nome": "e-Cidade Online de Campina Grande: certidão por contribuinte",
+      "dominio": "ecidadeonline.campinagrande.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-campina-grande"
       ]
     },
     {
@@ -6779,7 +6997,8 @@
       "nome": "TJSP: eproc, Consulta Processual",
       "dominio": "eproc-consulta.tjsp.jus.br",
       "citadaEm": [
-        "https://hathdata.com/api-tjsp-processos"
+        "https://hathdata.com/api-tjsp-processos",
+        "https://hathdata.com/api-tjsp-processos-2-grau"
       ]
     },
     {
@@ -6829,6 +7048,14 @@
       "dominio": "eproc1g.tjse.jus.br",
       "citadaEm": [
         "https://hathdata.com/api-tjse-processos"
+      ]
+    },
+    {
+      "url": "https://eproc2g-consulta.tjsp.jus.br/eproc/externo_controlador.php?acao=tjsp@consulta_publica_eproc/consultar&tipoConsulta=CP",
+      "nome": "TJSP: eproc 2º grau, Consulta Processual",
+      "dominio": "eproc2g-consulta.tjsp.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjsp-processos-2-grau"
       ]
     },
     {
@@ -7883,6 +8110,7 @@
       "nome": "Sefin Belém: Certidão Negativa de Débito",
       "dominio": "financas.belem.pa.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-belem",
         "https://hathdata.com/certidao-negativa-municipal-belem"
       ]
     },
@@ -8713,6 +8941,7 @@
       "nome": "GRPFOR: Validação de Certidão",
       "dominio": "grpfor.sefin.fortaleza.ce.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza"
       ]
     },
@@ -10903,7 +11132,8 @@
       "nome": "Prefeitura de Macapá: página inicial e menu de serviços",
       "dominio": "macapa.ap.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-macapa"
+        "https://hathdata.com/certidao-negativa-municipal-macapa",
+        "https://hathdata.com/api-cnd-macapa"
       ]
     },
     {
@@ -10995,6 +11225,14 @@
       ]
     },
     {
+      "url": "https://manausatende.manaus.am.gov.br/storage/webdisco/2021/05/12/outros/7acbdcd6199d612aac636d5d519738d9.pdf",
+      "nome": "Decreto nº 7.007/2003 (texto original, arts. 42 a 46)",
+      "dominio": "manausatende.manaus.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus"
+      ]
+    },
+    {
       "url": "https://manualdemarcas.inpi.gov.br/projects/manual/wiki/03_Como_formular_pedido_de_registro_ou_peti%C3%A7%C3%A3o_de_marca",
       "nome": "INPI: Manual de Marcas, como formular pedido e acompanhar",
       "dominio": "manualdemarcas.inpi.gov.br",
@@ -11035,6 +11273,14 @@
       ]
     },
     {
+      "url": "https://mazagao.ap.gov.br/servicos",
+      "nome": "Prefeitura de Mazagão: Serviços",
+      "dominio": "mazagao.ap.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-mazagao"
+      ]
+    },
+    {
       "url": "https://meriti.rj.gov.br/inicio/secretaria-municipal-fazenda/",
       "nome": "Prefeitura de São João de Meriti: Secretaria Municipal de Fazenda",
       "dominio": "meriti.rj.gov.br",
@@ -11047,6 +11293,7 @@
       "nome": "Prefeitura de Curitiba: Código Tributário Municipal (Lei Complementar nº 40/2001)",
       "dominio": "mid.curitiba.pr.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba",
         "https://hathdata.com/certidao-negativa-municipal-curitiba"
       ]
     },
@@ -11055,12 +11302,30 @@
       "nome": "Prefeitura de Curitiba: Instrução Normativa nº 002/2021-SMF",
       "dominio": "mid.curitiba.pr.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba",
         "https://hathdata.com/certidao-negativa-municipal-curitiba"
       ]
     },
     {
       "url": "https://mid.curitiba.pr.gov.br/2021/00312231.pdf",
       "nome": "Prefeitura de Curitiba: Decreto nº 619/2021 (certidão de débitos tributários e dívida ativa)",
+      "dominio": "mid.curitiba.pr.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba",
+        "https://hathdata.com/certidao-negativa-municipal-curitiba"
+      ]
+    },
+    {
+      "url": "https://mid.curitiba.pr.gov.br/2022/00361219.pdf",
+      "nome": "Prefeitura de Curitiba: Lei Complementar nº 134/2022, art. 6º, II (revoga o inciso XIII e os §§ 6º e 7º do art. 8º da LC 40/2001)",
+      "dominio": "mid.curitiba.pr.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba"
+      ]
+    },
+    {
+      "url": "https://mid.curitiba.pr.gov.br/2023/00392508.pdf",
+      "nome": "Prefeitura de Curitiba: Decreto nº 48/2023, altera os arts. 1º, 5º e 14 do Decreto 619/2021",
       "dominio": "mid.curitiba.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-curitiba"
@@ -11155,6 +11420,39 @@
       ]
     },
     {
+      "url": "https://natal.rn.gov.br/sefin/",
+      "nome": "SEFIN Natal: página da secretaria, com o menu Certidões, Pendências e Devedores Inscritos",
+      "dominio": "natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal",
+        "https://hathdata.com/api-cnd-natal"
+      ]
+    },
+    {
+      "url": "https://natal.rn.gov.br/sefin/legislacao.php",
+      "nome": "SEFIN Natal: legislação tributária (Código Tributário e regulamentos)",
+      "dominio": "natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal"
+      ]
+    },
+    {
+      "url": "https://natal.rn.gov.br/sefin/noticia.php?id=605255",
+      "nome": "SEFIN Natal: Refis ISS Natal (Decreto nº 13.896/2026)",
+      "dominio": "natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal"
+      ]
+    },
+    {
+      "url": "https://natal.rn.gov.br/sefin/noticia.php?id=605268",
+      "nome": "SEFIN Natal: prazo final para parcelamentos em atraso (até 28/12/2026)",
+      "dominio": "natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal"
+      ]
+    },
+    {
       "url": "https://navegantes.sc.gov.br/",
       "nome": "Prefeitura de Navegantes: site oficial",
       "dominio": "navegantes.sc.gov.br",
@@ -11184,6 +11482,14 @@
       "dominio": "navegantes.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-navegantes"
+      ]
+    },
+    {
+      "url": "https://nca.pge.pa.gov.br/",
+      "nome": "PGE-PA: reconhecimento de prescrição e carta de anuência",
+      "dominio": "nca.pge.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pa"
       ]
     },
     {
@@ -13581,6 +13887,17 @@
       ]
     },
     {
+      "url": "https://portal.stf.jus.br/publicacoes/autenticarDocumentos.asp",
+      "nome": "STF: autenticação de documentos",
+      "dominio": "portal.stf.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-stf-certidao-de-distribuicao",
+        "https://hathdata.com/api-stf-certidao-criminal",
+        "https://hathdata.com/api-stf-certidao-eleitoral",
+        "https://hathdata.com/api-stf-certidao-objeto-e-pe"
+      ]
+    },
+    {
       "url": "https://portal.tatui.sp.gov.br/",
       "nome": "Prefeitura da Estância Turística de Tatuí",
       "dominio": "portal.tatui.sp.gov.br",
@@ -14151,10 +14468,19 @@
       ]
     },
     {
+      "url": "https://portaldocontribuinte.pge.ce.gov.br/",
+      "nome": "PGE-CE, Portal do Contribuinte: lista de devedores, parcelamentos e protesto",
+      "dominio": "portaldocontribuinte.pge.ce.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ce"
+      ]
+    },
+    {
       "url": "https://portaldocontribuinte.pge.ce.gov.br/certidoes",
       "nome": "PGE-CE: certidão negativa e Certificado de Regularidade",
       "dominio": "portaldocontribuinte.pge.ce.gov.br",
       "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ce",
         "https://hathdata.com/cnd-estadual-ce"
       ]
     },
@@ -14211,6 +14537,10 @@
       "nome": "Senatran: Portal de Serviços",
       "dominio": "portalservicos.senatran.serpro.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-painel-da-frota",
+        "https://hathdata.com/api-senatran-frota-do-cnpj",
+        "https://hathdata.com/api-senatran-pedagio-free-flow",
+        "https://hathdata.com/api-senatran-documentos-da-frota",
         "https://hathdata.com/consulta-veicular-placa",
         "https://hathdata.com/consulta-renavam",
         "https://hathdata.com/multas-de-veiculos-da-empresa",
@@ -14376,6 +14706,7 @@
       "dominio": "prefeitura.belem.pa.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-belem",
+        "https://hathdata.com/certidao-negativa-municipal-belem",
         "https://hathdata.com/certidao-negativa-iptu"
       ]
     },
@@ -14512,9 +14843,10 @@
     },
     {
       "url": "https://prefeitura.pbh.gov.br/fazenda/divida-ativa",
-      "nome": "Prefeitura de Belo Horizonte, Fazenda: Dívida Ativa e orientações sobre a CND",
+      "nome": "Prefeitura de Belo Horizonte: Dívida Ativa, orientações gerais da CND",
       "dominio": "prefeitura.pbh.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-belo-horizonte"
       ]
     },
@@ -14644,6 +14976,7 @@
       "nome": "Prefeitura de São Paulo: Certidão Conjunta de Débitos de Tributos Mobiliários",
       "dominio": "prefeitura.sp.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-sao-paulo",
         "https://hathdata.com/api-cnd-municipal",
         "https://hathdata.com/api-cnd-sao-paulo",
@@ -14676,9 +15009,10 @@
     },
     {
       "url": "https://prefeitura.sp.gov.br/web/fazenda/w/servicos/certidoes/28638",
-      "nome": "Prefeitura de São Paulo, Fazenda: validade das certidões (Portaria SF nº 182/2021)",
+      "nome": "Prefeitura de São Paulo: validade das certidões (Portaria SF nº 182/2021)",
       "dominio": "prefeitura.sp.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-sao-paulo"
       ]
     },
@@ -15273,6 +15607,40 @@
       "dominio": "receita.joaopessoa.pb.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
+      ]
+    },
+    {
+      "url": "https://receita.joaopessoa.pb.gov.br/dsf_jpa_portal/inicial.do?evento=montaMenu&acronym=EMITIRCERTIDAOFINANCEIRAIMO",
+      "nome": "Portal de Serviços: Certidão de regularidade fiscal - Imóvel",
+      "dominio": "receita.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
+      ]
+    },
+    {
+      "url": "https://receita.joaopessoa.pb.gov.br/dte/paginas/portal",
+      "nome": "Receita Municipal de João Pessoa: Domicílio Tributário Eletrônico (DTE)",
+      "dominio": "receita.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
+      ]
+    },
+    {
+      "url": "https://receita.joaopessoa.pb.gov.br/itbi/paginas/portal/index.html",
+      "nome": "Receita Municipal de João Pessoa: ITBI-e",
+      "dominio": "receita.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
+      ]
+    },
+    {
+      "url": "https://receita.joaopessoa.pb.gov.br/portal-serem",
+      "nome": "Portal de Serviços da Receita Municipal de João Pessoa",
+      "dominio": "receita.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa",
+        "https://hathdata.com/api-cnd-joao-pessoa",
+        "https://hathdata.com/api-joao-pessoa-validar-certidao"
       ]
     },
     {
@@ -16306,7 +16674,8 @@
       "nome": "Prefeitura de Santana: site oficial",
       "dominio": "santana.ap.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-santana-ap"
+        "https://hathdata.com/certidao-negativa-municipal-santana-ap",
+        "https://hathdata.com/api-cnd-santana-ap"
       ]
     },
     {
@@ -19154,6 +19523,46 @@
       ]
     },
     {
+      "url": "https://sefaz.ac.gov.br/2021/?p=12089",
+      "nome": "Lei Complementar nº 7/1982, arts. 251 e 252",
+      "dominio": "sefaz.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
+      "url": "https://sefaz.ac.gov.br/2021/?p=24450",
+      "nome": "Sefaz-AC: carta de serviços, Certidão Negativa de Débito",
+      "dominio": "sefaz.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
+      "url": "https://sefaz.ac.gov.br/2021/?p=24539",
+      "nome": "Sefaz-AC: carta de serviços, Certidão Negativa de Débito Inventário",
+      "dominio": "sefaz.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
+      "url": "https://sefaz.ac.gov.br/2021/?p=24544",
+      "nome": "Sefaz-AC: carta de serviços, Certidão da Dívida Ativa",
+      "dominio": "sefaz.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
+      "url": "https://sefaz.ac.gov.br/2021/?p=6026",
+      "nome": "Decreto nº 462/1987, arts. 171 a 177 (Da Certidão Negativa)",
+      "dominio": "sefaz.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
       "url": "https://sefaz.alagoinhas.ba.gov.br/",
       "nome": "Portal de serviços da Secretaria Municipal da Fazenda",
       "dominio": "sefaz.alagoinhas.ba.gov.br",
@@ -19439,6 +19848,7 @@
       "dominio": "sefazonline.ac.gov.br",
       "citadaEm": [
         "https://hathdata.com/cnd-estadual-ac",
+        "https://hathdata.com/cnd-estadual-ac",
         "https://hathdata.com/api-sefaz-ac-certidao"
       ]
     },
@@ -19448,6 +19858,14 @@
       "dominio": "sefazonline.ac.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-sefaz-ac-inscricao-estadual"
+      ]
+    },
+    {
+      "url": "https://sefazonline.ac.gov.br/sefazonline/app.wpcndreimpressao",
+      "nome": "Sefaz-AC: Sefaz Online, Reimpressão de CND",
+      "dominio": "sefazonline.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
       ]
     },
     {
@@ -19551,6 +19969,7 @@
       "nome": "Sefin e Cinbesa: Manual de Usuário da Certidão Negativa de Débitos (CNDe)",
       "dominio": "sefin.belem.pa.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-belem",
         "https://hathdata.com/certidao-negativa-municipal-belem"
       ]
     },
@@ -19804,8 +20223,32 @@
       ]
     },
     {
+      "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=1414",
+      "nome": "Semef Atende: carta da positiva com efeito de negativa (empresas)",
+      "dominio": "semefatende.manaus.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus"
+      ]
+    },
+    {
+      "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=1415",
+      "nome": "Semef Atende: carta de serviço da Validação da CND",
+      "dominio": "semefatende.manaus.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus"
+      ]
+    },
+    {
       "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=1424",
       "nome": "Semef Atende: restrição de CND do Simples Nacional",
+      "dominio": "semefatende.manaus.am.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus"
+      ]
+    },
+    {
+      "url": "https://semefatende.manaus.am.gov.br/inventario.php?id=257",
+      "nome": "Semef Atende: carta de serviço da emissão de CND",
       "dominio": "semefatende.manaus.am.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-manaus"
@@ -20278,11 +20721,20 @@
       ]
     },
     {
+      "url": "https://servicos.efazenda.ms.gov.br/pndfis/",
+      "nome": "Sefaz-MS: PNDFIS, Certidão Tributária (emissão e autenticação)",
+      "dominio": "servicos.efazenda.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
       "url": "https://servicos.efazenda.ms.gov.br/pndfis/Home/Autenticacao",
       "nome": "Sefaz-MS: autenticação da certidão",
       "dominio": "servicos.efazenda.ms.gov.br",
       "citadaEm": [
         "https://hathdata.com/validar-certidao",
+        "https://hathdata.com/cnd-estadual-ms",
         "https://hathdata.com/cnd-estadual-ms",
         "https://hathdata.com/api-sefaz-ms-certidao",
         "https://hathdata.com/api-sefaz-ms-validar-certidao"
@@ -20293,6 +20745,7 @@
       "nome": "Sefaz-MS: Emissão de Certidão Tributária (PNDFIS)",
       "dominio": "servicos.efazenda.ms.gov.br",
       "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms",
         "https://hathdata.com/cnd-estadual-ms",
         "https://hathdata.com/api-sefaz-ms-certidao"
       ]
@@ -21214,6 +21667,14 @@
       ]
     },
     {
+      "url": "https://servicos.to.gov.br/servico_detalhado.aspx?cod_assunto_documento_tipo=8256",
+      "nome": "Portal de Serviços do Tocantins: Solicitar Emissão de Certidão (CND/CPEN)",
+      "dominio": "servicos.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-to"
+      ]
+    },
+    {
       "url": "https://servicos.ubatuba.sp.gov.br/",
       "nome": "Serviços ao cidadão (Pesquisa de Débito, ITBI)",
       "dominio": "servicos.ubatuba.sp.gov.br",
@@ -21432,6 +21893,14 @@
     {
       "url": "https://servicosweb.sefaz.salvador.ba.gov.br/WebsiteV2/Sistemas/CertidaoDadosCadastrais/Modulos/Principal/CertidaoDadosCadastraisFrm.aspx",
       "nome": "Sefaz Salvador: emissão da Certidão de Dados Cadastrais",
+      "dominio": "servicosweb.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
+      ]
+    },
+    {
+      "url": "https://servicosweb.sefaz.salvador.ba.gov.br/websitev2/Sistemas/CertidaoDebito/Modulos/Principal/CertidaoDebitoEmissaoFrm.aspx",
+      "nome": "Sefaz Salvador: sistema de emissão da certidão de imóvel (número da inscrição)",
       "dominio": "servicosweb.sefaz.salvador.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-salvador"
@@ -21865,6 +22334,14 @@
     {
       "url": "http://siat.belem.pa.gov.br:8081/cadastro/pages/certidao/certidaoNaoCadastroMobiliario.jsf",
       "nome": "SIAT Belém: Certidão de Não Cadastro Mobiliário",
+      "dominio": "siat.belem.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-belem"
+      ]
+    },
+    {
+      "url": "http://siat.belem.pa.gov.br:8081/legislacao/pages/legislacao/documentoConsultar.jsf",
+      "nome": "SIAT Belém, Consultar legislação: Nota do Secretário de Finanças nº 1, de 01/12/2009 (procedimentos para emissão de certidões) e Lei nº 7.056/1977",
       "dominio": "siat.belem.pa.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-belem"
@@ -22594,6 +23071,14 @@
       ]
     },
     {
+      "url": "https://sigafacil.artesp.sp.gov.br/",
+      "nome": "ARTESP: Siga Fácil, consulta por placa",
+      "dominio": "sigafacil.artesp.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-pedagio-free-flow"
+      ]
+    },
+    {
       "url": "https://siged.manaus.am.gov.br/cadastrousuarioexterno/Default.aspx",
       "nome": "SIGED: cadastro de usuário externo",
       "dominio": "siged.manaus.am.gov.br",
@@ -22848,6 +23333,7 @@
       "nome": "Cinbesa: Certifica, autenticação de certidões",
       "dominio": "sistemas.belem.pa.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-belem",
         "https://hathdata.com/certidao-negativa-municipal-belem"
       ]
     },
@@ -23303,7 +23789,8 @@
       "dominio": "solucoes.receita.fazenda.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-receita-cartao-cnpj",
-        "https://hathdata.com/api-receita-qsa"
+        "https://hathdata.com/api-receita-qsa",
+        "https://hathdata.com/api-sintegra-ex"
       ]
     },
     {
@@ -25356,6 +25843,22 @@
       ]
     },
     {
+      "url": "https://www.ac.gov.br/servico/certidao-negativa-de-debito-sefaz",
+      "nome": "Portal ac.gov.br: Certidão Negativa de Débito (SEFAZ)",
+      "dominio": "www.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
+      "url": "https://www.ac.gov.br/servico/certidao-negativa-de-debitos-pge",
+      "nome": "Portal ac.gov.br: Certidão negativa de débitos (PGE)",
+      "dominio": "www.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
+      ]
+    },
+    {
       "url": "https://www.acailandia.ma.gov.br/diariooficial",
       "nome": "Diário Oficial do Município",
       "dominio": "www.acailandia.ma.gov.br",
@@ -25547,6 +26050,22 @@
         "https://hathdata.com/ipva-de-frota",
         "https://hathdata.com/tabela-fipe-frota",
         "https://hathdata.com/comunicacao-de-venda-de-veiculo"
+      ]
+    },
+    {
+      "url": "https://www.al.to.leg.br/arquivo/60825",
+      "nome": "Lei estadual nº 1.288/2001 (Tocantins), arts. 62 a 70: dívida ativa e certidão de tributo estadual",
+      "dominio": "www.al.to.leg.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-to"
+      ]
+    },
+    {
+      "url": "https://www.al.to.leg.br/arquivo/68306",
+      "nome": "Lei estadual nº 1.287/2001 (Código Tributário do Tocantins), art. 93, XII, e Anexo IV, tabela 4, item 4.1",
+      "dominio": "www.al.to.leg.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-to"
       ]
     },
     {
@@ -31006,7 +31525,8 @@
       "citadaEm": [
         "https://hathdata.com/analise-de-credito-pj",
         "https://hathdata.com/limite-de-credito-para-cliente",
-        "https://hathdata.com/cadastro-positivo"
+        "https://hathdata.com/cadastro-positivo",
+        "https://hathdata.com/seguranca-e-lgpd"
       ]
     },
     {
@@ -31117,9 +31637,11 @@
     },
     {
       "url": "https://www.gov.br/antt/pt-br/free-flow",
-      "nome": "ANTT: Free Flow nas rodovias federais",
+      "nome": "ANTT: Free flow",
       "dominio": "www.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-pedagio-free-flow",
+        "https://hathdata.com/api-pedagio-free-flow",
         "https://hathdata.com/multa-free-flow"
       ]
     },
@@ -31711,7 +32233,8 @@
       "nome": "gov.br/nfse: canais de atendimento",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/emissor-nacional-nfse"
+        "https://hathdata.com/emissor-nacional-nfse",
+        "https://hathdata.com/consultar-nfse"
       ]
     },
     {
@@ -31762,7 +32285,16 @@
       "nome": "gov.br/nfse: Monitoramento das Adesões",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/nfse-nacional"
+        "https://hathdata.com/nfse-nacional",
+        "https://hathdata.com/consultar-nfse"
+      ]
+    },
+    {
+      "url": "https://www.gov.br/nfse/pt-br/municipios/monitoramento-adesoes/municipios-aderentes-20261124.xlsx",
+      "nome": "Portal NFS-e: planilha de municípios aderentes (24/11/2026)",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/consultar-nfse"
       ]
     },
     {
@@ -31770,7 +32302,8 @@
       "nome": "gov.br/nfse: Ambiente de Dados Nacional",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/nfse-nacional"
+        "https://hathdata.com/nfse-nacional",
+        "https://hathdata.com/consultar-nfse"
       ]
     },
     {
@@ -31794,7 +32327,8 @@
       "nome": "CGNFS-e: comunicado sobre o Ato Conjunto nº 7/2026",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/nfse-nacional"
+        "https://hathdata.com/nfse-nacional",
+        "https://hathdata.com/consultar-nfse"
       ]
     },
     {
@@ -31833,12 +32367,13 @@
       ]
     },
     {
-      "url": "https://www.gov.br/nfse/pt-br/perguntas-frequentes/perguntas-frequentes-nfs-e-v1-4-20261118.pdf",
+      "url": "https://www.gov.br/nfse/pt-br/perguntas-frequentes",
       "nome": "Perguntas Frequentes da NFS-e, versão 1.4",
       "dominio": "www.gov.br",
       "citadaEm": [
         "https://hathdata.com/nfse-nacional",
         "https://hathdata.com/emissor-nacional-nfse",
+        "https://hathdata.com/consultar-nfse",
         "https://hathdata.com/consultar-nfse",
         "https://hathdata.com/conferir-nfse-de-fornecedor"
       ]
@@ -31976,9 +32511,10 @@
     },
     {
       "url": "https://www.gov.br/prf/pt-br/assuntos/sistema-de-notificacao-eletronica-sne",
-      "nome": "PRF: Sistema de Notificação Eletrônica",
+      "nome": "PRF: Sistema de Notificação Eletrônica (SNE)",
       "dominio": "www.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-multas-da-frota",
         "https://hathdata.com/multas-de-veiculos-da-empresa"
       ]
     },
@@ -32029,6 +32565,14 @@
       "dominio": "www.gov.br",
       "citadaEm": [
         "https://hathdata.com/consulta-veicular-placa"
+      ]
+    },
+    {
+      "url": "https://www.gov.br/pt-br/servicos-estaduais/servico_estadual?id=20873",
+      "nome": "gov.br: Emitir Certidão Negativa Estadual (Ceará)",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ce"
       ]
     },
     {
@@ -32153,6 +32697,14 @@
       "citadaEm": [
         "https://hathdata.com/cnd-federal",
         "https://hathdata.com/debitos-da-empresa"
+      ]
+    },
+    {
+      "url": "https://www.gov.br/pt-br/servicos/consultar-e-pagar-multas-de-transito-da-prf",
+      "nome": "gov.br: Consultar e pagar multas de trânsito da PRF",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-prf-multas"
       ]
     },
     {
@@ -32901,6 +33453,7 @@
       "nome": "Ministério dos Transportes: Senatran",
       "dominio": "www.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-painel-da-frota",
         "https://hathdata.com/consulta-veicular-placa",
         "https://hathdata.com/consulta-renavam"
       ]
@@ -32951,9 +33504,10 @@
     },
     {
       "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/sistema-renainf",
-      "nome": "Senatran: sistema RENAINF",
+      "nome": "Ministério dos Transportes: sistema RENAINF",
       "dominio": "www.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-senatran-frota-do-cnpj",
         "https://hathdata.com/multas-de-veiculos-da-empresa"
       ]
     },
@@ -34615,10 +35169,27 @@
       ]
     },
     {
+      "url": "https://www.joaopessoa.pb.gov.br/",
+      "nome": "Prefeitura de João Pessoa",
+      "dominio": "www.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-joao-pessoa"
+      ]
+    },
+    {
+      "url": "https://www.joaopessoa.pb.gov.br/pc/consultaLegislacao.xhtml?tipo=1",
+      "nome": "Receita Municipal de João Pessoa: consulta de legislação (LC nº 53/2008, atualizada, arts. 40, 40-A, 43 a 46, 104 a 107-I, 132 a 143, 151, 152, 161 e 308)",
+      "dominio": "www.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
+      ]
+    },
+    {
       "url": "https://www.joaopessoa.pb.gov.br/secretaria/serem/",
       "nome": "Prefeitura de João Pessoa: Secretaria da Receita Municipal",
       "dominio": "www.joaopessoa.pb.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa",
         "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
       ]
     },
@@ -34653,6 +35224,14 @@
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-joinville",
         "https://hathdata.com/api-cnd-joinville"
+      ]
+    },
+    {
+      "url": "https://www.joinville.sc.gov.br/servicos/pagar-boleto-e-gerar-relatorio-de-debito/",
+      "nome": "Prefeitura de Joinville: pagar boleto e gerar relatório de débito",
+      "dominio": "www.joinville.sc.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-joinville-debitos-em-aberto"
       ]
     },
     {
@@ -36372,11 +36951,51 @@
       ]
     },
     {
+      "url": "https://www.ms.gov.br/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174/",
+      "nome": "ms.gov.br: carta de serviço, certidão circunstanciada de débitos estaduais",
+      "dominio": "www.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
+      "url": "https://www.ms.gov.br/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-positiva-de-debitos-estaduais200/",
+      "nome": "ms.gov.br: carta de serviço, certidão positiva de débitos estaduais",
+      "dominio": "www.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
+      "url": "https://www.ms.gov.br/financas-e-impostos/certidao-tributaria-estadual-emissao152/",
+      "nome": "ms.gov.br: carta de serviço, certidão negativa de débitos estaduais",
+      "dominio": "www.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
       "url": "https://www.ms.gov.br/seguranca/expedicao-de-certidao-de-antecedentes-criminais35",
       "nome": "Governo de MS: Expedição de Certidão de Antecedentes Criminais",
       "dominio": "www.ms.gov.br",
       "citadaEm": [
         "https://hathdata.com/antecedentes-criminais-policia-civil"
+      ]
+    },
+    {
+      "url": "https://www.natal.rn.gov.br/sefin/legislacao/decreto/decreto13861_2026.pdf",
+      "nome": "Decreto nº 13.861/2026, parcelamento de créditos da Fazenda Municipal: arts. 1º, 3º, 4º, 6º e 8º",
+      "dominio": "www.natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal"
+      ]
+    },
+    {
+      "url": "https://www.natal.rn.gov.br/sefin/legislacao/lei/lei3.882_39.pdf",
+      "nome": "Lei nº 3.882/1989, Código Tributário do Município do Natal (versão da SEFIN): arts. 19, 58 e 59",
+      "dominio": "www.natal.rn.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-natal"
       ]
     },
     {
@@ -37386,11 +38005,35 @@
       ]
     },
     {
+      "url": "https://www.pge.pa.gov.br/servicos/contribuinte",
+      "nome": "PGE-PA: Portal do Contribuinte (emissão da Certidão de Regularidade Tributária e Não Tributária, dívida ativa, parcelamento)",
+      "dominio": "www.pge.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pa"
+      ]
+    },
+    {
+      "url": "https://www.pge.pa.gov.br/servicos/contribuinte/transacao-iniciativa-devedor",
+      "nome": "PGE-PA: Transação por Proposta Individual de Iniciativa do Devedor",
+      "dominio": "www.pge.pa.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pa"
+      ]
+    },
+    {
       "url": "https://www.pge.sp.gov.br/",
       "nome": "Procuradoria Geral do Estado de São Paulo",
       "dominio": "www.pge.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-pirassununga"
+      ]
+    },
+    {
+      "url": "https://www.pgms.salvador.ba.gov.br/portalpgms/solicitacao-certidao-negativa-divida-ativa-inventario/",
+      "nome": "PGMS: Certidão Negativa de Dívida Ativa para Inventário (novo canal Salvador Digital)",
+      "dominio": "www.pgms.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
       ]
     },
     {
@@ -37978,7 +38621,8 @@
         "https://hathdata.com/limite-de-credito-para-cliente",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
         "https://hathdata.com/cadastro-positivo",
-        "https://hathdata.com/antecedentes-criminais-policia-civil"
+        "https://hathdata.com/antecedentes-criminais-policia-civil",
+        "https://hathdata.com/seguranca-e-lgpd"
       ]
     },
     {
@@ -38043,8 +38687,10 @@
         "https://hathdata.com/certidoes-para-licitacao",
         "https://hathdata.com/empresa-inidonea",
         "https://hathdata.com/sicaf",
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-salvador",
+        "https://hathdata.com/certidao-negativa-municipal-manaus",
         "https://hathdata.com/certidao-negativa-municipal-belem",
         "https://hathdata.com/certidao-negativa-municipal-sao-luis",
         "https://hathdata.com/cnd-vencida",
@@ -38354,13 +39000,27 @@
         "https://hathdata.com/certidao-positiva-com-efeito-de-negativa",
         "https://hathdata.com/divida-ativa-cnpj",
         "https://hathdata.com/certidao-negativa-municipal",
+        "https://hathdata.com/certidao-negativa-municipal",
+        "https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro",
+        "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-salvador",
+        "https://hathdata.com/certidao-negativa-municipal-manaus",
+        "https://hathdata.com/certidao-negativa-municipal-curitiba",
         "https://hathdata.com/certidao-negativa-municipal-belem",
+        "https://hathdata.com/certidao-negativa-municipal-belem",
+        "https://hathdata.com/certidao-negativa-municipal-natal",
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa",
         "https://hathdata.com/certidao-negativa-municipal-sao-luis",
         "https://hathdata.com/cnd-vencida",
         "https://hathdata.com/validar-certidao",
         "https://hathdata.com/cnd-estadual-mg",
+        "https://hathdata.com/cnd-estadual-ce",
+        "https://hathdata.com/cnd-estadual-ms",
+        "https://hathdata.com/cnd-estadual-ac",
+        "https://hathdata.com/cnd-estadual-pa",
+        "https://hathdata.com/cnd-estadual-pb",
+        "https://hathdata.com/cnd-estadual-to",
         "https://hathdata.com/api-cnd-municipal",
         "https://hathdata.com/api-cnd-federal",
         "https://hathdata.com/api-cnd-estadual",
@@ -38600,6 +39260,7 @@
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
         "https://hathdata.com/divida-ativa-cnpj",
+        "https://hathdata.com/certidao-negativa-municipal-manaus",
         "https://hathdata.com/certidao-negativa-municipal-serra-talhada",
         "https://hathdata.com/certidao-negativa-municipal-manhuacu"
       ]
@@ -38686,9 +39347,10 @@
     },
     {
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9051.htm",
-      "nome": "Lei nº 9.051/1995 (Planalto)",
+      "nome": "Planalto: Lei nº 9.051/1995 (certidões para defesa de direitos)",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-curitiba",
         "https://hathdata.com/certidao-negativa-municipal-santana-do-livramento",
         "https://hathdata.com/certidao-negativa-municipal-serrinha-ba",
         "https://hathdata.com/certidao-negativa-municipal-igarape-miri"
@@ -38740,6 +39402,10 @@
         "https://hathdata.com/api-der-sp-dare",
         "https://hathdata.com/api-radar-serpro-multas",
         "https://hathdata.com/api-senatran-recall",
+        "https://hathdata.com/api-senatran-multas-da-frota",
+        "https://hathdata.com/api-senatran-prazos-e-avisos",
+        "https://hathdata.com/api-prf-multas",
+        "https://hathdata.com/api-pedagio-free-flow",
         "https://hathdata.com/multas-de-veiculos-da-empresa",
         "https://hathdata.com/debitos-de-veiculos-da-frota",
         "https://hathdata.com/licenciamento-de-frota",
@@ -38797,13 +39463,17 @@
     },
     {
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
-      "nome": "Lei Complementar nº 116/2003, art. 3º",
+      "nome": "Lei Complementar nº 116/2003, arts. 3º e 4º",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
+        "https://hathdata.com/certidao-negativa-municipal-manaus",
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa",
         "https://hathdata.com/consulta-optante-simples-nacional",
         "https://hathdata.com/cnae-pelo-cnpj",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj",
         "https://hathdata.com/nfse-nacional",
+        "https://hathdata.com/consultar-nfse",
         "https://hathdata.com/conferir-nfse-de-fornecedor",
         "https://hathdata.com/simples-nacional-do-fornecedor"
       ]
@@ -38814,6 +39484,7 @@
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidoes-para-licitacao",
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/cnd-vencida",
         "https://hathdata.com/consulta-optante-simples-nacional",
         "https://hathdata.com/como-participar-de-licitacao",
@@ -38851,7 +39522,16 @@
         "https://hathdata.com/reforma-tributaria-fornecedor",
         "https://hathdata.com/nfse-nacional",
         "https://hathdata.com/consultar-nfse",
+        "https://hathdata.com/consultar-nfse",
         "https://hathdata.com/conferir-nfse-de-fornecedor"
+      ]
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp64.htm",
+      "nome": "Planalto: Lei Complementar nº 64/1990",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-stf-certidao-eleitoral"
       ]
     },
     {
@@ -38932,6 +39612,7 @@
       "nome": "Prefeitura de Florianópolis: CND Contribuinte",
       "dominio": "www.pmf.sc.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-florianopolis"
       ]
     },
@@ -41724,6 +42405,14 @@
       ]
     },
     {
+      "url": "https://www.sefaz.ms.gov.br/wp-content/uploads/2025/11/Requerimento-de-Certidao-de-Debitos.pdf",
+      "nome": "Sefaz-MS: Requerimento de Certidão de Débitos (PDF)",
+      "dominio": "www.sefaz.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ms"
+      ]
+    },
+    {
       "url": "https://www.sefaz.mt.gov.br/cadastro/emissaocartao/emissaocartaocontribuinteacessodireto",
       "nome": "SEFAZ/MT: Comprovante de Inscrição Estadual e Situação Cadastral",
       "dominio": "www.sefaz.mt.gov.br",
@@ -41758,6 +42447,22 @@
       ]
     },
     {
+      "url": "https://www.sefaz.pb.gov.br/legislacao/34-leis/69-pat/2231-lei-n-10-094-de-27-de-setembro-de-2013-pat",
+      "nome": "Lei nº 10.094/2013 (PB), arts. 158 a 161, texto consolidado na Sefaz-PB",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.pb.gov.br/legislacao/36-regulamentos/98-icms/1471-ricms-com-historico",
+      "nome": "RICMS/PB com histórico: capítulo da certidão negativa revogado pelo Decreto nº 36.128/2015",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
       "url": "https://www.sefaz.pb.gov.br/servirtual",
       "nome": "SEFAZ-PB: SEFAZ Virtual",
       "dominio": "www.sefaz.pb.gov.br",
@@ -41766,12 +42471,53 @@
       ]
     },
     {
-      "url": "https://www.sefaz.pb.gov.br/servirtual/certidoes/emissao-de-certidao-de-debitos-cidadao",
-      "nome": "SEFAZ-PB: certidão de débitos",
+      "url": "https://www.sefaz.pb.gov.br/servirtual/cadastro/fac-eletronica",
+      "nome": "Sefaz-PB: Ficha de Atualização Cadastral, FAC Eletrônica",
       "dominio": "www.sefaz.pb.gov.br",
       "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.pb.gov.br/servirtual/certidoes/emissao-de-certidao-de-debitos-cidadao",
+      "nome": "Sefaz Virtual PB: Emissão de Certidão de Débitos, CND",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb",
         "https://hathdata.com/certidao-negativa-municipal-cabedelo",
         "https://hathdata.com/api-sefaz-pb-certidao"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.pb.gov.br/servirtual/simples-nacional/consultar-regularidade",
+      "nome": "Sefaz-PB: Simples Nacional, Consultar Regularidade",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.pb.gov.br/servirtual/tributos/debitos/debitos-lancados-em-divida-ativa",
+      "nome": "Sefaz-PB: Consultar Débitos Lançados em Dívida Ativa",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.pb.gov.br/servirtual/tributos/pagamentos/parcelamento-de-debitos-administrativos",
+      "nome": "Sefaz-PB: Parcelamento de débitos Administrativos",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
+      ]
+    },
+    {
+      "url": "https://www.sefaz.pb.gov.br/servirtual/tributos/pagamentos/parcelamento-de-debitos-na-divida-ativa",
+      "nome": "Sefaz-PB: Parcelamento de débitos na Dívida Ativa",
+      "dominio": "www.sefaz.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-pb"
       ]
     },
     {
@@ -41830,10 +42576,19 @@
       ]
     },
     {
+      "url": "https://www.sefaz.to.gov.br/cnd/com.cnd.hecwb02",
+      "nome": "Sefaz-TO: Pesquisa Autenticidade (validação da CND)",
+      "dominio": "www.sefaz.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-to"
+      ]
+    },
+    {
       "url": "https://www.sefaz.to.gov.br/cnd/com.cnd.hecwbcnd01",
       "nome": "Sefaz-TO: Certidão Negativa de Débito",
       "dominio": "www.sefaz.to.gov.br",
       "citadaEm": [
+        "https://hathdata.com/cnd-estadual-to",
         "https://hathdata.com/cnd-estadual-to",
         "https://hathdata.com/certidao-negativa-municipal-gurupi",
         "https://hathdata.com/api-sefaz-to-certidao"
@@ -41844,6 +42599,7 @@
       "nome": "Código Tributário do Município de Fortaleza (LC nº 159/2013, atualizado até a LC nº 452/2025), arts. 207 a 212",
       "dominio": "www.sefin.fortaleza.ce.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza"
       ]
     },
@@ -41852,6 +42608,7 @@
       "nome": "Regulamento do Código Tributário de Fortaleza (Decreto nº 13.716/2015, consolidado), arts. 534 a 562",
       "dominio": "www.sefin.fortaleza.ce.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza"
       ]
     },
@@ -41860,6 +42617,8 @@
       "nome": "Sefin Fortaleza: Certidão Negativa",
       "dominio": "www.sefin.fortaleza.ce.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
+        "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/api-cnd-fortaleza"
       ]
@@ -41885,6 +42644,7 @@
       "nome": "Sefin Fortaleza: Certidões (emitir e validar)",
       "dominio": "www.sefin.fortaleza.ce.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-fortaleza",
         "https://hathdata.com/certidao-negativa-municipal-fortaleza"
       ]
     },
@@ -42341,6 +43101,14 @@
       "dominio": "www.sintegra.gov.br",
       "citadaEm": [
         "https://hathdata.com/consulta-inscricao-estadual"
+      ]
+    },
+    {
+      "url": "https://www.sitad.ac.gov.br/certidao.aspx",
+      "nome": "PGE-AC: Sitad, emissão e consulta da certidão de dívida ativa",
+      "dominio": "www.sitad.ac.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-ac"
       ]
     },
     {
@@ -43291,6 +44059,14 @@
       "citadaEm": [
         "https://hathdata.com/risco-de-fornecedor-em-recuperacao-judicial",
         "https://hathdata.com/recuperacao-judicial-empresa"
+      ]
+    },
+    {
+      "url": "https://www.to.gov.br/sefaz/cnd-certidao-negativa-de-debitos/7h3xx8lr88vg",
+      "nome": "Sefaz-TO: página CND, Emitir e Validar",
+      "dominio": "www.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/cnd-estadual-to"
       ]
     },
     {
@@ -45289,9 +46065,10 @@
     },
     {
       "url": "https://www2.rio.rj.gov.br/smf/forms/pesquisa.asp",
-      "nome": "SMFP: pedido de certidão de ISS",
+      "nome": "Prefeitura do Rio de Janeiro, SMF: pedido de certidão pela inscrição municipal",
       "dominio": "www2.rio.rj.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal",
         "https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro",
         "https://hathdata.com/api-cnd-rio-de-janeiro-iss"
       ]
@@ -45403,6 +46180,22 @@
       ]
     },
     {
+      "url": "https://www2.sefaz.salvador.ba.gov.br/servico/cartorios",
+      "nome": "Sefaz Salvador: zonas de competência dos cartórios de registro de imóveis",
+      "dominio": "www2.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
+      ]
+    },
+    {
+      "url": "https://www2.sefaz.salvador.ba.gov.br/servico/certidao-regularidade-fiscal-imovel",
+      "nome": "Sefaz Salvador: Certidão de Regularidade Fiscal de Imóvel",
+      "dominio": "www2.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
+      ]
+    },
+    {
       "url": "https://www2.sefaz.salvador.ba.gov.br/servico/certidao-regularidade-fiscal-pj",
       "nome": "Sefaz Salvador: Certidão de Regularidade Fiscal de Pessoa Jurídica",
       "dominio": "www2.sefaz.salvador.ba.gov.br",
@@ -45417,6 +46210,14 @@
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-salvador",
         "https://hathdata.com/api-cnd-salvador"
+      ]
+    },
+    {
+      "url": "https://www2.sefaz.salvador.ba.gov.br/servico/emissao-dam-iss",
+      "nome": "Sefaz Salvador: emissão do DAM ISS para empresas sediadas fora de Salvador (LC nº 157/2016)",
+      "dominio": "www2.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
       ]
     },
     {
@@ -45436,8 +46237,24 @@
       ]
     },
     {
+      "url": "https://www2.sefaz.salvador.ba.gov.br/servico/ITIV",
+      "nome": "Sefaz Salvador: serviços de ITIV",
+      "dominio": "www2.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
+      ]
+    },
+    {
       "url": "https://www2.sefaz.salvador.ba.gov.br/servico/parcelamentos",
       "nome": "Sefaz Salvador: Parcelamentos (PAD e PPI)",
+      "dominio": "www2.sefaz.salvador.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador"
+      ]
+    },
+    {
+      "url": "https://www2.sefaz.salvador.ba.gov.br/servico/relatorio-de-pendencias-e-certidao",
+      "nome": "Sefaz Salvador: Relatório de Pendências e Certidão",
       "dominio": "www2.sefaz.salvador.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-salvador"
@@ -45456,6 +46273,7 @@
       "nome": "Lei nº 7.186/2006, Código Tributário e de Rendas do Município de Salvador (consolidado), arts. 277 a 281",
       "dominio": "www2.sefaz.salvador.ba.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador",
         "https://hathdata.com/certidao-negativa-municipal-salvador"
       ]
     },
@@ -45464,6 +46282,7 @@
       "nome": "Instrução Normativa Conjunta SEFAZ/PGMS nº 009/2022",
       "dominio": "www2.sefaz.salvador.ba.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-salvador",
         "https://hathdata.com/certidao-negativa-municipal-salvador"
       ]
     },

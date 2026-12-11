@@ -2,24 +2,33 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-08",
-  "total": 1731,
+  "geradoEm": "2026-12-11",
+  "total": 1772,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
-    "API de CND por cidade": 113,
+    "API de CND por cidade": 121,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 570,
+    "consulta por órgão": 598,
     "consulta: comarca do TJMG": 298,
     "guia de cidade": 487,
-    "guia e página de produto": 148,
+    "guia e página de produto": 153,
     "home": 1,
     "integração Omie": 7,
     "integração RD Station CRM": 22,
     "solução por público": 13
   },
   "paginas": [
+    {
+      "url": "https://hathdata.com/api-cnd-amapa",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND do município de Amapá (AP)",
+      "h1": "API de CND de Amapá: o município, não o estado",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
     {
       "url": "https://hathdata.com/api-cnd-aracruz",
       "tipo": "API de CND por cidade",
@@ -160,6 +169,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-campina-grande",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Campina Grande (PB) com a inscrição",
+      "h1": "API de CND de Campina Grande: o par documento e inscrição",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-campinas",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Campinas (SP): certidão de qualquer origem pelo CNPJ",
@@ -223,6 +241,15 @@
       "h1": "API de CND de Catanduva: a CND da empresa pelo CNPJ",
       "descricao": "API da certidão negativa de débitos da Prefeitura de Catanduva (SP) pelo CNPJ: negativa, positiva com efeito de negativa ou positiva, com o PDF oficial e validade de 30 dias.",
       "atualizadoEm": "2026-10-30",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-caxias-ma",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Caxias (MA): certidão de débitos",
+      "h1": "API de CND de Caxias (MA): cada pedido, um número novo",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
       "consultas": []
     },
     {
@@ -571,6 +598,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-joao-pessoa",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de João Pessoa (PB): regularidade fiscal",
+      "h1": "API de CND de João Pessoa: a positiva diz o que está em débito",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-joinville",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Joinville (SC): CND e Não Cadastro pelo CNPJ",
@@ -636,6 +672,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-macapa",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Macapá (AP): inscrição e CNPJ",
+      "h1": "API de CND de Macapá: a inscrição abre a porta",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-manaus",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Manaus: Semef Atende, 180 dias",
@@ -663,6 +708,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-mazagao",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Mazagão (AP): tributos municipais",
+      "h1": "API de CND de Mazagão: com débito, a lista no lugar da certidão",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-mogi-das-cruzes",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Mogi das Cruzes (SP): empresa e CCM",
@@ -684,9 +738,18 @@
       "url": "https://hathdata.com/api-cnd-municipal",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND municipal: certidão da prefeitura por CNPJ",
-      "h1": "API de CND municipal: 161 prefeituras pelo CNPJ",
-      "descricao": "API de CND municipal: 161 prefeituras em 21 estados, 120 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
+      "h1": "API de CND municipal: 167 prefeituras pelo CNPJ",
+      "descricao": "API de CND municipal: 167 prefeituras em 21 estados, 128 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
       "atualizadoEm": "2026-10-13",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-natal",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Natal (RN): Fazenda Municipal",
+      "h1": "API de CND de Natal: na pendência, a positiva vem junto",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
       "consultas": []
     },
     {
@@ -873,6 +936,15 @@
       "h1": "API de CND de Salvador: Fazenda e dívida ativa no mesmo campo",
       "descricao": "API de CND de Salvador: a Certidão de Regularidade Fiscal sai da Sefaz e da Procuradoria do Município juntas, cobre todos os estabelecimentos e vale até 90 dias. O que a chamada recebe, o JSON e o que simplifica no seu modelo.",
       "atualizadoEm": "2026-10-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-santana-ap",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Santana (AP): certidão de 30 dias",
+      "h1": "API de CND de Santana (AP): emite até com débito",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
       "consultas": []
     },
     {
@@ -1307,9 +1379,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1436+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1472+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1436+ consultas oficiais coletadas por automação em órgãos públicos, 1317+ com documento em PDF emitido na própria fonte e 15.652+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1472+ consultas oficiais coletadas por automação em órgãos públicos, 1353+ com documento em PDF emitido na própria fonte e 16.045+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -1774,9 +1846,20 @@
       "tipo": "CND estadual",
       "titulo": "CND estadual TO: certidão de dívida ativa, válida 30 dias",
       "h1": "CND estadual do TO: a certidão da dívida ativa",
-      "descricao": "No Tocantins a CND estadual é a Certidão Negativa de Débito da Coordenadoria da Dívida Ativa, sobre débitos inscritos em dívida ativa estadual. Vale 30 dias, é gratuita e cada pedido gera certidão nova.",
+      "descricao": "No Tocantins a CND estadual é a Certidão Negativa de Débito da Coordenadoria da Dívida Ativa, sobre débitos inscritos em dívida ativa estadual. Vale 30 dias, sai sem taxa pelo site da Sefaz-TO e cada pedido gera certidão nova.",
       "atualizadoEm": "2026-11-07",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-amapa-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão do município de Amapá (AP)",
+      "h1": "Validar certidão do município de Amapá (AP): conferir a negativa pelo código",
+      "descricao": "API da autenticidade das certidões da Prefeitura de Amapá (AP): o código da certidão volta válido com a página do documento, ou inválido com o diálogo do portal.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / AP / Amapá / Autenticidade de Documento"
+      ]
     },
     {
       "url": "https://hathdata.com/api-anatel-celular-legal",
@@ -2349,6 +2432,26 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-campina-grande-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de débitos de imóvel de Campina Grande (PB)",
+      "h1": "Certidão de débitos do imóvel de Campina Grande (PB): a certidão do imóvel pela matrícula",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-campina-grande-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Campina Grande pelo código",
+      "h1": "Validar certidão de Campina Grande (PB): conferir pelo Código de Verificação",
+      "descricao": "API da autenticidade das certidões de Campina Grande (PB): o Código de Verificação devolve \"Certidão válida!\" com contribuinte, tipo, emissão e vencimento, ou o aviso de código inválido.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / PB / Campina Grande / Autenticidade de Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-campos-dos-goytacazes-certidao-itbi",
       "tipo": "consulta por órgão",
       "titulo": "API Quitação de ITBI de Campos dos Goytacazes (RJ)",
@@ -2607,6 +2710,17 @@
       "descricao": "API da certidão de valor venal de Catanduva (SP): terreno, construção e total do imóvel no exercício pedido, pelo cadastro, pelo endereço ou pela lista do documento.",
       "atualizadoEm": "2026-10-30",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-caxias-ma-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Caxias (MA) pelo número",
+      "h1": "Validar certidão de Caxias (MA): válida, vencida ou inexistente",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / MA / Caxias / Validação de Certidão de Débitos"
+      ]
     },
     {
       "url": "https://hathdata.com/api-certidao-unificada-justica-federal",
@@ -4423,6 +4537,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-joao-pessoa-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de João Pessoa: número e código",
+      "h1": "Validar certidão de João Pessoa (PB): a certidão do fornecedor é autêntica?",
+      "descricao": "API da validação de certidões da Prefeitura de João Pessoa (PB): número da certidão e código de autenticidade devolvem tipo, lavratura e validade, ou o aviso de que não confere.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / PB / João Pessoa / Validar Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-julio-de-castilhos-certidao-de-imovel",
       "tipo": "consulta por órgão",
       "titulo": "Certidão do imóvel de Júlio de Castilhos (RS)",
@@ -4583,6 +4708,26 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-macapa-certidao-nada-consta",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão Nada Consta de Macapá (AP) por API",
+      "h1": "Certidão Nada Consta de Macapá (AP): a certidão de quem não tem cadastro",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-macapa-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Macapá pelo código de validação",
+      "h1": "Validar certidão de Macapá (AP): o código numérico do rodapé",
+      "descricao": "API da Validação de certidões de Macapá (AP) no portal NotaControl: o código de validação numérico devolve o documento ou a mensagem de certificado não encontrado.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / AP / Macapá / Validação de Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-maringa-validar-certidao",
       "tipo": "consulta por órgão",
       "titulo": "Validar certidão de Maringá (PR): código e PDF reemitido",
@@ -4631,6 +4776,17 @@
       "atualizadoEm": "2026-12-02",
       "consultas": [
         "Prefeitura / SP / Mauá / Validar Certidão"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-mazagao-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Mazagão (AP)",
+      "h1": "Validar certidão de Mazagão (AP): uma tela com nome de alvará",
+      "descricao": "API da autenticidade de documentos de Mazagão (AP): o código hexadecimal de 16 caracteres da certidão volta como válido, inexistente ou de outro documento.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / AP / Mazagão / Autenticidade de Documento"
       ]
     },
     {
@@ -4906,6 +5062,44 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-natal-certidao-cadin",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão do CADIN municipal do Natal (RN) por API",
+      "h1": "Certidão do CADIN municipal do Natal (RN): uma certidão que vale um dia",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-natal-certidao-de-baixa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de baixa de inscrição do Natal (RN)",
+      "h1": "Certidão de baixa do cadastro mobiliário do Natal (RN): a prova de que a inscrição foi encerrada",
+      "descricao": "API da Certidão de Baixa do Cadastro Mobiliário do Natal (RN): documento e inscrição mobiliária, PDF do portal Directa para provar o encerramento da inscrição no município.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-natal-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de imóvel do Natal (RN): inscrição e sequencial",
+      "h1": "Certidão de débitos do imóvel do Natal (RN): o imóvel pelo sequencial",
+      "descricao": "API da Certidão Imobiliária do Natal (RN) no Portal Directa: documento, inscrição e sequencial do imóvel; sequencial ou inscrição não localizados voltam com o aviso do portal.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-natal-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão do Natal (RN): Fazenda e CADIN",
+      "h1": "Validar certidão do Natal (RN): dois formulários de validação",
+      "descricao": "API da validação de certidões do Natal (RN): número e código de validação conferem certidões da Fazenda, do imóvel e de baixa (com a cópia em PDF) e, em formulário próprio, as do CADIN.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / RN / Natal / Validar Certidão (Fazenda, Imóvel, Baixa e CADIN)"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-nfse-danfse",
       "tipo": "consulta por órgão",
       "titulo": "API DANFSe: PDF da NFS-e Nacional pela chave de acesso",
@@ -5150,6 +5344,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-pedagio-free-flow",
+      "tipo": "consulta por órgão",
+      "titulo": "API free flow por placa: passagens em aberto em 3 portais",
+      "h1": "API de pedágio free flow por placa: três portais numa chamada",
+      "descricao": "API de pedágio free flow pela placa: passagens em aberto no Pedágio Digital, no Siga Fácil da ARTESP e na Caminhos da Serra Gaúcha, numa chamada, com valor, vencimento e concessionária.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Pedágio free flow / Pedágio Digital, Siga Fácil (ARTESP) e CSG"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-penha-certidao-de-baixa",
       "tipo": "consulta por órgão",
       "titulo": "Certidão de baixa de empresa em Penha (SC)",
@@ -5301,6 +5506,17 @@
       "atualizadoEm": "2026-10-29",
       "consultas": [
         "Prefeitura / SP / Praia Grande / Autenticidade das Certidões"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-prf-multas",
+      "tipo": "consulta por órgão",
+      "titulo": "API de multas da PRF: CPAG por placa e RENAVAM",
+      "h1": "API PRF: multas por placa e RENAVAM: o CPAG, situação por situação",
+      "descricao": "API do CPAG, a Consulta e Pagamento de Multas da PRF: pela placa e o RENAVAM, as multas em aberto, pagas e canceladas nas rodovias federais, com valor devido, pontos e prazos.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "PRF / CPAG / Multas por veículo"
       ]
     },
     {
@@ -5720,6 +5936,17 @@
       "descricao": "",
       "atualizadoEm": "2026-10-28",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-santana-ap-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de Santana (AP) pelo código",
+      "h1": "Validar certidão de Santana (AP): a autenticidade pelo código de controle",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / AP / Santana / Autenticidade de Documentos"
+      ]
     },
     {
       "url": "https://hathdata.com/api-santana-da-vargem-certidao-de-imovel",
@@ -6785,6 +7012,73 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-senatran-documentos-da-frota",
+      "tipo": "consulta por órgão",
+      "titulo": "NA, NP e foto da multa da frota em PDF: API do SNE",
+      "h1": "API Senatran: NA, NP, foto e CRLV-e da frota: cada PDF que o SNE guarda, por API",
+      "descricao": "API dos anexos da frota no SNE: notificação de autuação, notificação de penalidade, boleto, advertência, foto da infração e CRLV-e, com link de download ou o arquivo em base64.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SENATRAN / SNE / Documentos (NA, NP, boleto, foto, CRLV-e)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-senatran-frota-do-cnpj",
+      "tipo": "consulta por órgão",
+      "titulo": "Veículos do CNPJ na Senatran: frota, RENAJUD e recall",
+      "h1": "API Senatran: frota e restrições do CNPJ: cada veículo com o que pesa sobre ele",
+      "descricao": "API da frota do CNPJ no Portal de Serviços da Senatran: cada veículo com RENAVAM, chassi e indicadores de RENAJUD, recall, roubo e furto, venda comunicada e o CRLV-e em PDF.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SENATRAN / Meus Veículos - Possuidor (Listagem)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-senatran-multas-da-frota",
+      "tipo": "consulta por órgão",
+      "titulo": "API de multas da frota no SNE: NIC, prazos e desconto",
+      "h1": "API Senatran: multas da frota: o auto, o prazo e o que o portal deixa fazer",
+      "descricao": "API das multas dos veículos do CNPJ no SNE da Senatran: três anos de autos, situação, NIC, prazo de indicação, ações liberadas no portal, desconto de 40% e multas de vendidos.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SENATRAN / SNE / Multas da frota (NIC, ações, desconto de 40%)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-senatran-painel-da-frota",
+      "tipo": "consulta por órgão",
+      "titulo": "API Senatran SNE: painel de multas e frota do CNPJ",
+      "h1": "API Senatran: painel da frota do CNPJ: a frota inteira do CNPJ numa linha",
+      "descricao": "API do Portal de Serviços da Senatran pelo e-CNPJ: uma linha por empresa com multas em aberto, NIC, pedágio vencido, prazos da semana, RENAJUD e a data da última coleta.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SENATRAN / SNE / Painel da frota do CNPJ"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-senatran-pedagio-free-flow",
+      "tipo": "consulta por órgão",
+      "titulo": "Free flow da frota na Senatran: passagens por CNPJ",
+      "h1": "API Senatran: pedágio free flow da frota: as passagens do CNPJ, pórtico a pórtico",
+      "descricao": "API das passagens de pedágio free flow dos veículos do CNPJ no Portal de Serviços da Senatran: um ano de passagens, situação, prazo, valor, concessionária e link de pagamento.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SENATRAN / Pedágio Eletrônico (Free Flow) / Detalhes",
+        "SENATRAN / Pedágio Eletrônico (Free Flow) / Listagem"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-senatran-prazos-e-avisos",
+      "tipo": "consulta por órgão",
+      "titulo": "Prazos de multas da frota: agenda e avisos do SNE por API",
+      "h1": "API Senatran: prazos e avisos da frota: o que vence e o que mudou",
+      "descricao": "API da agenda de prazos e dos avisos da frota no SNE: indicação de condutor, defesa, recurso, vencimento e pedágio, mais o que mudou a cada coleta e as mensagens do portal.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SENATRAN / SNE / Prazos, avisos e mensagens"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-senatran-recall",
       "tipo": "consulta por órgão",
       "titulo": "API recall de veículo: recall pendente por placa ou chassi",
@@ -6843,6 +7137,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sintegra-ex",
+      "tipo": "consulta por órgão",
+      "titulo": "SINTEGRA EX: CNPJ de empresa do exterior sem IE",
+      "h1": "SINTEGRA/EX: empresa domiciliada no exterior: a empresa estrangeira não tem IE",
+      "descricao": "API do SINTEGRA para CNPJ com UF EX: confere no Cartão CNPJ da Receita que a empresa é domiciliada no exterior e devolve o comprovante de que não há inscrição estadual.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "SINTEGRA / EX (empresa domiciliada no exterior)"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-ssp-sp-antecedentes-criminais",
       "tipo": "consulta por órgão",
       "titulo": "API Antecedentes Criminais de São Paulo (SSP-SP)",
@@ -6850,6 +7155,35 @@
       "descricao": "",
       "atualizadoEm": "2026-10-27",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-stf-certidao-advogado",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de atuação de advogado no STF por API",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-stf-certidao-criminal",
+      "tipo": "consulta por órgão",
+      "titulo": "Antecedentes criminais no STF: certidão por API",
+      "h1": "STF, certidão de antecedentes criminais: a pesquisa é pelo nome",
+      "descricao": "API da certidão de antecedentes criminais do STF para empresa ou pessoa: o tribunal pesquisa pelo nome nas ações penais originárias e devolve o PDF com o código de validação.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-stf-certidao-objeto-e-pe",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de objeto e pé do STF: partes e andamentos",
+      "h1": "STF, certidão de objeto e pé: o processo inteiro em campos",
+      "descricao": "API da certidão de objeto e pé do Supremo Tribunal Federal: classe e número do processo e, de volta, partes, assunto, relator, meio e os andamentos lidos do PDF, com 90 dias de validade.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "STF / Certidão de Objeto e Pé"
+      ]
     },
     {
       "url": "https://hathdata.com/api-stj-acompanhar-certidoes",
@@ -6996,6 +7330,39 @@
       "atualizadoEm": "2026-10-27",
       "consultas": [
         "TCU / Lista de Licitantes Inidôneos"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-telemaco-borba-certidao-de-empresa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de tributos mobiliários de Telêmaco Borba",
+      "h1": "Certidão do cadastro econômico de Telêmaco Borba (PR): tributos mobiliários de uma inscrição",
+      "descricao": "API da certidão de débitos por cadastro econômico de Telêmaco Borba (PR): o PDF de tributos mobiliários, com código do contribuinte, finalidade impressa e validade.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / PR / Telêmaco Borba / Certidão de Tributos Mobiliários (Cadastro Econômico)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-telemaco-borba-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de débitos de imóvel de Telêmaco Borba (PR)",
+      "h1": "Certidão de débitos do imóvel de Telêmaco Borba (PR): a certidão do imóvel, por código ou inscrição",
+      "descricao": "",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / PR / Telêmaco Borba / Certidão de Débito do Imóvel"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-telemaco-borba-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Telêmaco Borba pelo número/ano",
+      "h1": "Validar certidão de Telêmaco Borba (PR): conferir pelo número/ano",
+      "descricao": "API da autenticidade de certidão de Telêmaco Borba (PR): o número/ano devolve VALIDA com o mesmo PDF, nome e documento mascarados e a situação do portal, ou INVALIDA.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": [
+        "Prefeitura / PR / Telêmaco Borba / Autenticidade de Certidão Negativa de Débitos"
       ]
     },
     {
@@ -13065,9 +13432,7 @@
       "h1": "Certidão negativa de Natal: a CNDFM no Portal Directa",
       "descricao": "Em Natal a certidão municipal de empresa é a CNDFM, da Semut, emitida no Portal Directa. Quem é do Simples tem o ISS conferido até a segunda quota. Link oficial.",
       "atualizadoEm": "2026-11-10",
-      "consultas": [
-        "Prefeitura / RN / Natal / Certidão Negativa de Débitos"
-      ]
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/certidao-negativa-municipal-navegantes",
@@ -15464,6 +15829,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/comparar-apis-de-cnd",
+      "tipo": "guia e página de produto",
+      "titulo": "Comparar APIs de CND: 10 critérios antes de contratar",
+      "h1": "Comparar APIs de CND: dez critérios que dá para testar",
+      "descricao": "Como comparar APIs de certidão negativa: federal, CNDT, CRF do FGTS, estadual e municipal. Dez critérios verificáveis, do PDF oficial ao portal fora do ar, e o que testar em cada certidão.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/compras-ms",
       "tipo": "guia e página de produto",
       "titulo": "Compras MS: cadastro de fornecedor e o CERCA",
@@ -15689,6 +16063,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/desenvolvedores",
+      "tipo": "guia e página de produto",
+      "titulo": "Desenvolvedores: formato, status e webhook da API Hath",
+      "h1": "Desenvolvedores: um formato de resposta para todas as certidões",
+      "descricao": "Para quem integra: o envelope de resposta igual para toda certidão, os valores de status e de situação, o fluxo de protocolo e webhook, credencial e ambiente de teste.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/divida-ativa-cnpj",
       "tipo": "guia e página de produto",
       "titulo": "Consulta dívida ativa do CNPJ: a parcelada não aparece",
@@ -15830,6 +16213,15 @@
       "h1": "Inscrição municipal pelo CNPJ: a prefeitura de cada endereço",
       "descricao": "A inscrição municipal não está no cartão CNPJ: sai no portal da prefeitura de cada estabelecimento. A Lei 11.598/2007 quer o CNPJ como identificador único.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/integracoes",
+      "tipo": "guia e página de produto",
+      "titulo": "Integração de certidões com ERP e sistema contábil",
+      "h1": "Integração de certidões com o ERP: quatro formas de receber",
+      "descricao": "Como levar certidões e consultas de CNPJ ao ERP ou ao sistema contábil: API com protocolo e webhook, painel, planilha e lote, e o conector do Omie. O que é preciso do lado da empresa.",
+      "atualizadoEm": "2026-12-10",
       "consultas": []
     },
     {
@@ -16103,6 +16495,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/seguranca-e-lgpd",
+      "tipo": "guia e página de produto",
+      "titulo": "Segurança e LGPD na automação de certidões e consultas",
+      "h1": "Segurança e LGPD: como ficam os certificados, os acessos e os dados",
+      "descricao": "Como a Hath guarda certificados e senhas de portal, quem acessa o quê, o papel de cada um na LGPD e as bases legais da consulta a dado público por CNPJ.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/siag-mt",
       "tipo": "guia e página de produto",
       "titulo": "SIAG MT: cadastro de fornecedor e o CERCA",
@@ -16175,6 +16576,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/solucoes-por-area",
+      "tipo": "guia e página de produto",
+      "titulo": "Automação por área: fiscal, contábil, compras e jurídico",
+      "h1": "Automação por área da empresa: o que cada time repete em portal público",
+      "descricao": "Que consulta em portal público cada área da empresa repete e como automatizar: fiscal com filiais, escritório contábil, compras, jurídico e compliance, crédito, licitações, frota e TI.",
+      "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/tabela-fipe-frota",
       "tipo": "guia e página de produto",
       "titulo": "Tabela Fipe para frota: como avaliar os veículos da empresa",
@@ -16233,7 +16643,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1436+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1472+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -16305,7 +16715,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.436+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.472+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },
