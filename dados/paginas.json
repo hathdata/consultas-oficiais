@@ -3,7 +3,7 @@
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
   "geradoEm": "2026-12-11",
-  "total": 1772,
+  "total": 1864,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
     "API de CND por cidade": 121,
@@ -12,7 +12,7 @@
     "CND estadual": 27,
     "consulta por órgão": 598,
     "consulta: comarca do TJMG": 298,
-    "guia de cidade": 487,
+    "guia de cidade": 579,
     "guia e página de produto": 153,
     "home": 1,
     "integração Omie": 7,
@@ -10901,6 +10901,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-alta-floresta",
+      "tipo": "guia de cidade",
+      "titulo": "CND Alta Floresta: Código de 2006 dá 10 dias para emitir",
+      "h1": "CND de Alta Floresta (MT): os quatro tipos do Portal do Contribuinte e o Código Tributário de 2006",
+      "descricao": "Em Alta Floresta (MT), a CND sai no Portal do Contribuinte em 4 tipos. O Código de 2006 dá 10 dias ao pedido no balcão; a imobiliária vence com o IPTU.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-altamira",
       "tipo": "guia de cidade",
       "titulo": "CND Altamira (PA): as 4 certidões do Código Tributário",
@@ -10952,6 +10961,15 @@
       "h1": "CND de Anápolis (GO): a Certidão de Débitos da SEMEC, lida no Código e no decreto",
       "descricao": "CND de Anápolis (GO): o Decreto nº 43.011/2018 dá 30 dias de validade, dispensa requerimento escrito e taxa e traz o VALIDADOR para conferir o documento.",
       "atualizadoEm": "2026-11-21",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-andradina",
+      "tipo": "guia de cidade",
+      "titulo": "CND Andradina: 90 dias de validade desde a LC 61/2025",
+      "h1": "CND de Andradina (SP): requerimento da empresa, certidão do imóvel on-line e a validade de 90 dias",
+      "descricao": "Em Andradina (SP), a CND municipal vale 90 dias (LC 61/2025). A da empresa sai por requerimento; a do imóvel, no Portal do Cidadão.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11108,6 +11126,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-araucaria",
+      "tipo": "guia de cidade",
+      "titulo": "CND Araucária: certidão no Autoatendimento e CDCC de obra",
+      "h1": "CND de Araucária (PR): Autoatendimento, autenticidade, CDCC e saída para a positiva",
+      "descricao": "CND de Araucária (PR): emissão no Autoatendimento da Prefeitura, autenticidade on-line e a Certidão de Débito da Construção Civil da Lei 2.688/2014.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-araxa",
       "tipo": "guia de cidade",
       "titulo": "CND Araxá (MG): validade de 90 dias pela Lei 7.740/2022",
@@ -11150,6 +11177,15 @@
       "h1": "CND de Assis (SP): Via Fácil, portal SIA e o limite de 90 dias",
       "descricao": "Em Assis (SP), a certidão negativa de ISS e a de IPTU saem no portal SIA da Prefeitura. O Decreto 3.198/1997 limita a validade a 90 dias.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-assu",
+      "tipo": "guia de cidade",
+      "titulo": "CND Assú: validade de até 60 dias pela LC 195/2024",
+      "h1": "CND de Assú (RN): emissão on-line, validade de 60 dias e as oito situações em que a Prefeitura exige a certidão",
+      "descricao": "Em Assú (RN), a certidão negativa vale até 60 dias e sai on-line no portal de tributos; o Código de 2024 lista 8 casos em que ela é exigida.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11371,6 +11407,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-benevides",
+      "tipo": "guia de cidade",
+      "titulo": "CND Benevides: Código de 2014 cria quatro certidões",
+      "h1": "CND de Benevides (PA): a certidão sai no ISS Digital da SEFIN, com quatro modalidades previstas no Código",
+      "descricao": "Em Benevides (PA), a CND sai no ISS Digital da Secretaria de Finanças. O Código Tributário de 2014 prevê negativa, positiva, efeito de negativa e regularidade.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-bento-goncalves",
+      "tipo": "guia de cidade",
+      "titulo": "CND Bento Gonçalves: 90 dias de validade pela LC 183",
+      "h1": "CND de Bento Gonçalves (RS): 90 dias de validade e emissão pelo Governo Digital",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-bertioga",
       "tipo": "guia de cidade",
       "titulo": "CND Bertioga: validade de até 90 dias pela LC 185/2023",
@@ -11389,6 +11443,15 @@
       "consultas": [
         "Prefeitura / MG / Betim / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-bezerros",
+      "tipo": "guia de cidade",
+      "titulo": "CND Bezerros: certidão mercantil, C.G.M e do imóvel on-line",
+      "h1": "CND de Bezerros (PE): mercantil, C.G.M ou do imóvel no Portal do Contribuinte",
+      "descricao": "Em Bezerros (PE), a CND sai no Portal do Contribuinte da Secretaria da Fazenda: mercantil por CNPJ ou inscrição, C.G.M e imobiliária, com validação por código.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/certidao-negativa-municipal-biguacu",
@@ -11427,12 +11490,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-boituva",
+      "tipo": "guia de cidade",
+      "titulo": "CND Boituva: Portal do Cidadão e Código Tributário de 1997",
+      "h1": "CND de Boituva (SP): o Portal do Cidadão, a Carta de Serviços e o Código Tributário de 1997",
+      "descricao": "Em Boituva (SP), a CND sai no Portal do Cidadão por cadastro mobiliário ou imobiliário. A Carta de Serviços prevê até 10 dias úteis no pedido por protocolo.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-bom-jesus-da-lapa",
       "tipo": "guia de cidade",
       "titulo": "CND Bom Jesus da Lapa: negativa vale 90 dias (Lei 749/2023)",
       "h1": "CND de Bom Jesus da Lapa (BA): 90 dias para a negativa, 30 para a positiva com efeito de negativa",
       "descricao": "Pelo Código Tributário de Bom Jesus da Lapa (BA), a negativa vale 90 dias e a positiva com efeito de negativa, 30. Veja como emitir no SAATRI.",
       "atualizadoEm": "2026-11-29",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-botucatu",
+      "tipo": "guia de cidade",
+      "titulo": "CND Botucatu: certidão vale 180 dias pela lei de 1996",
+      "h1": "CND de Botucatu (SP): a Certidão de Regularidade Fiscal que vale 180 dias",
+      "descricao": "A CND de Botucatu (SP) sai no Portal de Serviços como Certidão de Regularidade Fiscal. A Lei Complementar 156/1996 dá validade de 180 dias.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11478,6 +11559,15 @@
       "h1": "CND de Brusque: negativa ou aviso de pendência",
       "descricao": "Em Brusque (SC) a CND sai no Atende.Net da Prefeitura, pelo CNPJ ou pelo imóvel. Com pendência, o portal não emite positiva: entrega um aviso em PDF.",
       "atualizadoEm": "2026-11-13",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-buriticupu",
+      "tipo": "guia de cidade",
+      "titulo": "CND Buriticupu: LC 542/2023 dá 90 dias à negativa",
+      "h1": "CND de Buriticupu (MA): o que a Lei Complementar 542/2023 manda, onde emitir e como validar",
+      "descricao": "Em Buriticupu (MA), a Lei Complementar 542/2023 fixa 90 dias para a CND, 60 para a positiva e 30 para a positiva com efeito de negativa.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11544,6 +11634,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cachoeiras-de-macacu",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cachoeiras de Macacu: 180 dias de validade no CTM",
+      "h1": "CND de Cachoeiras de Macacu: 180 dias de validade pela lei municipal",
+      "descricao": "Em Cachoeiras de Macacu (RJ), o Código Tributário (LC 22/2007) dá 180 dias de validade à certidão e 10 dias para expedir. Veja onde pedir.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cachoeirinha-rs",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cachoeirinha (RS): quatro formas de emitir on-line",
+      "h1": "CND de Cachoeirinha (RS): um formulário, quatro chaves de busca e uma finalidade declarada",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-cachoeiro-de-itapemirim",
       "tipo": "guia de cidade",
       "titulo": "CND Cachoeiro de Itapemirim: validade de 60 dias no CTM",
@@ -11559,6 +11667,15 @@
       "h1": "CND de Cacoal (RO): o Portal do Contribuinte, os 60 dias do Código e o que fazer com débito",
       "descricao": "CND de Cacoal (RO) sai no Portal do Contribuinte por CNPJ ou cadastro. A Lei 2.554/2009 fixa entrega em 10 dias e validade de 60 dias.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-caico",
+      "tipo": "guia de cidade",
+      "titulo": "CND Caicó: validade passou de 30 para 60 dias em 2021",
+      "h1": "CND de Caicó (RN): Fazenda Municipal, imóvel ou ITIV no Portal do Contribuinte, com validade de 60 dias",
+      "descricao": "Em Caicó (RN), a CND sai no Portal do Contribuinte da Tributação. A Lei 5.324/2021 mudou o art. 92 do Código Tributário: a certidão vale 60 dias.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11580,6 +11697,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cajazeiras",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cajazeiras: certidão vale 60 dias pelo Código de 2013",
+      "h1": "CND de Cajazeiras (PB): a certidão do cadastro mercantil sai no Portal do Contribuinte e vale 60 dias",
+      "descricao": "A CND de Cajazeiras (PB) sai no Portal do Contribuinte da Prefeitura. O Código Tributário (LC 002/2013) fixa validade de 60 dias e prazo de 10 dias.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-caldas-novas",
       "tipo": "guia de cidade",
       "titulo": "CND Caldas Novas: certidão on-line com código de controle",
@@ -11595,6 +11721,15 @@
       "h1": "CND de Camaçari: a pública e a do sistema tributário",
       "descricao": "Em Camaçari a Sefaz tem a emissão pública da Certidão de Débitos, por imóvel ou empresa, e a Certidão de Regularidade Fiscal no Sistema Tributário Municipal.",
       "atualizadoEm": "2026-11-19",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-camaqua",
+      "tipo": "guia de cidade",
+      "titulo": "CND Camaquã: emissão por CNPJ ou cadastro imobiliário",
+      "h1": "CND de Camaquã (RS): três formas de emissão no Autoatendimento e a regra do Código de 1979",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11622,6 +11757,15 @@
       "h1": "CND de Cametá (PA): o que a Lei 315/2018 manda e onde o contribuinte pede cada certidão",
       "descricao": "CND de Cametá (PA): o Código Tributário (Lei 315/2018, art. 343) dá 60 dias à negativa e 5 dias para a Fazenda expedir. Veja onde pedir e validar.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-camocim",
+      "tipo": "guia de cidade",
+      "titulo": "CND Camocim: Código de 2006 dá 60 dias de validade",
+      "h1": "CND de Camocim (CE): o Código Tributário de 2006 dá 60 dias à certidão e o portal emite pela inscrição",
+      "descricao": "A CND de Camocim (CE) sai no portal Governo Eletrônico da Prefeitura. A Lei Complementar 001/2006 fixa 60 dias de validade e 10 dias para a expedição.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11724,6 +11868,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-canoinhas",
+      "tipo": "guia de cidade",
+      "titulo": "CND Canoinhas: Código Tributário fixa 180 dias de validade",
+      "h1": "Certidão negativa de débitos em Canoinhas (SC): emissão, validade e conferência",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-capanema-pa",
       "tipo": "guia de cidade",
       "titulo": "CND Capanema (PA): Código Tributário, arts. 251 a 254",
@@ -11742,6 +11895,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-capitao-poco",
+      "tipo": "guia de cidade",
+      "titulo": "CND Capitão Poço: prazo de 20 dias na lei tributária de 1994",
+      "h1": "CND de Capitão Poço (PA): certidão de imóvel, de empresa ou de contribuinte e a regra da Lei 063/1994",
+      "descricao": "Capitão Poço (PA) emite a certidão negativa no portal ligado ao botão Certidões de Débitos e IPTU; a Lei 063/1994 dá 20 dias ao pedido no balcão.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-caraguatatuba",
       "tipo": "guia de cidade",
       "titulo": "CND Caraguatatuba (SP): certidão mobiliária e veracidade",
@@ -11757,6 +11919,15 @@
       "h1": "CND de Caratinga (MG): a certidão do Portal do Cidadão, os 90 dias da lei e o PPI",
       "descricao": "CND de Caratinga (MG): a Lei 3.031/2007 fixa validade de 90 dias e entrega em 2 dias úteis; a emissão on-line fica no Portal do Cidadão da Prefeitura.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-carazinho",
+      "tipo": "guia de cidade",
+      "titulo": "CND Carazinho: emissão e autenticidade no Autoatendimento",
+      "h1": "CND de Carazinho (RS): emissão, conferência e as outras certidões do Autoatendimento municipal",
+      "descricao": "Em Carazinho (RS), a CND municipal sai no Autoatendimento da Prefeitura, que também confere a autenticidade e emite a certidão de baixa da empresa.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -11890,6 +12061,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-chapadinha",
+      "tipo": "guia de cidade",
+      "titulo": "CND Chapadinha: certidão vale até 90 dias pelo CTM",
+      "h1": "CND de Chapadinha (MA): pedido no balcão da arrecadação, resposta em até 10 dias",
+      "descricao": "Em Chapadinha (MA), a CND municipal sai no Departamento de Arrecadação Tributária, em até 10 dias do pedido, com validade de até 90 dias (LC 1.324/2019).",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-chapeco",
       "tipo": "guia de cidade",
       "titulo": "CND Chapecó (SC): Certidão de Situação Fiscal on-line",
@@ -12020,6 +12200,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cosmopolis",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cosmópolis: prazo de 10 dias no Código de 1993",
+      "h1": "CND de Cosmópolis (SP): empresa pelo CCM, imóvel pela inscrição cadastral, tudo na Agência Virtual",
+      "descricao": "Em Cosmópolis (SP), a certidão de tributos sai na Agência Virtual pela inscrição. O Código Tributário de 1993 (Lei 2.010) fixa entrega em 10 dias.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-cotia",
       "tipo": "guia de cidade",
       "titulo": "CND Cotia: certidão de débitos no Cidadão Online",
@@ -12053,6 +12242,33 @@
       "h1": "CND de Criciúma (SC): certidão negativa de contribuinte pelo CNPJ",
       "descricao": "A CND da empresa em Criciúma (SC) sai pelo CNPJ no Cidadão Web. Com parcelamento, a positiva com efeito de negativa só sai depois da 1ª parcela paga.",
       "atualizadoEm": "2026-11-13",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cristalina",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cristalina: certidão de 30 dias pelo código de 2025",
+      "h1": "Certidão negativa de débitos de Cristalina (GO): contribuinte ou imóvel, com validade de 30 dias",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cruz-alta",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cruz Alta: quatro formas de emitir no Autoatendimento",
+      "h1": "CND de Cruz Alta (RS): contribuinte, imóvel ou empresa no Autoatendimento da Prefeitura",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-cruz-das-almas",
+      "tipo": "guia de cidade",
+      "titulo": "CND Cruz das Almas (BA): 90 dias de vigência pelo CTM",
+      "h1": "CND de Cruz das Almas (BA): o Portal do Contribuinte, o Código Tributário de 2001 e a leitura de cada certidão",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12143,6 +12359,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-dom-eliseu",
+      "tipo": "guia de cidade",
+      "titulo": "CND Dom Eliseu: LC 014/2018 cria quatro certidões",
+      "h1": "CND de Dom Eliseu (PA): as cinco certidões do ISS Digital e as quatro da Lei Complementar nº 014/2018",
+      "descricao": "Em Dom Eliseu (PA), a certidão sai no ISS Digital da Prefeitura. A LC 014/2018 prevê negativa, positiva, positiva com efeito de negativa e regularidade.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-dourados",
       "tipo": "guia de cidade",
       "titulo": "CND Dourados (MS): prazo de 10 dias no Código Tributário",
@@ -12188,6 +12413,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-escada",
+      "tipo": "guia de cidade",
+      "titulo": "CND Escada: 60 dias de validade pela Lei 2.610/2022",
+      "h1": "CND de Escada (PE): o Portal do Contribuinte, os 60 dias do Código e cada versão da certidão",
+      "descricao": "Em Escada (PE), a CND municipal vale 60 dias (Lei 2.610/2022, art. 283) e sai no Portal do Contribuinte, em versões mercantil, imobiliária e CGM.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-esmeraldas",
       "tipo": "guia de cidade",
       "titulo": "CND Esmeraldas: 90 dias de validade pela Lei 1.712/1997",
@@ -12215,6 +12449,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-euclides-da-cunha",
+      "tipo": "guia de cidade",
+      "titulo": "CND Euclides da Cunha: negativa vale 90 dias (Lei 1.734)",
+      "h1": "CND de Euclides da Cunha (BA): noventa dias para a negativa, trinta para a verbo ad verbum",
+      "descricao": "Em Euclides da Cunha (BA), o Código de 2024 dá 90 dias à certidão negativa e 30 à positiva com efeito de negativa. Emissão no Portal do Contribuinte.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-eunapolis",
       "tipo": "guia de cidade",
       "titulo": "CND Eunápolis: certidão de débitos vale até 60 dias",
@@ -12230,6 +12473,24 @@
       "h1": "CND de Eusébio (CE): Certidão Negativa de Tributos Municipais, CADIM e Código de 2017",
       "descricao": "CND de Eusébio (CE): o portal da Sefin emite certidão por CNPJ, por imóvel ou mobiliária. O Código Tributário (LC 36/2017) liga o CADIM à certidão negativa.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-extrema",
+      "tipo": "guia de cidade",
+      "titulo": "CND Extrema: 90 dias corridos e pedido atendido em 10 dias",
+      "h1": "CND de Extrema (MG): o modelo de certidão do Portal Externo e as regras da Lei Complementar nº 3/2001",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-extremoz",
+      "tipo": "guia de cidade",
+      "titulo": "CND Extremoz: positiva só sai por processo na Tributação",
+      "h1": "CND de Extremoz (RN): a negativa sai pela internet, a positiva passa pela Secretaria de Tributação",
+      "descricao": "Em Extremoz (RN) a CND sai só pela internet (Decreto 197/2013); a positiva e a positiva com efeito de negativa saem por processo na SEMUT, em até 10 dias.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12275,6 +12536,15 @@
       "h1": "Certidão negativa de débitos em Ferraz de Vasconcelos (SP): CND, CPND e CPD no Código de 2017, o Portal do Cidadão e o pedido da certidão da empresa",
       "descricao": "CND de Ferraz de Vasconcelos (SP): o Código (LC 320/2017) dá 180 dias de validade. A do imóvel sai no Portal do Cidadão; a da empresa, por requerimento.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-floriano",
+      "tipo": "guia de cidade",
+      "titulo": "CND Floriano: negativa vale 90 dias, positiva 30",
+      "h1": "CND de Floriano (PI): cadastro na Central do Contribuinte e prazo de 90 dias no Código",
+      "descricao": "Em Floriano (PI), a certidão negativa sai na Central do Contribuinte, com login. O Código fixa 90 dias para a negativa e 30 para a positiva.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12358,6 +12628,15 @@
       "h1": "CND de Franco da Rocha (SP): contribuinte ou imóvel, o que o Código de 2017 exige e como validar",
       "descricao": "CND de Franco da Rocha (SP): sai nos Serviços Públicos On-line da Prefeitura. O Código (LC 282/2017, art. 207) dá 10 dias ao pedido protocolado.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-frutal",
+      "tipo": "guia de cidade",
+      "titulo": "CND Frutal: 90 dias de validade pelo Código Tributário",
+      "h1": "CND de Frutal (MG): a Certidão de Débito do Portal do Cidadão e os 90 dias do Código Tributário",
+      "descricao": "Em Frutal (MG), a Certidão de Débito sai no Portal do Cidadão por imóvel ou por contribuinte. O Código Tributário fixa validade de 90 dias e prazo de 3 dias.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12460,6 +12739,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-guarabira",
+      "tipo": "guia de cidade",
+      "titulo": "CND Guarabira: portal fala em 90 dias, Lei 385/1997 em 60",
+      "h1": "Certidão negativa municipal de Guarabirano Portal do Contribuinte e na Lei 385/1997",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-guarapari",
+      "tipo": "guia de cidade",
+      "titulo": "CND Guarapari: certidão do contribuinte e do imóvel",
+      "h1": "Certidão negativa de débitos em Guarapari (ES): contribuinte, empresa e imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-guarapuava",
       "tipo": "guia de cidade",
       "titulo": "CND Guarapuava (PR): certidão pelo CNPJ ou pelo imóvel",
@@ -12534,6 +12831,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-ico",
+      "tipo": "guia de cidade",
+      "titulo": "CND Icó: certidão sem taxa pela Lei 1.114/2021",
+      "h1": "CND de Icó (CE): contribuinte, estabelecimento e imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-igarape-miri",
       "tipo": "guia de cidade",
       "titulo": "CND Igarapé-Miri (PA): Código é a Lei 4.985/2009",
@@ -12567,6 +12873,15 @@
       "h1": "CND de Ijuí (RS): certidão global ou por cadastro, a regra do último zero e o que diz o Código Tributário",
       "descricao": "",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-ilheus",
+      "tipo": "guia de cidade",
+      "titulo": "CND Ilhéus: certidão vale 30 dias pela Lei nº 3.723",
+      "h1": "CND de Ilhéus (BA): 30 dias de validade, cadastro de contribuinte ou de imóvel",
+      "descricao": "Em Ilhéus (BA), a Certidão Negativa de Débitos sai no Portal do Contribuinte por cadastro de contribuinte ou imobiliário e vale 30 dias, diz o CTM.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12615,6 +12930,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-ipira-ba",
+      "tipo": "guia de cidade",
+      "titulo": "CND Ipirá (BA): Lei 214/1997 dá 10 dias para expedir",
+      "h1": "Certidão negativa de Ipirá (BA): o SAATRI e os artigos da Lei 214/1997",
+      "descricao": "Em Ipirá (BA), o Código Tributário (Lei 214/1997) manda expedir a certidão negativa em 10 dias; a emissão on-line fica no SAATRI da Secretaria de Finanças.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-ipiranga-do-norte",
       "tipo": "guia de cidade",
       "titulo": "CND Ipiranga do Norte (MT): Portal do Cidadão, sem login",
@@ -12633,6 +12957,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-iranduba",
+      "tipo": "guia de cidade",
+      "titulo": "CND Iranduba: Código Tributário dá 2 dias para expedir",
+      "h1": "CND de Iranduba (AM): certidão de contribuinte ou de imóvel no Cidadão Web, com o Código Tributário de 2011 como regra",
+      "descricao": "Em Iranduba (AM), a CND sai no Cidadão Web indicado pela Prefeitura. O Código Tributário (LC 196/2011) manda expedir em até 2 dias; validade é do regulamento.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-irati-pr",
+      "tipo": "guia de cidade",
+      "titulo": "CND Irati (PR): validade de 90 dias pelo Código Tributário",
+      "h1": "CND de Irati (PR): a certidão do Portal do Contribuinte e o que o Código Tributário de 2001 diz sobre ela",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-irece",
       "tipo": "guia de cidade",
       "titulo": "CND Irecê: validade de até 60 dias pelo art. 425",
@@ -12648,6 +12990,15 @@
       "h1": "CND de Itabaiana (SE):certidão mercantil, certidão do imóvel e o prazo de 60 dias",
       "descricao": "CND de Itabaiana (SE): a LC 12/2009 dá 60 dias de validade e até 5 dias úteis no balcão. Certidão mercantil (ISS/TLF), imobiliária e autenticidade.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-itaberaba",
+      "tipo": "guia de cidade",
+      "titulo": "CND Itaberaba: três certidões no Atendimento Digital",
+      "h1": "CND de Itaberaba (BA): a Certidão de Débitos sai em três telas do Atendimento Digital",
+      "descricao": "A CND de Itaberaba (BA) sai no Atendimento Digital da Prefeitura em três telas: cidadão, empresa (inscrição municipal) e imóvel, com validação por código.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12705,6 +13056,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-itamaraju",
+      "tipo": "guia de cidade",
+      "titulo": "CND Itamaraju: Certidão Negativa Geral por CNPJ no GPI",
+      "h1": "CND de Itamaraju (BA): a Certidão Negativa Geral emitida por CNPJ no Portal de Serviços",
+      "descricao": "Em Itamaraju (BA), a Certidão Negativa Geral sai por CNPJ no Portal de Serviços GPI, sem login. A autenticidade é conferida pela chave de validação.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-itanhaem",
       "tipo": "guia de cidade",
       "titulo": "CND Itanhaém: pedido no SIG Online, prazo legal de 48 horas",
@@ -12720,6 +13080,15 @@
       "h1": "CND de Itapecerica da Serra (SP): mobiliária, imobiliária e o que pedir ao Departamento de Receita",
       "descricao": "Em Itapecerica da Serra (SP) a CND de débitos mobiliários é pedida à parte da imobiliária, por formulário no site. Negativa sai na hora no balcão.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-itapecuru-mirim",
+      "tipo": "guia de cidade",
+      "titulo": "CND Itapecuru Mirim: negativa vale 60 dias pela LC 01/2005",
+      "h1": "Certidão negativa de débitos de Itapecuru Mirim (MA): contribuinte ou imóvel, emitida nos Serviços Públicos On-line",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12747,6 +13116,15 @@
       "h1": "Certidão negativa de débitos de Itapetinga:o Portal do Contribuinte, as três naturezas e a regra do parcelamento",
       "descricao": "CND de Itapetinga (BA): no Portal do Contribuinte, escolha Contribuinte, Empresa ou Imóvel. Parcelou? A Lei 1.670/2025 exige a 1ª parcela paga.",
       "atualizadoEm": "2026-11-29",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-itapetininga",
+      "tipo": "guia de cidade",
+      "titulo": "CND Itapetininga: três certidões no Portal Cidadão",
+      "h1": "CND de Itapetininga (SP): ISS, IPTU ou Contribuinte, a certidão certa no Portal Cidadão",
+      "descricao": "Itapetininga (SP) emite a certidão negativa no Portal Cidadão em três versões: ISS, IPTU e Contribuinte. Base: Lei Complementar 13/2003.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -12873,6 +13251,15 @@
       "h1": "CND de Jacareí (SP): a certidão que sai pela inscrição",
       "descricao": "CND de Jacareí (SP): no Siap e-GOV você escolhe certidão imobiliária ou mobiliária e digita a inscrição. Veja prazo, anistia de 2026 e como validar.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-jaguariuna",
+      "tipo": "guia de cidade",
+      "titulo": "CND Jaguariúna: Portal do Cidadão e o CTM de 1991",
+      "h1": "CND de Jaguariúna: o caminho da certidão municipal, do Autoatendimento ao Protocolo",
+      "descricao": "Em Jaguariúna, a Prefeitura indica a Certidão Negativa no Autoatendimento on-line; o Código Tributário é a Lei Complementar 4, de 1991.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13112,6 +13499,33 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-limoeiro",
+      "tipo": "guia de cidade",
+      "titulo": "CND Limoeiro: validade de 60 dias no Código Tributário",
+      "h1": "CND de Limoeiro (PE): a certidão mercantil, a do imóvel e o que diz a Lei Complementar 109/2017",
+      "descricao": "Em Limoeiro (PE), a Lei Complementar 109/2017 fixa até 10 dias para emitir a certidão negativa e validade de 60 dias. Veja o portal e a autenticação.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-limoeiro-do-norte",
+      "tipo": "guia de cidade",
+      "titulo": "CND Limoeiro do Norte: imóvel, empresa ou contribuinte",
+      "h1": "CND de Limoeiro do Norte (CE): as três certidões do Portal do Contribuinte e como validar cada uma",
+      "descricao": "Em Limoeiro do Norte (CE), a CND sai no Portal do Contribuinte em três versões (imóvel, econômico e contribuinte), cada uma com código de validação.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-linhares",
+      "tipo": "guia de cidade",
+      "titulo": "CND Linhares: validade de 90 dias e emissão no portal GPI",
+      "h1": "CND de Linhares (ES): a certidão sai no portal GPI e vale 90 dias",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-lins",
       "tipo": "guia de cidade",
       "titulo": "CND Lins: Código Tributário dá 10 dias para a certidão",
@@ -13204,6 +13618,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-mafra",
+      "tipo": "guia de cidade",
+      "titulo": "CND Mafra: validade de 180 dias pelo Decreto 4.082/2017",
+      "h1": "CND de Mafra (SC): a certidão de pessoa, a do imóvel e as regras do Decreto nº 4.082/2017",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-mage",
       "tipo": "guia de cidade",
       "titulo": "CND Magé: decreto de 2025 fixa validade de 30 dias",
@@ -13251,6 +13674,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-manicore",
+      "tipo": "guia de cidade",
+      "titulo": "CND Manicoré: 4 formas de busca no Portal de Serviços",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-maraba",
       "tipo": "guia de cidade",
       "titulo": "CND Marabá (PA): certidão válida por 60 dias pelo Código",
@@ -13275,6 +13707,42 @@
       "h1": "CND de Maranguape (CE): o que o Código Tributário consolidado diz e onde a empresa emite",
       "descricao": "CND de Maranguape (CE): o Código Tributário (LC nº 001/2018), consolidado pelo Decreto nº 8.356/2026, dá 10 dias para a certidão e veda cobrar taxa.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-marechal-candido-rondon",
+      "tipo": "guia de cidade",
+      "titulo": "CND Marechal Cândido Rondon: Autoatendimento e DT-e",
+      "h1": "CND de Marechal Cândido Rondon (PR): o Autoatendimento da Prefeitura, o DT-e e o Código de 2002",
+      "descricao": "Em Marechal Cândido Rondon (PR), a CND sai no Autoatendimento da Prefeitura, que também confere a autenticidade. Veja a lei do DT-e de 2025 e o protesto da CDA.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-marechal-deodoro",
+      "tipo": "guia de cidade",
+      "titulo": "CND Marechal Deodoro: mercantil, imobiliária e CGM no Portal",
+      "h1": "Certidão negativa de débitos de Marechal Deodoro (AL): mercantil, imobiliária ou CGM pelo Portal Finanças",
+      "descricao": "Marechal Deodoro (AL) emite CND mercantil, imobiliária e CGM no portal da Secretaria de Finanças; o Código Tributário (Lei 1.216/2017) fixa até 60 dias.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-mariana",
+      "tipo": "guia de cidade",
+      "titulo": "CND Mariana: certidão de regularidade fiscal de 90 dias",
+      "h1": "Certidão negativa de Mariana (MG): a situação fiscal é lida em conjunto",
+      "descricao": "Em Mariana (MG), a certidão de regularidade fiscal sai no Portal do Contribuinte e vale 90 dias (LC nº 007/2001, art. 222). Débito em qualquer imóvel pesa.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-marica",
+      "tipo": "guia de cidade",
+      "titulo": "CND Maricá: certidão de empresas no Portal SIM",
+      "h1": "CND de Maricá (RJ): a certidão de empresas e a de imóvel no Portal SIM",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13325,6 +13793,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-maues",
+      "tipo": "guia de cidade",
+      "titulo": "CND Maués: pedido presencial e validade de 60 dias",
+      "h1": "CND de Maués (AM): requerimento em duas vias no balcão e validade fixada em lei",
+      "descricao": "CND de Maués (AM): pedido no Departamento de Arrecadação e Tributos, documentos exigidos e a validade de até 60 dias da LC 019/2019.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-mesquita",
       "tipo": "guia de cidade",
       "titulo": "CND Mesquita: Fazenda, dívida ativa e validade de 90 dias",
@@ -13340,6 +13817,15 @@
       "h1": "CND de Mineiros (GO): o SIG Serviços Online, os tipos de certidão e a validação",
       "descricao": "",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-mirassol",
+      "tipo": "guia de cidade",
+      "titulo": "CND Mirassol: Código de 2001 dá 10 dias úteis no balcão",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13361,6 +13847,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-mogi-guacu",
+      "tipo": "guia de cidade",
+      "titulo": "CND Mogi Guaçu: certidão de ISSQN vale 180 dias",
+      "h1": "CND de Mogi Guaçu (SP): débitos mobiliário, imobiliário, ISSQN e como validar",
+      "descricao": "CND de Mogi Guaçu (SP): certidões de débitos mobiliário e imobiliário no portal da Prefeitura e certidão de ISSQN com validade de 180 dias no SIGISS.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-mogi-mirim",
       "tipo": "guia de cidade",
       "titulo": "CND Mogi Mirim: 90 dias de validade pelo Decreto 5.749",
@@ -13376,6 +13871,24 @@
       "h1": "CND de Moju (PA): MEU ISS, o art. 55 do Código e o que fazer com débito",
       "descricao": "CND de Moju (PA): sai no módulo MEU ISS da Secretaria de Fazenda. O Código Tributário (Lei 727/2002, art. 55) fixa 10 dias úteis para o pedido.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-mongagua",
+      "tipo": "guia de cidade",
+      "titulo": "CND Mongaguá: Código Tributário de 1985 fixa 10 dias",
+      "h1": "CND de Mongaguá (SP): a Certidão de Regularidade Fiscal do Portal de Serviços e o Código de 1985",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-monte-alegre-pa",
+      "tipo": "guia de cidade",
+      "titulo": "CND Monte Alegre (PA): Código de 2023 manda sair em 5 dias",
+      "h1": "CND de Monte Alegre (PA): três certidões no portal da Secretaria de Finanças e o prazo de 5 dias úteis do Código de 2023",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13406,6 +13919,24 @@
       "consultas": [
         "Prefeitura / MG / Montes Claros / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-morada-nova",
+      "tipo": "guia de cidade",
+      "titulo": "CND Morada Nova (CE): validade de 90 dias no CTM",
+      "h1": "CND de Morada Nova (CE): três chaves de emissão e prazo de 90 dias em lei",
+      "descricao": "Em Morada Nova (CE), a CND sai no portal Serviços Tributários e vale 90 dias; a positiva com efeito de negativa, 30 dias (Lei nº 1.637/2013, arts. 250 e 251).",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-moreno",
+      "tipo": "guia de cidade",
+      "titulo": "CND Moreno: certidão mercantil no Portal do Contribuinte",
+      "h1": "CND de Moreno (PE): a certidão mercantil, a imobiliária e o que o Código Tributário diz sobre cada uma",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/certidao-negativa-municipal-mossoro",
@@ -13498,6 +14029,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-nova-mutum",
+      "tipo": "guia de cidade",
+      "titulo": "CND Nova Mutum: 4 tipos de certidão, do CNPJ ao imóvel",
+      "h1": "CND de Nova Mutum (MT): os quatro tipos de certidão do Portal do Contribuinte e como conferir cada um",
+      "descricao": "Em Nova Mutum (MT), o Portal do Contribuinte emite certidão do contribuinte, imobiliária, de valor venal e de histórico do imóvel de cinco anos.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-nova-odessa",
+      "tipo": "guia de cidade",
+      "titulo": "CND Nova Odessa: certidão por CNPJ e inscrição municipal",
+      "h1": "CND de Nova Odessa (SP): mobiliário para a empresa, imobiliário para o imóvel",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-nova-serrana",
       "tipo": "guia de cidade",
       "titulo": "CND Nova Serrana: Código Tributário novo (LC 66/2025)",
@@ -13522,6 +14071,24 @@
       "h1": "CND de Novo Hamburgo (RS): Certidão Geral do Contribuinte ou certidão do imóvel",
       "descricao": "CND de Novo Hamburgo (RS): pelo CNPJ sai a Certidão Geral do Contribuinte; pelo DIC, a do IPTU. Parcelamento da Lei 2.137/2010 dá efeito de negativa.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-novo-repartimento",
+      "tipo": "guia de cidade",
+      "titulo": "CND Novo Repartimento: Código de 2018 fixa 60 dias",
+      "h1": "CND de Novo Repartimento (PA): o Portal do Contribuinte e as regras da Lei nº 1.573/2018",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-olimpia",
+      "tipo": "guia de cidade",
+      "titulo": "CND Olímpia: certidão de empresa e imóvel, LC 212/2018",
+      "h1": "CND de Olímpia (SP): Portal Tributário da Prefeitura e a Lei Complementar nº 212/2018",
+      "descricao": "Olímpia (SP) emite a CND de empresa e a de imóvel no Portal Tributário da Prefeitura. A regra está nos arts. 327 a 330 da Lei Complementar 212/2018.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13612,6 +14179,15 @@
       "h1": "Certidão negativa de Palhoça: emissão e conferência no Atende.Net",
       "descricao": "A certidão negativa de Palhoça sai no Portal de Serviços (Atende.Net) pelo CNPJ, com a data-limite impressa. A autenticidade se confere no mesmo endereço.",
       "atualizadoEm": "2026-10-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-palmares",
+      "tipo": "guia de cidade",
+      "titulo": "CND Palmares: certidão mercantil pede senha por e-mail",
+      "h1": "CND de Palmares (PE): mercantil, C.G.M ou imobiliária no Portal do Contribuinte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13770,6 +14346,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-paudalho",
+      "tipo": "guia de cidade",
+      "titulo": "CND Paudalho: Código de 2013 dá 60 dias de validade",
+      "h1": "Certidão negativa de Paudalho (PE): 60 dias de validade pela Lei 710/2013",
+      "descricao": "Paudalho (PE): a Lei 710/2013, Código Tributário, fixa 60 dias de validade e 10 dias de prazo para a CND, emitida no Portal do Contribuinte.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-paulinia",
       "tipo": "guia de cidade",
       "titulo": "CND Paulínia: Certidão de Débitos pela inscrição e CNPJ",
@@ -13797,12 +14382,48 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-pedro-leopoldo",
+      "tipo": "guia de cidade",
+      "titulo": "CND Pedro Leopoldo: validade de 90 dias na Lei 2.909",
+      "h1": "CND de Pedro Leopoldo (MG): a Certidão de Débito sai no Portal do Cidadão e vale 90 dias pelo Código Tributário",
+      "descricao": "Em Pedro Leopoldo (MG), a CND sai no Portal do Cidadão, por contribuinte ou por imóvel. A Lei 2.909/2006 fixa validade de 90 dias e dá efeito de negativa.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-pelotas",
       "tipo": "guia de cidade",
       "titulo": "CND Pelotas (RS): certidões tributárias da Fazenda",
       "h1": "CND de Pelotas: sete certidões, quatro delas de imóvel",
       "descricao": "Em Pelotas as certidões tributárias saem pela área Certidões da Fazenda municipal: de débitos, de baixa de atividade, de atividade econômica e as do imóvel.",
       "atualizadoEm": "2026-11-18",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-penapolis",
+      "tipo": "guia de cidade",
+      "titulo": "CND Penápolis: certidão mobiliária exige cadastro no site",
+      "h1": "CND de Penápolis (SP): certidão mobiliária, imobiliária e de valor venal com login",
+      "descricao": "Em Penápolis (SP), a certidão mobiliária, a imobiliária e a de valor venal saem na Área Restrita da Prefeitura, com login por e-mail. Lei 777/1998 dá 15 dias.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-penedo",
+      "tipo": "guia de cidade",
+      "titulo": "CND Penedo: Portal do Contribuinte e a Lei 1.789/2022",
+      "h1": "CND de Penedo (AL): o Portal do Contribuinte e o que diz o Código Tributário de 2022",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-pesqueira",
+      "tipo": "guia de cidade",
+      "titulo": "CND Pesqueira: certidão mercantil, CGM e imobiliária",
+      "h1": "Certidão negativa de débitos de Pesqueira: mercantil, CGM e de imóvel no Portal do Contribuinte",
+      "descricao": "Pesqueira (PE) emite a CND no Portal do Contribuinte da Secretaria de Finanças: mercantil, CGM e de imóvel por inscrição cartográfica ou CIB.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13857,6 +14478,15 @@
       "h1": "CND de Piracicaba (SP): 180 dias de validade e as regras do Código de 2025",
       "descricao": "CND de Piracicaba (SP): o Código Tributário de 2025 (LC nº 477) fixa 180 dias de validade, prazo de 10 dias e três tipos de certidão. Veja onde pedir.",
       "atualizadoEm": "2026-11-21",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-pirapora",
+      "tipo": "guia de cidade",
+      "titulo": "CND Pirapora: validade de até 90 dias no Código de 2021",
+      "h1": "CND de Pirapora (MG): as três certidões do Portal de Serviços e o Código Tributário de 2021",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -13934,12 +14564,39 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-ponte-nova",
+      "tipo": "guia de cidade",
+      "titulo": "CND Ponte Nova: negativa vale 90 dias pela LC 2.058/1995",
+      "h1": "Certidão negativa municipal de Ponte Novapelo Web Cidadão e pela LC 2.058/1995",
+      "descricao": "CND de Ponte Nova (MG) no Web Cidadão da Prefeitura: o Código Tributário dá 90 dias à negativa e 30 à positiva com efeito de negativa.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-portel",
+      "tipo": "guia de cidade",
+      "titulo": "CND Portel: certidão no IPTU Digital e Código de 2005",
+      "h1": "CND de Portel (PA): a certidão municipal passa pelo IPTU Digital e pelo ISS Digital da Prefeitura",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-porto-alegre",
       "tipo": "guia de cidade",
       "titulo": "CND municipal Porto Alegre: qual das 5 certidões da SMF emitir",
       "h1": "Certidão negativa municipal de Porto Alegre: as cinco certidões da SMF",
       "descricao": "Para a empresa, a CND de Porto Alegre é a negativa da pessoa jurídica, pelo CNPJ. A SMF emite online outras quatro: imóvel, cadastro imobiliário, inexistência de imóveis e ISSQN substituto. Link oficial.",
       "atualizadoEm": "2026-11-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-porto-feliz",
+      "tipo": "guia de cidade",
+      "titulo": "CND Porto Feliz: imóvel on-line, empresa no balcão (LC 18)",
+      "h1": "CND de Porto Feliz (SP): o que sai no Portal do Cidadão e o que depende de pedido à Prefeitura",
+      "descricao": "Em Porto Feliz (SP), o Portal do Cidadão emite a Certidão Negativa de IPTU; a da empresa segue o art. 287 do Código Tributário (LC 18/1997).",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -14042,6 +14699,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-registro",
+      "tipo": "guia de cidade",
+      "titulo": "CND Registro: decreto de 2014 dá 180 dias à negativa",
+      "h1": "CND de Registro (SP): o decreto que fixa 180 dias para a negativa e 30 para a positiva com efeito de negativa",
+      "descricao": "Em Registro (SP), o Decreto 1.910/2014 dá 180 dias à certidão negativa e 30 à positiva com efeito de negativa, com até 15 dias para a Prefeitura emitir.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-resende",
       "tipo": "guia de cidade",
       "titulo": "CND Resende: negativa vale 60 dias, a com efeito 30",
@@ -14077,6 +14743,15 @@
       "h1": "CND de Ribeirão Preto: on-line ou por processo digital",
       "descricao": "A CND de Ribeirão Preto sai on-line pelo CNPJ e a inscrição municipal e vale 180 dias. ISS e IPTU têm certidão própria. Sem inscrição, processo digital em 10 dias úteis.",
       "atualizadoEm": "2026-11-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-rio-bonito",
+      "tipo": "guia de cidade",
+      "titulo": "CND Rio Bonito: Portal do Contribuinte e CTM de 2003",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -14161,6 +14836,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-rolim-de-moura",
+      "tipo": "guia de cidade",
+      "titulo": "CND Rolim de Moura: validade de 60 dias na Lei 947/2000",
+      "h1": "",
+      "descricao": "Em Rolim de Moura (RO), a CND sai no Portal do Contribuinte. O Código Tributário (Lei 947/2000) fixa 60 dias de validade e 10 dias para expedir.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-rondonopolis",
       "tipo": "guia de cidade",
       "titulo": "CND Rondonópolis: positiva com efeito de negativa on-line",
@@ -14185,6 +14869,15 @@
       "h1": "CND de Sabará (MG): as duas certidões do Portal Tributário e o que o Código de 2021 manda",
       "descricao": "Em Sabará (MG) a certidão de débitos sai por inscrição: uma tela para o IPTU, outra para o ISSQN. O Código de 2021 fixa validade de 180 dias.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-salgueiro",
+      "tipo": "guia de cidade",
+      "titulo": "CND Salgueiro: novo Código Tributário e validade de 90 dias",
+      "h1": "Certidão negativa de débitos de Salgueiro (PE): contribuinte, estabelecimento ou imóvel no Portal do Contribuinte",
+      "descricao": "Salgueiro (PE) emite a CND no Portal do Contribuinte: certidão de contribuinte, estabelecimento ou imóvel; a Lei 2.652/2025 fixa validade de 90 dias.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -14343,6 +15036,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-santo-amaro",
+      "tipo": "guia de cidade",
+      "titulo": "CND Santo Amaro: negativa vale 90 dias pela LC 01/2023",
+      "h1": "CND de Santo Amaro (BA): as certidões do Portal do Contribuinte e o que manda o Código Tributário de 2023",
+      "descricao": "Em Santo Amaro (BA), o Código Tributário de 2023 dá 90 dias à certidão negativa e 30 à positiva com efeito de negativa. Onde emitir e como validar.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-santo-andre",
       "tipo": "guia de cidade",
       "titulo": "CND Santo André: débitos mobiliários e imobiliários",
@@ -14406,6 +15108,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-sao-borja",
+      "tipo": "guia de cidade",
+      "titulo": "CND São Borja: online vale 30 dias, no balcão 60",
+      "h1": "CND de São Borja (RS): Certidões Fiscais no São Borja online, com 30 dias de validade quando emitida pela internet",
+      "descricao": "Em São Borja (RS), a CND sai no São Borja online por matrícula, inscrição ou nome. O Código Tributário (LC 099/2017) dá 30 dias à certidão emitida online.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-sao-caetano-do-sul",
       "tipo": "guia de cidade",
       "titulo": "CND São Caetano do Sul: empresa pelo CCM, imóvel e valor venal",
@@ -14448,6 +15159,15 @@
       "h1": "CND de São Francisco do Sul: o Autoatendimento",
       "descricao": "Em São Francisco do Sul a certidão de débitos sai no Autoatendimento da prefeitura pelo CNPJ, sem login, e vale 60 dias. Com débito, sai a positiva. Autenticidade pelo número/ano.",
       "atualizadoEm": "2026-11-06",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-sao-gabriel-rs",
+      "tipo": "guia de cidade",
+      "titulo": "CND São Gabriel (RS): Código de 2001 fixa 3 meses",
+      "h1": "CND de São Gabriel (RS): Cidadão Online, Código Tributário de 2001 e três meses de validade",
+      "descricao": "Em São Gabriel (RS), a CND sai no Cidadão Online da Prefeitura. O art. 180 da Lei 2.556/2001 dá à certidão negativa validade de 3 meses.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -14790,6 +15510,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-surubim",
+      "tipo": "guia de cidade",
+      "titulo": "CND Surubim: validade de 60 dias na Lei 506/2014",
+      "h1": "CND de Surubim (PE): a certidão negativa mercantil e os 60 dias da Lei 506/2014",
+      "descricao": "A CND de Surubim (PE) sai no Portal do Contribuinte da Secretaria de Finanças. A Lei 506/2014 fixa validade de 60 dias para a certidão negativa.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-suzano",
       "tipo": "guia de cidade",
       "titulo": "CND Suzano: certidão de débitos mobiliários e IPTU",
@@ -14823,6 +15552,15 @@
       "h1": "CND de Tatuí (SP): a certidão de ISS, a de IPTU e o Código Tributário de 1983",
       "descricao": "Em Tatuí (SP) a certidão negativa de ISS e a de IPTU saem em menus diferentes do Portal do Cidadão, com login gov.br. O Código de 1983 dá 10 dias no balcão.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-taua",
+      "tipo": "guia de cidade",
+      "titulo": "CND Tauá: certidão da empresa pela inscrição econômica",
+      "h1": "CND de Tauá (CE): três certidões no portal, uma regra no Código de 2010",
+      "descricao": "CND de Tauá (CE): Certidão de Empresas com inscrição econômica e CNPJ, validação por código e a Lei 1.768/2010 lida artigo por artigo.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -14916,12 +15654,39 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-toledo-pr",
+      "tipo": "guia de cidade",
+      "titulo": "CND Toledo (PR): validade de 60 dias no Código de 2006",
+      "h1": "CND de Toledo (PR): a certidão municipal que vale até 60 dias e sai pelo Portal do Contribuinte",
+      "descricao": "A CND de Toledo (PR) sai no Portal do Contribuinte da Prefeitura. A Lei 1.931/2006 fixa validade de até 60 dias e 30 dias para quem tem parcelamento.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-tome-acu",
       "tipo": "guia de cidade",
       "titulo": "CND Tomé-Açu: emissão no STM e Tributos na PA-140",
       "h1": "CND de Tomé-Açu (PA): emissão no Sistema Tributário, validação e o que fazer quando há débito",
       "descricao": "",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-trairi",
+      "tipo": "guia de cidade",
+      "titulo": "CND Trairi: validade de até 90 dias no Código Tributário",
+      "h1": "CND de Trairi (CE): empresa, imóvel ou contribuinte no portal da Prefeitura, com validade de até 90 dias",
+      "descricao": "Em Trairi (CE), a CND sai no portal de serviços da Prefeitura. O Código Tributário (LC 001/2017) manda entregar em 10 dias e fixa validade de até 90.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-tramandai",
+      "tipo": "guia de cidade",
+      "titulo": "CND Tramandaí: certidão por nome, imóvel ou inscrição",
+      "h1": "CND de Tramandaí (RS): três caminhos no e-Cidade Online e a Lei 570/1984",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -14976,6 +15741,15 @@
       "h1": "CND de Tucuruí (PA): o pedido na Fazenda, o prazo de 10 dias e a validade de 90",
       "descricao": "CND de Tucuruí (PA): o Código Tributário (Lei 7.142/2006, art. 284) manda expedir em 10 dias e fixa validade de 90 dias. Pedido na SEMFAZ.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-tupa",
+      "tipo": "guia de cidade",
+      "titulo": "CND Tupã: certidão vale 30 dias pelo Código de 2009",
+      "h1": "CND de Tupã (SP): a Certidão de Regularidade Fiscal e as regras da LC 167/2009",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -15037,6 +15811,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-uniao-da-vitoria",
+      "tipo": "guia de cidade",
+      "titulo": "CND União da Vitória: 30 dias de validade no Código",
+      "h1": "CND de União da Vitória (PR): três certidões no Cidadão Web e a regra dos 30 dias",
+      "descricao": "União da Vitória (PR) emite certidão negativa de contribuinte, de econômico e de imóvel no Cidadão Web. A LC 13/2013 fixa validade de 30 dias.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-uniao-dos-palmares",
+      "tipo": "guia de cidade",
+      "titulo": "CND União dos Palmares: CTM de 2017 fixa 60 dias",
+      "h1": "Certidão negativa de União dos Palmares (AL): o que diz a Lei 1.341/2017 e onde pedir",
+      "descricao": "Em União dos Palmares (AL), a Lei 1.341/2017 dá 60 dias de validade à certidão negativa e prevê a positiva com efeito de negativa.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-uruguaiana",
       "tipo": "guia de cidade",
       "titulo": "CND Uruguaiana: Cidadão Online e Lei 2.413/1993",
@@ -15070,6 +15862,15 @@
       "h1": "CND de Valença (RJ): uma certidão por raiz de CNPJ, 30 dias de validade e conferência obrigatória",
       "descricao": "CND de Valença (RJ) sai no e-GOV da Prefeitura. O Código Tributário, na redação de 2026, fixa 30 dias de validade e uma certidão para matriz e filiais.",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-valinhos",
+      "tipo": "guia de cidade",
+      "titulo": "CND Valinhos: a mobiliária só vale junto com a do SIGISSWEB",
+      "h1": "CND de Valinhos: duas certidões que só valem juntas",
+      "descricao": "Em Valinhos (SP), a CND Mobiliária de empresa só vale apresentada com a certidão do SIGISSWEB. Positiva com efeito de negativa sai por protocolo no 1DOC.",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -15145,12 +15946,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/certidao-negativa-municipal-vicosa-do-ceara",
+      "tipo": "guia de cidade",
+      "titulo": "CND Viçosa do Ceará: Lei 601/2012 manda entregar em 10 dias",
+      "h1": "CND de Viçosa do Ceará (CE): certidão de débito no Meu IPTU, CND no Meu ISS e a regra da Lei 601/2012",
+      "descricao": "Em Viçosa do Ceará, a certidão de débitos sai no Meu IPTU e no Meu ISS da Prefeitura. A Lei 601/2012 (Código Tributário) fixa entrega em 10 dias.",
+      "atualizadoEm": "2026-12-11",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/certidao-negativa-municipal-vicosa-mg",
       "tipo": "guia de cidade",
       "titulo": "CND Viçosa MG: por contribuinte, imóvel ou inscrição",
       "h1": "CND de Viçosa (MG): Certidão Negativa de Débito no Portal do Cidadão, em três formas de pesquisa",
       "descricao": "",
       "atualizadoEm": "2026-11-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-videira",
+      "tipo": "guia de cidade",
+      "titulo": "CND Videira: Código Tributário de 1985, arts. 140 a 145",
+      "h1": "CND de Videira (SC): a certidão do Autoatendimento, o Código de 1985 e a conferência por número",
+      "descricao": "",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {
@@ -15196,6 +16015,15 @@
       "h1": "CND de Vitória da Conquista: balcão, WhatsApp ou formulário",
       "descricao": "Em Vitória da Conquista a Certidão Negativa de Débitos é da Sefin: no balcão, na hora, ou pelo WhatsApp automático, 24 horas. A específica leva até 10 dias.",
       "atualizadoEm": "2026-11-18",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-negativa-municipal-vitoria-de-santo-antao",
+      "tipo": "guia de cidade",
+      "titulo": "CND Vitória de Santo Antão: 90 dias de validade pelo CTM",
+      "h1": "CND de Vitória de Santo Antão: 90 dias para a negativa, 30 para a de regularidade",
+      "descricao": "Em Vitória de Santo Antão (PE), a certidão negativa vale 90 dias e a positiva com efeito de negativa, 30 (Lei nº 3.270/2007, arts. 318 e 319).",
+      "atualizadoEm": "2026-12-11",
       "consultas": []
     },
     {

@@ -12,8 +12,8 @@ páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
 | --- | --- | --- |
 | [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 802 |
 | [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 167 (128 em produção, 21 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 5.326 |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.772 |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 6.160 |
+| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.864 |
 
 **Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Mapa do site**, página por página: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
@@ -35,7 +35,7 @@ Atualizado em 11/12/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 | Tipo | Páginas |
 | --- | --- |
 | Consulta por órgão | 598 |
-| Guia de cidade | 487 |
+| Guia de cidade | 579 |
 | Consulta: comarca do TJMG | 298 |
 | Guia e página de produto | 153 |
 | API de CND por cidade | 121 |
@@ -165,6 +165,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | São Paulo | SP | Dívida Ativa (CCM); AIT; AIT (Últimos 36 meses) | [guia](https://hathdata.com/certidao-negativa-municipal-sao-paulo) |
 | Taboão da Serra | SP | Certidão Negativa do Mobiliário; Autenticidade das Certidões | [guia](https://hathdata.com/certidao-negativa-municipal-taboao-da-serra) |
 | Taubaté | SP | Certidão de Débitos do Devedor; Certidão Imobiliária; Certidão Mobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-taubate) |
+| Valinhos | SP | Validar Certidão (Mobiliário e ISSQN) | [guia](https://hathdata.com/certidao-negativa-municipal-valinhos) |
 | Palmas | TO | Certidão de Situação Fiscal; Certidão de Lançamento do Imóvel; Certidão de Decadência | [guia](https://hathdata.com/certidao-negativa-municipal-palmas) |
 
 A lista completa, com as cidades sob demanda, está em [`dados/prefeituras.json`](dados/prefeituras.json) e na

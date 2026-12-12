@@ -2565,10 +2565,59 @@
       "documentos": [
         "Certidão Negativa de Débitos"
       ],
-      "guia": null,
+      "guia": "https://hathdata.com/certidao-negativa-municipal-ilheus",
       "api": null,
-      "atualizadoEm": null,
-      "fontesOficiais": []
+      "atualizadoEm": "2026-12-11",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Ilhéus: site oficial",
+          "url": "https://www.ilheus.ba.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Ilhéus: Carta de Serviços",
+          "url": "https://www.ilheus.ba.gov.br/servicos"
+        },
+        {
+          "nome": "Prefeitura de Ilhéus: Legislação Tributos (SEFAZ)",
+          "url": "https://www.ilheus.ba.gov.br/detalhe-da-materia/info/legislacao-tributos/144612"
+        },
+        {
+          "nome": "Lei nº 3.723/2014: Código Tributário e de Rendas (compilado da Prefeitura)",
+          "url": "https://www.ilheus.ba.gov.br/abrir_arquivo.aspx/Lei_Ordinaria_3723_2014?cdLocal=5&arquivo=%7B6E4CDBAC-DBA4-D3BE-D14C-E62BEAE70E17%7D.pdf"
+        },
+        {
+          "nome": "Câmara de Ilhéus: Lei nº 4.341/2025",
+          "url": "https://sapl.ilheus.ba.leg.br/media/sapl/public/normajuridica/2025/49/lei_no_4341-2025_-_altera_a_lei_no_3723_codigo_tributario_e_de_rendas.pdf"
+        },
+        {
+          "nome": "Câmara de Ilhéus: Lei nº 4.294/2024",
+          "url": "https://sapl.ilheus.ba.leg.br/media/sapl/public/normajuridica/2024/135/4294.pdf"
+        },
+        {
+          "nome": "Prefeitura de Ilhéus: Lei nº 3.727/2015",
+          "url": "https://www.ilheus.ba.gov.br/detalhe-da-legislacao/info/lei-ordinaria-3727-2015/13312"
+        },
+        {
+          "nome": "NFS-e e DT-e de Ilhéus",
+          "url": "http://nfse.ilheus.ba.gov.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "SEFAZ-BA: emissão de certidão",
+          "url": "https://servicos.sefaz.ba.gov.br/sistemas/DSCRE/Modulos/Publico/EmissaoCertidao.aspx"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        }
+      ]
     },
     {
       "cidade": "Ilhota",
@@ -6671,10 +6720,51 @@
       "documentos": [
         "Validar Certidão (Mobiliário e ISSQN)"
       ],
-      "guia": null,
+      "guia": "https://hathdata.com/certidao-negativa-municipal-valinhos",
       "api": null,
-      "atualizadoEm": null,
-      "fontesOficiais": []
+      "atualizadoEm": "2026-12-11",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Valinhos: Lei nº 3.915/2005, Código Tributário do Município",
+          "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/7716/"
+        },
+        {
+          "nome": "Prefeitura de Valinhos: Lei nº 6.919/2026, REFIS VALINHOS 2026",
+          "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/20135/"
+        },
+        {
+          "nome": "Secretaria da Fazenda de Valinhos: Portal de Serviços Eletrônicos (guia dos serviços)",
+          "url": "https://valinhosdigital.sp.gov.br/zoneamento/empresas/portal_de_servicos.html"
+        },
+        {
+          "nome": "Secretaria da Fazenda de Valinhos: Solicitar Vinculação de Contador",
+          "url": "https://valinhosdigital.sp.gov.br/zoneamento/empresas/vinculo_contador.html"
+        },
+        {
+          "nome": "Prefeitura de Valinhos: IPTU, Benefícios e Informações",
+          "url": "https://www.valinhos.sp.gov.br/iptu-benficios-informacoes"
+        },
+        {
+          "nome": "Prefeitura de Valinhos: acervo de Legislação",
+          "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/"
+        },
+        {
+          "nome": "Código Tributário Nacional, arts. 205 e 206",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões de débitos federais",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Emissor Nacional da NFS-e",
+          "url": "https://www.nfse.gov.br/EmissorNacional/Login"
+        }
+      ]
     },
     {
       "cidade": "Vargem Grande Paulista",
