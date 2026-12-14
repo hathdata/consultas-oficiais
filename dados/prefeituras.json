@@ -2,7 +2,7 @@
   "fonte": "https://hathdata.com",
   "descricao": "Prefeituras atendidas, com a guia de cada cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-11",
+  "geradoEm": "2026-12-13",
   "total": 167,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "producao": 128,
@@ -3907,7 +3907,9 @@
       "uf": "AM",
       "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "Certidão Negativa de Débitos de Tributos Municipais",
+        "CND pela Inscrição Municipal (CMC)",
+        "CND pela Matrícula do IPTU"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-manaus",
       "api": "https://hathdata.com/api-cnd-manaus",
@@ -6010,10 +6012,11 @@
       "situacao": "em produção",
       "documentos": [
         "Certidão Negativa de Débitos (CNPJ)",
-        "Autenticidade de Certidão"
+        "Autenticidade de Certidão",
+        "Extrato de Débito (login gov.br)"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-francisco-do-sul",
-      "api": null,
+      "api": "https://hathdata.com/api-cnd-sao-francisco-do-sul",
       "atualizadoEm": "2026-11-06",
       "fontesOficiais": []
     },

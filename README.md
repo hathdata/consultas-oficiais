@@ -10,21 +10,21 @@ páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
 
 | Arquivo | O que tem | Registros |
 | --- | --- | --- |
-| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 802 |
+| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 805 |
 | [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 167 (128 em produção, 21 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 6.160 |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.864 |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 6.162 |
+| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.570 |
 
 **Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Mapa do site**, página por página: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 11/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 13/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas por esfera
 
 | Esfera | Consultas |
 | --- | --- |
-| Municipal | 292 |
+| Municipal | 295 |
 | Judiciário | 270 |
 | Federal | 134 |
 | Estadual | 99 |
@@ -34,9 +34,8 @@ Atualizado em 11/12/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 
 | Tipo | Páginas |
 | --- | --- |
-| Consulta por órgão | 598 |
+| Consulta por órgão | 602 |
 | Guia de cidade | 579 |
-| Consulta: comarca do TJMG | 298 |
 | Guia e página de produto | 153 |
 | API de CND por cidade | 121 |
 | CND estadual | 27 |
@@ -54,7 +53,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 
 | Cidade | UF | Documentos | Guia |
 | --- | --- | --- | --- |
-| Manaus | AM | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-manaus) |
+| Manaus | AM | Certidão Negativa de Débitos de Tributos Municipais; CND pela Inscrição Municipal (CMC); CND pela Matrícula do IPTU | [guia](https://hathdata.com/certidao-negativa-municipal-manaus) |
 | Macapá | AP | Emissão de Certidão (CND); Certidão Nada Consta; Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-macapa) |
 | Santana | AP | Certidão Negativa de Débitos; Autenticidade de Documentos | [guia](https://hathdata.com/certidao-negativa-municipal-santana-ap) |
 | Feira de Santana | BA | Certidão Negativa de Débitos (empresa); Validação da Certidão de Débitos; Comprovante de Inscrição | [guia](https://hathdata.com/certidao-negativa-municipal-feira-de-santana) |
@@ -125,7 +124,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Lages | SC | Certidão Negativa de Débitos; Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-lages) |
 | Laguna | SC | Certidão Negativa de Contribuinte; Certidão Negativa de Econômico; Validação de Documentos | [guia](https://hathdata.com/certidao-negativa-municipal-laguna) |
 | Palhoça | SC | Certidão Negativa de Débitos; Guias de IPTU | [guia](https://hathdata.com/certidao-negativa-municipal-palhoca) |
-| São Francisco do Sul | SC | Certidão Negativa de Débitos (CNPJ); Autenticidade de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-sao-francisco-do-sul) |
+| São Francisco do Sul | SC | Certidão Negativa de Débitos (CNPJ); Autenticidade de Certidão; Extrato de Débito (login gov.br) | [guia](https://hathdata.com/certidao-negativa-municipal-sao-francisco-do-sul) |
 | São José | SC | Certidão Negativa de Débitos; Guias de ISS e Taxas | [guia](https://hathdata.com/certidao-negativa-municipal-sao-jose) |
 | Atibaia | SP | Certidão Negativa de Imóvel; Validação de Documentos | [guia](https://hathdata.com/certidao-negativa-municipal-atibaia) |
 | Barueri | SP | Certidão de Débitos ISS/Taxas | [guia](https://hathdata.com/certidao-negativa-municipal-barueri) |

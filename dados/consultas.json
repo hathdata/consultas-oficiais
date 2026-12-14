@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-11",
-  "total": 802,
+  "geradoEm": "2026-12-13",
+  "total": 805,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -1027,17 +1027,43 @@
       "pagina": "https://hathdata.com/api-cgu-renuncias-fiscais"
     },
     {
-      "nome": "Prefeitura / AM / Manaus / Certidão Negativa de Débitos",
+      "nome": "Prefeitura / AM / Manaus / CND pela Inscrição Municipal (CMC)",
       "orgao": "Prefeitura",
       "esfera": "municipal",
       "ufs": [
         "AM"
       ],
       "entrada": [
-        "CNPJ"
+        "Inscrição municipal"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-manaus"
+      "pagina": "https://hathdata.com/api-manaus-certidao-por-inscricao-municipal"
+    },
+    {
+      "nome": "Prefeitura / AM / Manaus / CND pela Matrícula do IPTU",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "AM"
+      ],
+      "entrada": [
+        "Matrícula IPTU"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-manaus-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / AM / Manaus / Validação de CND",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "AM"
+      ],
+      "entrada": [
+        "Chave de validação"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-manaus-validar-certidao"
     },
     {
       "nome": "Prefeitura / AP / Macapá / Validação de Certidão",
@@ -2340,6 +2366,19 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-sao-francisco-do-sul-validar-certidao"
+    },
+    {
+      "nome": "Prefeitura / SC / São Francisco do Sul / Extrato de Débito (login gov.br)",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Certificado A1"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sao-francisco-do-sul-extrato-de-debito"
     },
     {
       "nome": "Prefeitura / MT / Ipiranga do Norte / Certidão de Dados do Econômico",
