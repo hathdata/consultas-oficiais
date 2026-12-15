@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-13",
-  "total": 6162,
+  "geradoEm": "2026-12-15",
+  "total": 6169,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -11883,6 +11883,39 @@
         "https://hathdata.com/api-jundiai-tributacao-predial",
         "https://hathdata.com/api-jundiai-certidao-ambiental",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj"
+      ]
+    },
+    {
+      "url": "https://jurisconsult.tjma.jus.br/#/certidao-generate-bankruptcy-concordat-judicial-certificate-form",
+      "nome": "TJMA: Jurisconsult, certidão de falência",
+      "dominio": "jurisconsult.tjma.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjma-certidao-de-falencia"
+      ]
+    },
+    {
+      "url": "https://jurisconsult.tjma.jus.br/#/certidao-generate-forensic-practice-certificate-form",
+      "nome": "TJMA: Jurisconsult, Certidão de Prática Forense",
+      "dominio": "jurisconsult.tjma.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjma-certidoes-especiais"
+      ]
+    },
+    {
+      "url": "https://jurisconsult.tjma.jus.br/#/certidao-generate-state-certificate-form",
+      "nome": "TJMA: Jurisconsult, Certidão Estadual",
+      "dominio": "jurisconsult.tjma.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjma-certidao-civel-e-criminal",
+        "https://hathdata.com/api-tjma-certidao-de-improbidade"
+      ]
+    },
+    {
+      "url": "https://jurisconsult.tjma.jus.br/#/certidao-search-bankruptcy-concordat-judicial-certificate-form",
+      "nome": "TJMA: Jurisconsult, validação de certidão",
+      "dominio": "jurisconsult.tjma.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjma-validar-certidao"
       ]
     },
     {
@@ -25079,6 +25112,23 @@
       ]
     },
     {
+      "url": "https://siatweb.sefaz.pi.gov.br/certidao/situacao-fiscal-tributaria/validar-certidao",
+      "nome": "SEFAZ-PI: SIAT Web, Validar Certidão",
+      "dominio": "siatweb.sefaz.pi.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-pi-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://siatweb.sefaz.pi.gov.br/portal-publico/aplicacao/certido/103",
+      "nome": "SEFAZ-PI: SIAT Web, Certidão",
+      "dominio": "siatweb.sefaz.pi.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-pi-certidao",
+        "https://hathdata.com/api-sefaz-pi-certidao-divida-ativa"
+      ]
+    },
+    {
       "url": "https://siave.camara-arq.sp.gov.br/arquivo?Id=121093",
       "nome": "Câmara de Araraquara: Lei Complementar nº 79/2003 (certidão no parcelamento do solo)",
       "dominio": "siave.camara-arq.sp.gov.br",
@@ -25845,6 +25895,14 @@
       ]
     },
     {
+      "url": "https://sistemas1.sefaz.ma.gov.br/certidoes/jsp/emissaoCertidaoNegativaDividaAtiva/emissaoCertidaoNegativaDividaAtiva.jsf",
+      "nome": "SEFAZ-MA: Certidão Negativa de Dívida Ativa",
+      "dominio": "sistemas1.sefaz.ma.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-sefaz-ma-certidao-divida-ativa"
+      ]
+    },
+    {
       "url": "https://sistemas1.sefaz.ma.gov.br/sintegra/jsp/consultaSintegra/consultaSintegraFiltro.jsf",
       "nome": "SEFAZ/MA: Consulta SINTEGRA/ICMS",
       "dominio": "sistemas1.sefaz.ma.gov.br",
@@ -26425,7 +26483,9 @@
       "nome": "Semfaz São Luís: emissão de certidão (STM)",
       "dominio": "stm.semfaz.saoluis.ma.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-sao-luis"
+        "https://hathdata.com/certidao-negativa-municipal-sao-luis",
+        "https://hathdata.com/api-cnd-sao-luis",
+        "https://hathdata.com/api-sao-luis-certidao-de-imovel"
       ]
     },
     {
@@ -26433,7 +26493,8 @@
       "nome": "Semfaz São Luís: validação de certidão (STM)",
       "dominio": "stm.semfaz.saoluis.ma.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-sao-luis"
+        "https://hathdata.com/certidao-negativa-municipal-sao-luis",
+        "https://hathdata.com/api-sao-luis-validar-certidao"
       ]
     },
     {
@@ -35351,7 +35412,8 @@
         "https://hathdata.com/analise-de-credito-pj",
         "https://hathdata.com/limite-de-credito-para-cliente",
         "https://hathdata.com/cadastro-positivo",
-        "https://hathdata.com/seguranca-e-lgpd"
+        "https://hathdata.com/seguranca-e-lgpd",
+        "https://hathdata.com/kit-de-homologacao"
       ]
     },
     {
@@ -35614,7 +35676,8 @@
       "nome": "Coaf: Conselho de Controle de Atividades Financeiras",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/lista-de-sancoes-internacionais"
+        "https://hathdata.com/lista-de-sancoes-internacionais",
+        "https://hathdata.com/prevencao-a-lavagem-de-dinheiro"
       ]
     },
     {
@@ -37012,7 +37075,8 @@
       "dominio": "www.gov.br",
       "citadaEm": [
         "https://hathdata.com/consulta-cnpj-pelo-nome",
-        "https://hathdata.com/beneficiario-final-cnpj"
+        "https://hathdata.com/beneficiario-final-cnpj",
+        "https://hathdata.com/api-cnpj"
       ]
     },
     {
@@ -43596,7 +43660,8 @@
         "https://hathdata.com/analise-de-credito-pj",
         "https://hathdata.com/limite-de-credito-para-cliente",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
-        "https://hathdata.com/cndt"
+        "https://hathdata.com/cndt",
+        "https://hathdata.com/certidao-de-falencia"
       ]
     },
     {
@@ -43733,7 +43798,11 @@
         "https://hathdata.com/monitoramento-de-fornecedores",
         "https://hathdata.com/questionario-de-due-diligence",
         "https://hathdata.com/lei-anticorrupcao-fornecedores",
-        "https://hathdata.com/politica-de-terceiros"
+        "https://hathdata.com/politica-de-terceiros",
+        "https://hathdata.com/due-diligence",
+        "https://hathdata.com/compliance",
+        "https://hathdata.com/gestao-de-fornecedores",
+        "https://hathdata.com/gestao-de-terceiros"
       ]
     },
     {
@@ -43853,7 +43922,10 @@
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
         "https://hathdata.com/cadastro-positivo",
         "https://hathdata.com/antecedentes-criminais-policia-civil",
-        "https://hathdata.com/seguranca-e-lgpd"
+        "https://hathdata.com/seguranca-e-lgpd",
+        "https://hathdata.com/kit-de-homologacao",
+        "https://hathdata.com/contrato-empresarial",
+        "https://hathdata.com/api-cnpj"
       ]
     },
     {
@@ -43882,7 +43954,8 @@
       "citadaEm": [
         "https://hathdata.com/rd-station-crm-dados-publicos-do-cliente",
         "https://hathdata.com/api-onu-sancoes",
-        "https://hathdata.com/risco-de-terceiros"
+        "https://hathdata.com/risco-de-terceiros",
+        "https://hathdata.com/prevencao-a-lavagem-de-dinheiro"
       ]
     },
     {
@@ -44052,7 +44125,12 @@
         "https://hathdata.com/cndt",
         "https://hathdata.com/cartao-cnpj",
         "https://hathdata.com/consulta-cnpj",
-        "https://hathdata.com/cnd-federal"
+        "https://hathdata.com/cnd-federal",
+        "https://hathdata.com/kit-de-homologacao",
+        "https://hathdata.com/compliance",
+        "https://hathdata.com/certidao-de-falencia",
+        "https://hathdata.com/gestao-de-fornecedores",
+        "https://hathdata.com/avaliacao-de-fornecedores"
       ]
     },
     {
@@ -44107,7 +44185,10 @@
         "https://hathdata.com/questionario-de-due-diligence",
         "https://hathdata.com/matriz-de-risco-de-fornecedores",
         "https://hathdata.com/lei-anticorrupcao-fornecedores",
-        "https://hathdata.com/esg-fornecedores"
+        "https://hathdata.com/esg-fornecedores",
+        "https://hathdata.com/due-diligence",
+        "https://hathdata.com/compliance",
+        "https://hathdata.com/gestao-de-terceiros"
       ]
     },
     {
@@ -44613,7 +44694,8 @@
       "nome": "Lei nº 6.019/1974, art. 5º-A",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
-        "https://hathdata.com/monitoramento-de-fornecedores"
+        "https://hathdata.com/monitoramento-de-fornecedores",
+        "https://hathdata.com/gestao-de-terceiros"
       ]
     },
     {
@@ -44859,7 +44941,9 @@
       "nome": "Lei nº 9.613/1998 (prevenção à lavagem de dinheiro), art. 9º",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
-        "https://hathdata.com/kyb"
+        "https://hathdata.com/kyb",
+        "https://hathdata.com/due-diligence",
+        "https://hathdata.com/prevencao-a-lavagem-de-dinheiro"
       ]
     },
     {

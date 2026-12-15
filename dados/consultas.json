@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-13",
-  "total": 805,
+  "geradoEm": "2026-12-15",
+  "total": 806,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -1390,7 +1390,20 @@
       "pagina": null
     },
     {
-      "nome": "Prefeitura / MA / São Luís / Certidão Negativa de Débitos",
+      "nome": "Prefeitura / MA / São Luís / Certidão do Imóvel (inscrição imobiliária)",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "MA"
+      ],
+      "entrada": [
+        "Inscrição imobiliária"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sao-luis-certidao-de-imovel"
+    },
+    {
+      "nome": "Prefeitura / MA / São Luís / Validação de Certidão",
       "orgao": "Prefeitura",
       "esfera": "municipal",
       "ufs": [
@@ -1400,7 +1413,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-sao-luis"
+      "pagina": "https://hathdata.com/api-sao-luis-validar-certidao"
     },
     {
       "nome": "Prefeitura / MG / Araújos / Certidão Negativa de Débitos",
@@ -4564,8 +4577,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-ma-certidao-divida-ativa"
     },
     {
       "nome": "SEFAZ / MA / Certidão Negativa de Débitos",
@@ -4841,7 +4854,7 @@
       "pagina": null
     },
     {
-      "nome": "SEFAZ / PI / Solicitar Certidão Negativa da Dívida Ativa (CNDA)",
+      "nome": "SEFAZ / PI / Validar Certidão (CND e CNDA)",
       "orgao": "SEFAZ",
       "esfera": "estadual",
       "ufs": [
@@ -4851,20 +4864,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-negativa-de-debitos-estaduais"
-    },
-    {
-      "nome": "SEFAZ / PI / Solicitar Certidão Negativa de Débitos",
-      "orgao": "SEFAZ",
-      "esfera": "estadual",
-      "ufs": [
-        "PI"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-negativa-de-debitos-estaduais"
+      "pagina": "https://hathdata.com/api-sefaz-pi-validar-certidao"
     },
     {
       "nome": "SEFAZ / PI / Visualizar certidões CNDA/CND",
@@ -6039,6 +6039,19 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-stj-certidao-de-andamento"
+    },
+    {
+      "nome": "TJMA / Validação de Certidão do Jurisconsult",
+      "orgao": "Tribunais de Justiça",
+      "esfera": "judiciario",
+      "ufs": [
+        "MA"
+      ],
+      "entrada": [
+        "Nº da certidão"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-tjma-validar-certidao"
     },
     {
       "nome": "TRT21 / Certidão Eletrônica de Ações Trabalhistas (CEAT)",

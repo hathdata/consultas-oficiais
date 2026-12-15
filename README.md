@@ -10,34 +10,34 @@ páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
 
 | Arquivo | O que tem | Registros |
 | --- | --- | --- |
-| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 805 |
+| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 806 |
 | [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 167 (128 em produção, 21 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 6.162 |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.570 |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 6.169 |
+| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 1.591 |
 
 **Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Mapa do site**, página por página: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 13/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 15/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas por esfera
 
 | Esfera | Consultas |
 | --- | --- |
-| Municipal | 295 |
-| Judiciário | 270 |
+| Municipal | 296 |
+| Judiciário | 271 |
 | Federal | 134 |
-| Estadual | 99 |
+| Estadual | 98 |
 | Internacional | 7 |
 
 ## Páginas do site por tipo
 
 | Tipo | Páginas |
 | --- | --- |
-| Consulta por órgão | 602 |
+| Consulta por órgão | 612 |
 | Guia de cidade | 579 |
-| Guia e página de produto | 153 |
-| API de CND por cidade | 121 |
+| Guia e página de produto | 163 |
+| API de CND por cidade | 122 |
 | CND estadual | 27 |
 | Artigo | 25 |
 | Integração RD Station CRM | 22 |
@@ -63,7 +63,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Serra | ES | Certidão Negativa de Empresa; Certidão Negativa de Imóvel | [guia](https://hathdata.com/certidao-negativa-municipal-serra) |
 | Goiânia | GO | Certidão Negativa de Débitos; Comprovante de Pagamento; Certidão Conjunta de Débitos Mobiliários (CAE) | [guia](https://hathdata.com/certidoes-prefeitura-de-goiania) |
 | Caxias | MA | Certidão de Débitos Municipais; Validação de Certidão de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-caxias-ma) |
-| São Luís | MA | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-sao-luis) |
+| São Luís | MA | Certidão Negativa de Débitos; Certidão do Imóvel (inscrição imobiliária); Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-sao-luis) |
 | Belo Horizonte | MG | Certidão Negativa de Débitos; Certidão de Quitação de IPTU e Taxas; Certidão de Quitação de ISS | [guia](https://hathdata.com/certidao-negativa-municipal-belo-horizonte) |
 | Betim | MG | Certidão Negativa de Débitos; Certidão de Imóvel por Inscrição; Validação de Certidão | [guia](https://hathdata.com/certidao-negativa-municipal-betim) |
 | Contagem | MG | Certidão Negativa de Débitos; Certidão Negativa por Cadastro (IPTU ou Mobiliário); Autenticidade da Certidão Negativa | [guia](https://hathdata.com/certidao-negativa-municipal-contagem) |

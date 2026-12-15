@@ -2,17 +2,17 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-13",
-  "total": 1570,
+  "geradoEm": "2026-12-15",
+  "total": 1591,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
-    "API de CND por cidade": 121,
+    "API de CND por cidade": 122,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 602,
+    "consulta por órgão": 612,
     "guia de cidade": 579,
-    "guia e página de produto": 153,
+    "guia e página de produto": 163,
     "home": 1,
     "integração Omie": 7,
     "integração RD Station CRM": 22,
@@ -1070,6 +1070,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-sao-luis",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de São Luís (MA): Semfaz, 180 dias",
+      "h1": "",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-sao-paulo",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de São Paulo: tributos mobiliários pelo CNPJ",
@@ -1378,9 +1387,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1476+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1484+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1476+ consultas oficiais coletadas por automação em órgãos públicos, 1357+ com documento em PDF emitido na própria fonte e 16.088+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1484+ consultas oficiais coletadas por automação em órgãos públicos, 1365+ com documento em PDF emitido na própria fonte e 16.176+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -1478,8 +1487,6 @@
       "consultas": [
         "SEFAZ / AM / Certidão Negativa de Débitos",
         "SEFAZ / PE / Certidão Negativa de Débitos",
-        "SEFAZ / PI / Solicitar Certidão Negativa da Dívida Ativa (CNDA)",
-        "SEFAZ / PI / Solicitar Certidão Negativa de Débitos",
         "SEFAZ / SE / Certidão Negativa de Débitos",
         "SEFAZ / Todas as UFs / Certidão Negativa de Débitos Estaduais (ICMS)"
       ]
@@ -2958,6 +2965,15 @@
       "h1": "API Mandados de Prisão (BNMP, CNJ): a pesquisa pública",
       "descricao": "",
       "atualizadoEm": "2026-10-27",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnpj",
+      "tipo": "consulta por órgão",
+      "titulo": "API de CNPJ em tempo real: Receita, sócios e certidões",
+      "h1": "API de CNPJ: a Receita na hora, não a cópia do mês passado",
+      "descricao": "API de CNPJ que consulta a Receita Federal na hora: cartão CNPJ, quadro de sócios, vínculos societários e empresas no mesmo endereço, mais certidões e sanções pelo mesmo CNPJ. Diferença para a base de dados abertos.",
+      "atualizadoEm": "2026-12-14",
       "consultas": []
     },
     {
@@ -6330,6 +6346,28 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sao-luis-certidao-de-imovel",
+      "tipo": "consulta por órgão",
+      "titulo": "CND de imóvel em São Luís (MA): API pela inscrição",
+      "h1": "CND de São Luís pelo imóvel: a certidão pedida pelo imóvel",
+      "descricao": "API da certidão de débitos do imóvel em São Luís (MA) pela inscrição imobiliária: negativa, positiva com efeito de negativa ou isenção de ITBI, no sistema da Semfaz.",
+      "atualizadoEm": "2026-12-15",
+      "consultas": [
+        "Prefeitura / MA / São Luís / Certidão do Imóvel (inscrição imobiliária)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-sao-luis-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão de São Luís (MA): API de autenticidade",
+      "h1": "API Validar Certidão de São Luís: a certidão recebida, conferida na Semfaz",
+      "descricao": "API da autenticidade da certidão municipal de São Luís (MA): com o documento, o número e o código de verificação, VALIDA com o PDF reimpresso ou INVALIDA.",
+      "atualizadoEm": "2026-12-15",
+      "consultas": [
+        "Prefeitura / MA / São Luís / Validação de Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sao-paulo-divida-ativa",
       "tipo": "consulta por órgão",
       "titulo": "API Dívida Ativa da Prefeitura de São Paulo pelo CCM",
@@ -6584,6 +6622,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-ma-certidao-divida-ativa",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de dívida ativa da SEFAZ-MA: API por CNPJ e IE",
+      "h1": "API Certidão Negativa de Dívida Ativa da SEFAZ-MA: a certidão de dívida ativa estadual",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": [
+        "SEFAZ / MA / Certidão de Dívida Ativa"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-ma-inscricao-estadual",
       "tipo": "consulta por órgão",
       "titulo": "Inscrição estadual MA: SINTEGRA/ICMS do Maranhão",
@@ -6741,6 +6790,24 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-pi-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "API de CND Estadual do Piauí (SEFAZ-PI) pelo CNPJ",
+      "h1": "API Certidão Negativa de Débitos da SEFAZ-PI: a certidão negativa estadual",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-pi-certidao-divida-ativa",
+      "tipo": "consulta por órgão",
+      "titulo": "CNDA do Piauí (PGE-PI): API da dívida ativa estadual",
+      "h1": "API Certidão Negativa de Dívida Ativa do Piauí (PGE): a certidão de dívida ativa da PGE",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-pi-inscricao-estadual",
       "tipo": "consulta por órgão",
       "titulo": "Inscrição estadual PI: a IE do Piauí pelo CCC",
@@ -6748,6 +6815,17 @@
       "descricao": "",
       "atualizadoEm": "2026-12-07",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-pi-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão da SEFAZ-PI (CND e CNDA): API",
+      "h1": "API Validar Certidão da SEFAZ-PI: vigente, revogada ou vencida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": [
+        "SEFAZ / PI / Validar Certidão (CND e CNDA)"
+      ]
     },
     {
       "url": "https://hathdata.com/api-sefaz-pr-certidao",
@@ -7561,6 +7639,24 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-tjma-certidao-de-falencia",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de falência do TJMA (Maranhão): API por CNPJ",
+      "h1": "API Certidão de Falência do TJMA: a certidão de falência pelo CNPJ",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-tjma-certidoes-especiais",
+      "tipo": "consulta por órgão",
+      "titulo": "TJMA: certidão eleitoral, militar e de prática forense",
+      "h1": "API Certidões Especiais do TJMA: eleitoral, militar e prática forense",
+      "descricao": "",
+      "atualizadoEm": "2026-12-15",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-tjma-processos",
       "tipo": "consulta por órgão",
       "titulo": "API Processos do TJMA (PJe) pelo CNPJ",
@@ -7573,6 +7669,17 @@
         "TJMA / Processos Judiciais (2º grau)",
         "TJMA / Processos Judiciais",
         "TJMA / Certidão de Falência e Recuperação"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-tjma-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão do TJMA (Jurisconsult): API",
+      "h1": "API Validar Certidão do TJMA: a certidão conferida pelo código",
+      "descricao": "API da autenticidade das certidões do Jurisconsult do TJMA: falência, estadual ou prática forense, pelo número e pelo código de validação, com o PDF baixado de novo do Tribunal.",
+      "atualizadoEm": "2026-12-15",
+      "consultas": [
+        "TJMA / Validação de Certidão do Jurisconsult"
       ]
     },
     {
@@ -12637,9 +12744,7 @@
       "h1": "Certidão negativa municipal de São Luís: a CND da Semfaz",
       "descricao": "A CND da Prefeitura de São Luís sai no Sistema Tributário Municipal da Semfaz, pelo CNPJ e sem senha. Quando ela sai positiva com efeito de negativa e como validar.",
       "atualizadoEm": "2026-11-10",
-      "consultas": [
-        "Prefeitura / MA / São Luís / Certidão Negativa de Débitos"
-      ]
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/certidao-negativa-municipal-sao-mateus",
@@ -13485,6 +13590,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/avaliacao-de-fornecedores",
+      "tipo": "guia e página de produto",
+      "titulo": "Avaliação de fornecedores: critérios e modelo de nota",
+      "h1": "Avaliação de fornecedores: critérios que dá para medir",
+      "descricao": "Como avaliar fornecedores com critérios objetivos: qualidade, prazo, preço, atendimento e regularidade. Modelo de pesos, a parte que sai de fonte oficial e quando reavaliar.",
+      "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/beneficiario-final-cnpj",
       "tipo": "guia e página de produto",
       "titulo": "Beneficiário final CNPJ: e-BEF, quem informa e o que aparece",
@@ -13590,6 +13704,15 @@
       "h1": "Certidão de embargo do IBAMA: consulta e emissão por CNPJ",
       "descricao": "A CND de embargo do IBAMA mostra se o CNPJ tem termo de embargo ambiental vigente. Sai de graça e na hora no portal do IBAMA. Quem compra de área embargada leva multa de R$ 500 por quilo. Link oficial.",
       "atualizadoEm": "2026-11-07",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-de-falencia",
+      "tipo": "guia e página de produto",
+      "titulo": "Certidão de falência e recuperação judicial: como tirar",
+      "h1": "Certidão de falência: onde tirar e quando ela é exigida",
+      "descricao": "A certidão negativa de falência é emitida pelo Tribunal de Justiça da sede da empresa e mostra pedidos de falência e recuperação judicial. Onde tirar em cada estado, quando a licitação exige e como automatizar.",
+      "atualizadoEm": "2026-12-14",
       "consultas": []
     },
     {
@@ -14025,6 +14148,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/compliance",
+      "tipo": "guia e página de produto",
+      "titulo": "O que é compliance e quais consultas o programa exige",
+      "h1": "O que é compliance: regra, controle e prova",
+      "descricao": "Compliance é estar em conformidade com leis e regras internas. Os pilares de um programa de integridade segundo o Decreto 11.129/2022 e as consultas de terceiros que ele pede, automatizadas em fontes oficiais.",
+      "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/compras-ms",
       "tipo": "guia e página de produto",
       "titulo": "Compras MS: cadastro de fornecedor e o CERCA",
@@ -14205,6 +14337,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/contrato-empresarial",
+      "tipo": "guia e página de produto",
+      "titulo": "Contrato empresarial de API de certidões e consultas",
+      "h1": "Contrato empresarial: volume, fatura e integração",
+      "descricao": "Para empresa com volume: fatura mensal com limite de crédito, nota fiscal, vários usuários com registro de quem fez o quê, API com chave por sistema, webhook, lote e monitoramento agendado.",
+      "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/controle-de-certidoes",
       "tipo": "guia e página de produto",
       "titulo": "Controle de certidões negativas: planilha grátis em Excel",
@@ -14274,6 +14415,15 @@
       "h1": "DUC e certidões das prefeituras de SP: a capital e a região numa chamada",
       "descricao": "O DUC da Prefeitura de São Paulo mostra os débitos de ISS, taxas e IPTU por CCM. A Hath Data emite o extrato do DUC junto com a certidão de tributos mobiliários, e as certidões de 12 prefeituras da região, que somam 15,3% do PIB do país.",
       "atualizadoEm": "2026-10-13",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/due-diligence",
+      "tipo": "guia e página de produto",
+      "titulo": "Due diligence: o que é, tipos e checklist de consultas",
+      "h1": "Due diligence: o que é e as consultas que a sustentam",
+      "descricao": "Due diligence é a investigação de uma empresa antes de comprar, contratar ou se associar a ela. Os tipos (jurídica, fiscal, trabalhista, integridade) e a lista de consultas em fontes oficiais, cada uma online.",
+      "atualizadoEm": "2026-12-14",
       "consultas": []
     },
     {
@@ -14376,6 +14526,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/gestao-de-fornecedores",
+      "tipo": "guia e página de produto",
+      "titulo": "Gestão de fornecedores: etapas, riscos e o que automatizar",
+      "h1": "Gestão de fornecedores: do cadastro ao acompanhamento",
+      "descricao": "Gestão de fornecedores é o ciclo de cadastrar, homologar, avaliar e acompanhar quem vende para a empresa. As etapas, os riscos de cada uma e as consultas em fontes oficiais que podem rodar sozinhas.",
+      "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/gestao-de-terceiros",
+      "tipo": "guia e página de produto",
+      "titulo": "Gestão de terceiros: riscos, controles e consultas",
+      "h1": "Gestão de terceiros: o risco que entra pela porta do contrato",
+      "descricao": "Gestão de terceiros é controlar fornecedores, prestadores, representantes e parceiros que agem em nome da empresa. Os riscos trabalhista, anticorrupção e de imagem, os controles e as consultas que sustentam cada um.",
+      "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/guias",
       "tipo": "guia e página de produto",
       "titulo": "Guias de certidões e consulta a órgãos públicos por CNPJ",
@@ -14418,6 +14586,15 @@
       "h1": "IPVA de frota: quanto a empresa paga e onde",
       "descricao": "IPVA de frota: cada estado fixa a alíquota por tipo de veículo. Caminhão paga 1% em MG, PR e RJ e 1,5% em SP; locadora tem alíquota reduzida com cadastro.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/kit-de-homologacao",
+      "tipo": "guia e página de produto",
+      "titulo": "Kit de homologação da Hath Data: segurança e LGPD",
+      "h1": "Kit de homologação: o que compras, jurídico e TI pedem à Hath",
+      "descricao": "Ficha do fornecedor, controles de segurança, papel na LGPD e o que a Hath entrega no processo de compra: o material que a área de compras, o jurídico e a TI pedem para homologar a Hath Data.",
+      "atualizadoEm": "2026-12-14",
       "consultas": []
     },
     {
@@ -14547,11 +14724,20 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/panorama/cnpj-dezembro-2026",
+      "tipo": "guia e página de produto",
+      "titulo": "2 milhões de CNPJs inaptos desde maio: Panorama dez/2026",
+      "h1": "de CNPJs ficaram inaptos desde maio. Em 2025 inteiro, foram 617.",
+      "descricao": "Panorama Hath do CNPJ de dezembro de 2026: 2,03 milhões de CNPJs inaptados de maio a novembro (617 em 2025), 424 mil empresas abertas em novembro, 732 mil cadastros alterados, sobrevivência por ano e ranking por estado.",
+      "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/panorama/cnpj-novembro-2026",
       "tipo": "guia e página de produto",
       "titulo": "Só 38,5% dos CNPJs estão ativos: Panorama do CNPJ 2026",
       "h1": "dos CNPJs do Brasil não estão ativos.",
-      "descricao": "Panorama Hath do CNPJ: das 74 milhões de inscrições, 38,5% estão ativas, 35 milhões baixadas e 10 milhões inaptas. Em um mês, 396 mil mudaram de cadastro. Gráficos e planilha.",
+      "descricao": "Panorama Hath do CNPJ: das 74 milhões de inscrições, 38,5% estão ativas, 35 milhões baixadas e 10 milhões inaptas. Em um mês, 396 mil mudaram de cadastro.",
       "atualizadoEm": "2026-11-23",
       "consultas": []
     },
@@ -14580,6 +14766,15 @@
       "h1": "Portal da Transparência: como consultar uma empresa pelo CNPJ",
       "descricao": "Como consultar uma empresa pelo CNPJ no Portal da Transparência: sanções nos cadastros CEIS, CNEP e CEPIM, contratos e pagamentos do governo federal, e os portais de transparência de estados e municípios.",
       "atualizadoEm": "2026-09-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/prevencao-a-lavagem-de-dinheiro",
+      "tipo": "guia e página de produto",
+      "titulo": "Prevenção à lavagem de dinheiro (PLD/FT): as consultas",
+      "h1": "Prevenção à lavagem de dinheiro: o que a lei pede e de onde vem o dado",
+      "descricao": "O que a Lei 9.613/1998 exige de quem é obrigado a prevenir a lavagem de dinheiro: conhecer o cliente, guardar registros por 5 anos, comunicar ao COAF e cumprir sanções da ONU. As consultas que sustentam o cadastro.",
+      "atualizadoEm": "2026-12-14",
       "consultas": []
     },
     {
@@ -14830,7 +15025,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1476+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1484+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -14902,7 +15097,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.476+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.484+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },
