@@ -2,17 +2,17 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-16",
-  "total": 1591,
+  "geradoEm": "2026-12-17",
+  "total": 1601,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
     "API de CND por cidade": 122,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 612,
+    "consulta por órgão": 613,
     "guia de cidade": 579,
-    "guia e página de produto": 163,
+    "guia e página de produto": 172,
     "home": 1,
     "integração Omie": 7,
     "integração RD Station CRM": 22,
@@ -1387,9 +1387,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 1484+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 1485+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "1484+ consultas oficiais coletadas por automação em órgãos públicos, 1365+ com documento em PDF emitido na própria fonte e 16.176+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "1485+ consultas oficiais coletadas por automação em órgãos públicos, 1366+ com documento em PDF emitido na própria fonte e 16.187+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -2743,7 +2743,7 @@
       "titulo": "API acordos de leniência da CGU pelo CNPJ",
       "h1": "API acordos de leniência: a empresa tem acordo com a CGU?",
       "descricao": "API dos acordos de leniência publicados pela CGU: envie o CNPJ e receba os acordos da empresa, com órgão responsável, datas de início e fim e situação (em execução, cumprido, não cumprido ou cancelado).",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Acordos de Leniência"
       ]
@@ -2763,7 +2763,7 @@
       "titulo": "API Cartões de Pagamento do governo federal por CNPJ",
       "h1": "API Cartões de Pagamento por Favorecido (CGU): o que o governo pagou no cartão",
       "descricao": "API da consulta de Cartões de Pagamento do Portal da Transparência: envie o CNPJ do estabelecimento e receba as transações feitas com cartões do governo federal (CPGF, CPCC e CPDC), com data, valor e unidade gestora.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Cartões de Pagamento por Favorecido"
       ]
@@ -2774,7 +2774,7 @@
       "titulo": "API CEIS: empresas inidôneas e suspensas pelo CNPJ",
       "h1": "API CEIS: impedida de licitar e contratar?",
       "descricao": "API do CEIS, o Cadastro Nacional de Empresas Inidôneas e Suspensas da CGU: envie o CNPJ e receba as sanções que impedem licitar e contratar, com tipo, órgão sancionador, fundamentação e datas de início e fim.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Cadastro de Empresas Inidôneas e Suspensas (CEIS)"
       ]
@@ -2785,7 +2785,7 @@
       "titulo": "API CEPIM: entidades impedidas pelo CNPJ",
       "h1": "API CEPIM: a entidade pode fazer convênio?",
       "descricao": "API do CEPIM, o Cadastro de Entidades Privadas sem Fins Lucrativos Impedidas da CGU: envie o CNPJ e saiba se a entidade está impedida de celebrar convênios e parcerias com a União, com o motivo e o convênio de origem.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Cadastro de Entidades Privadas sem Fins Lucrativos Impedidas (CEPIM)"
       ]
@@ -2807,7 +2807,7 @@
       "titulo": "API CNEP: empresas punidas pela Lei Anticorrupção, pelo CNPJ",
       "h1": "API CNEP: punida pela Lei Anticorrupção?",
       "descricao": "API do CNEP, o Cadastro Nacional de Empresas Punidas da CGU: envie o CNPJ e receba as sanções da Lei Anticorrupção, com valor da multa, órgão sancionador e vigência.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Cadastro Nacional de Empresas Punidas (CNEP)"
       ]
@@ -2818,7 +2818,7 @@
       "titulo": "API Contratos do governo federal por CNPJ (CGU)",
       "h1": "API Contratos por Fornecedor (CGU): o que a empresa tem assinado com a União",
       "descricao": "API da consulta de contratos por fornecedor do Portal da Transparência: envie o CNPJ e receba os contratos do Poder Executivo Federal com objeto, modalidade, vigência, valor inicial e final e a unidade contratante.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Contratos por Fornecedor"
       ]
@@ -2829,7 +2829,7 @@
       "titulo": "API Despesas do governo federal por CNPJ favorecido",
       "h1": "API Despesas por Favorecido (CGU): empenho, liquidação e pagamento",
       "descricao": "API da consulta de documentos de despesa por favorecido do Portal da Transparência: envie o CNPJ, a fase (empenho, liquidação ou pagamento) e o ano e receba os documentos emitidos para a empresa, com valor, órgão e programa.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Despesas por Favorecido"
       ]
@@ -2840,7 +2840,7 @@
       "titulo": "API Notas fiscais emitidas ao governo federal por CNPJ",
       "h1": "API Notas Fiscais por Emitente (CGU): o que a empresa faturou para a União",
       "descricao": "API da consulta de notas fiscais por emitente do Portal da Transparência: envie o CNPJ e receba as NF-e emitidas para órgãos do Poder Executivo Federal, com número, chave, valor, data e o evento mais recente.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Notas Fiscais por Emitente"
       ]
@@ -2851,7 +2851,7 @@
       "titulo": "API Panorama da empresa no governo federal (CGU)",
       "h1": "API Panorama da Pessoa Jurídica (CGU): tudo o que o CNPJ tem com a União",
       "descricao": "API do panorama da pessoa jurídica no Portal da Transparência: envie o CNPJ e receba, num retorno só, se a empresa recebeu despesas, tem contratos, convênios, sanções, licitações, notas fiscais ou renúncia fiscal com o governo federal.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Panorama da Pessoa Jurídica com o Governo Federal"
       ]
@@ -2862,7 +2862,7 @@
       "titulo": "API Recursos recebidos do governo federal por CNPJ",
       "h1": "API Recursos Recebidos por Favorecido (CGU): quanto entrou, mês a mês",
       "descricao": "API da consulta de recebimento de recursos por favorecido do Portal da Transparência: envie o CNPJ e o período e receba, mês a mês, quanto a empresa recebeu de cada órgão e unidade gestora do governo federal.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Recursos Recebidos por Favorecido"
       ]
@@ -2873,7 +2873,7 @@
       "titulo": "API Renúncias fiscais por CNPJ: benefício e imunidade",
       "h1": "API Renúncias Fiscais por CNPJ (CGU): o benefício tributário do CNPJ",
       "descricao": "API das renúncias fiscais por CNPJ do Portal da Transparência: envie o CNPJ e receba os valores renunciados com tributo e fundamento legal, a condição de imune ou isenta e as habilitações a benefício fiscal com período de fruição.",
-      "atualizadoEm": "2026-10-27",
+      "atualizadoEm": "2026-12-16",
       "consultas": [
         "Portal da Transparência / Renúncias Fiscais por CNPJ"
       ]
@@ -5495,6 +5495,15 @@
       "consultas": [
         "Prefeitura / PR / Ponta Grossa / Validação de Certidão"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-portal-da-transparencia",
+      "tipo": "consulta por órgão",
+      "titulo": "API do Portal da Transparência: 8 consultas por CNPJ",
+      "h1": "API do Portal da Transparência: tudo o que um CNPJ tem com a União",
+      "descricao": "API do Portal da Transparência por CNPJ: panorama, recursos recebidos, contratos, despesas, notas fiscais, cartões, renúncias fiscais e sanções. O que cada consulta responde, limites e como usar em lote.",
+      "atualizadoEm": "2026-12-16",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-porto-alegre-validar-certidao",
@@ -13554,12 +13563,30 @@
       ]
     },
     {
+      "url": "https://hathdata.com/analise-de-concorrente-em-licitacao",
+      "tipo": "guia e página de produto",
+      "titulo": "Análise de concorrentes em licitação pelo CNPJ",
+      "h1": "Concorrente em licitação: o que o CNPJ dele já conta",
+      "descricao": "Como analisar concorrentes em licitação com dados públicos: contratos e vigências, quanto recebem e de quais órgãos, certidões para a habilitação, sanções e o que pode embasar um recurso.",
+      "atualizadoEm": "2026-12-16",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/analise-de-credito-pj",
       "tipo": "guia e página de produto",
       "titulo": "Análise de crédito PJ: como analisar um cliente empresa",
       "h1": "Análise de crédito PJ: do cadastro do cliente ao limite aprovado",
       "descricao": "Análise de crédito PJ passo a passo: os 5 Cs com a prova de cada um, balanço do Código Civil, Registrato do Banco Central, protesto, dívida ativa e falência.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/analise-de-garantia-imobiliaria",
+      "tipo": "guia e página de produto",
+      "titulo": "Garantia imobiliária: como analisar imóvel e fiador",
+      "h1": "Garantia imobiliária: o imóvel existe, é dele e está livre?",
+      "descricao": "Como conferir um imóvel dado em garantia ou o patrimônio de um fiador: matrícula, ônus, bem de família, autorização do cônjuge e dívidas que concorrem. Para crédito, locação, fomento e venda a prazo.",
+      "atualizadoEm": "2026-12-16",
       "consultas": []
     },
     {
@@ -13596,6 +13623,15 @@
       "h1": "Avaliação de fornecedores: critérios que dá para medir",
       "descricao": "Como avaliar fornecedores com critérios objetivos: qualidade, prazo, preço, atendimento e regularidade. Modelo de pesos, a parte que sai de fonte oficial e quando reavaliar.",
       "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/averbacao-premonitoria",
+      "tipo": "guia e página de produto",
+      "titulo": "Averbação premonitória: o que é e como fazer (art. 828)",
+      "h1": "Averbação premonitória: a execução escrita na matrícula",
+      "descricao": "Averbação premonitória é a anotação da execução na matrícula do imóvel ou no registro do veículo (CPC, art. 828). Como pedir, prazos de 10 dias, efeito contra a venda e como achar a matrícula do devedor.",
+      "atualizadoEm": "2026-12-16",
       "consultas": []
     },
     {
@@ -14427,6 +14463,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/due-diligence-imobiliaria",
+      "tipo": "guia e página de produto",
+      "titulo": "Due diligence imobiliária: checklist de documentos",
+      "h1": "Due diligence imobiliária: o imóvel, o vendedor e o que pesa sobre os dois",
+      "descricao": "Due diligence imobiliária é a checagem do imóvel e do vendedor antes da compra, locação ou garantia. Checklist por fonte oficial: matrícula, IPTU, ITR, certidões do vendedor, ambiental e o que a lei mudou.",
+      "atualizadoEm": "2026-12-16",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/e-compras-am",
       "tipo": "guia e página de produto",
       "titulo": "e-Compras AM: cadastro de fornecedor, CRC e certidões",
@@ -14469,6 +14514,15 @@
       "h1": "Emissor Nacional da NFS-e: como entrar e o que dá para fazer",
       "descricao": "Emissor Nacional da NFS-e: as três formas de entrar (senha, certificado, gov.br prata ou ouro), quem pode emitir, o menu, procuração e o aplicativo NFSe Mobile.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/empenho",
+      "tipo": "guia e página de produto",
+      "titulo": "Empenho: o que é, nota de empenho e como consultar",
+      "h1": "Empenho: o dinheiro reservado que ainda não é pagamento",
+      "descricao": "Empenho é a reserva do dinheiro público para pagar um fornecedor. Diferença entre empenho, liquidação e pagamento, como ler a nota de empenho, como consultar pelo CNPJ e o que fazer no atraso.",
+      "atualizadoEm": "2026-12-16",
       "consultas": []
     },
     {
@@ -14652,6 +14706,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/matricula-do-imovel",
+      "tipo": "guia e página de produto",
+      "titulo": "Matrícula do imóvel: o que é, como ler e como pedir",
+      "h1": "Matrícula do imóvel: como ler, pedir e achar o número",
+      "descricao": "",
+      "atualizadoEm": "2026-12-16",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/matriz-de-risco-de-fornecedores",
       "tipo": "guia e página de produto",
       "titulo": "Matriz de risco de fornecedores: critérios e exemplo",
@@ -14663,10 +14726,10 @@
     {
       "url": "https://hathdata.com/modulos",
       "tipo": "guia e página de produto",
-      "titulo": "Módulos Hath: empresarial, veicular, crédito e risco",
-      "h1": "Quatro módulos, uma coleta na fonte",
-      "descricao": "Os quatro módulos da Hath: Empresarial, Veicular, Crédito e Risk Intelligence. O que cada um consulta, em que fonte oficial e o que depende de contrato.",
-      "atualizadoEm": "2026-11-22",
+      "titulo": "Módulos Hath: empresa, crédito, risco, bens e governo",
+      "h1": "Seis módulos, uma coleta na fonte",
+      "descricao": "Os seis módulos da Hath: Empresarial, Veicular, Crédito, Risk Intelligence, Patrimonial e Governo. O que cada um consulta, em que fonte oficial e o que depende de contrato.",
+      "atualizadoEm": "2026-12-16",
       "consultas": []
     },
     {
@@ -14751,6 +14814,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/pesquisa-patrimonial",
+      "tipo": "guia e página de produto",
+      "titulo": "Pesquisa patrimonial: como localizar bens do devedor",
+      "h1": "Pesquisa patrimonial: onde está o que paga a dívida",
+      "descricao": "Pesquisa patrimonial de empresa e de sócios em fontes oficiais: imóveis, participações, marcas, processos, créditos com o governo e dívidas que concorrem com a sua. Roteiro, ordem de penhora e automação.",
+      "atualizadoEm": "2026-12-16",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/politica-de-terceiros",
       "tipo": "guia e página de produto",
       "titulo": "Política de terceiros: como escrever, capítulo por capítulo",
@@ -14823,6 +14895,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/receita-com-o-governo-analise-de-credito",
+      "tipo": "guia e página de produto",
+      "titulo": "Quanto uma empresa recebe do governo: uso no crédito",
+      "h1": "Quanto a empresa recebe do governo: a receita que dá para conferir",
+      "descricao": "Como ver quanto uma empresa recebe do governo federal pelo CNPJ e usar isso em crédito, fomento e limite de venda: série mensal, concentração por órgão, vigência de contrato e sinais de alerta.",
+      "atualizadoEm": "2026-12-16",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/recuperacao-judicial-empresa",
       "tipo": "guia e página de produto",
       "titulo": "Recuperação judicial de empresa: como saber pelo CNPJ",
@@ -14847,6 +14928,15 @@
       "h1": "Renovação de CND: quando renovar cada certidão sem deixar vencer",
       "descricao": "Renovação de CND federal, CRF do FGTS, CNDT, estadual e municipal: a validade de cada uma, quando dá para renovar antes de vencer e como manter a carteira inteira em dia sem planilha.",
       "atualizadoEm": "2026-10-08",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/ri-digital",
+      "tipo": "guia e página de produto",
+      "titulo": "RI Digital: serviços, pesquisa de imóveis e certidão",
+      "h1": "RI Digital: o que cada serviço entrega e como automatizar",
+      "descricao": "",
+      "atualizadoEm": "2026-12-16",
       "consultas": []
     },
     {
@@ -15025,7 +15115,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1484+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 1485+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -15097,7 +15187,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.484+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 1.485+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },

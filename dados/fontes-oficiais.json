@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-16",
-  "total": 6169,
+  "geradoEm": "2026-12-17",
+  "total": 6173,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -873,24 +873,6 @@
       "dominio": "api.anapolis.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-anapolis"
-      ]
-    },
-    {
-      "url": "https://api.portaldatransparencia.gov.br/swagger-ui/index.html",
-      "nome": "CGU: API de dados do Portal da Transparência (Swagger oficial)",
-      "dominio": "api.portaldatransparencia.gov.br",
-      "citadaEm": [
-        "https://hathdata.com/api-cgu-ceis",
-        "https://hathdata.com/api-cgu-cnep",
-        "https://hathdata.com/api-cgu-cepim",
-        "https://hathdata.com/api-cgu-acordos-de-leniencia",
-        "https://hathdata.com/api-cgu-panorama-pessoa-juridica",
-        "https://hathdata.com/api-cgu-cartoes-de-pagamento",
-        "https://hathdata.com/api-cgu-contratos-por-fornecedor",
-        "https://hathdata.com/api-cgu-despesas-por-favorecido",
-        "https://hathdata.com/api-cgu-notas-fiscais-por-emitente",
-        "https://hathdata.com/api-cgu-recursos-recebidos",
-        "https://hathdata.com/api-cgu-renuncias-fiscais"
       ]
     },
     {
@@ -16285,7 +16267,11 @@
       "nome": "Portal da Transparência do governo federal",
       "dominio": "portaldatransparencia.gov.br",
       "citadaEm": [
-        "https://hathdata.com/portal-da-transparencia-empresa"
+        "https://hathdata.com/portal-da-transparencia-empresa",
+        "https://hathdata.com/api-portal-da-transparencia",
+        "https://hathdata.com/empenho",
+        "https://hathdata.com/receita-com-o-governo-analise-de-credito",
+        "https://hathdata.com/analise-de-concorrente-em-licitacao"
       ]
     },
     {
@@ -43814,12 +43800,24 @@
       ]
     },
     {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13097.htm",
+      "nome": "Lei nº 13.097/2015, arts. 54 a 56 (atos na matrícula)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/averbacao-premonitoria",
+        "https://hathdata.com/due-diligence-imobiliaria"
+      ]
+    },
+    {
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
       "nome": "Código de Processo Civil (Lei nº 13.105/2015), art. 784",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
         "https://hathdata.com/limite-de-credito-para-cliente",
-        "https://hathdata.com/monitoramento-de-carteira-de-clientes"
+        "https://hathdata.com/monitoramento-de-carteira-de-clientes",
+        "https://hathdata.com/pesquisa-patrimonial",
+        "https://hathdata.com/averbacao-premonitoria",
+        "https://hathdata.com/due-diligence-imobiliaria"
       ]
     },
     {
@@ -43844,6 +43842,15 @@
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-pirapora"
+      ]
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm",
+      "nome": "Lei nº 13.465/2017, art. 76 (ONR e registro eletrônico)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/ri-digital",
+        "https://hathdata.com/api-ri-digital-pesquisa-de-bens"
       ]
     },
     {
@@ -44121,6 +44128,9 @@
         "https://hathdata.com/risco-de-fornecedor-em-recuperacao-judicial",
         "https://hathdata.com/recuperacao-judicial-empresa",
         "https://hathdata.com/analise-de-credito-pj",
+        "https://hathdata.com/empenho",
+        "https://hathdata.com/receita-com-o-governo-analise-de-credito",
+        "https://hathdata.com/analise-de-concorrente-em-licitacao",
         "https://hathdata.com/certidao-fgts-empresa",
         "https://hathdata.com/cndt",
         "https://hathdata.com/cartao-cnpj",
@@ -44323,6 +44333,9 @@
         "https://hathdata.com/analise-de-credito-pj",
         "https://hathdata.com/limite-de-credito-para-cliente",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
+        "https://hathdata.com/due-diligence-imobiliaria",
+        "https://hathdata.com/matricula-do-imovel",
+        "https://hathdata.com/analise-de-garantia-imobiliaria",
         "https://hathdata.com/cliente-novo-contabilidade"
       ]
     },
@@ -44348,7 +44361,9 @@
       "nome": "Planalto: Lei nº 4.320/1964",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
-        "https://hathdata.com/api-cgu-despesas-por-favorecido"
+        "https://hathdata.com/api-cgu-despesas-por-favorecido",
+        "https://hathdata.com/empenho",
+        "https://hathdata.com/receita-com-o-governo-analise-de-credito"
       ]
     },
     {
@@ -44690,6 +44705,19 @@
       ]
     },
     {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+      "nome": "Lei nº 6.015/1973 (Registros Públicos), arts. 16 a 19, 167, 172, 176 e 235-A",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-ri-digital-pesquisa-de-bens",
+        "https://hathdata.com/pesquisa-patrimonial",
+        "https://hathdata.com/averbacao-premonitoria",
+        "https://hathdata.com/due-diligence-imobiliaria",
+        "https://hathdata.com/matricula-do-imovel",
+        "https://hathdata.com/analise-de-garantia-imobiliaria"
+      ]
+    },
+    {
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l6019.htm",
       "nome": "Lei nº 6.019/1974, art. 5º-A",
       "dominio": "www.planalto.gov.br",
@@ -44775,6 +44803,15 @@
       ]
     },
     {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8009.htm",
+      "nome": "Lei nº 8.009/1990 (bem de família)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/pesquisa-patrimonial",
+        "https://hathdata.com/analise-de-garantia-imobiliaria"
+      ]
+    },
+    {
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
       "nome": "Lei nº 8.036/1990, art. 27",
       "dominio": "www.planalto.gov.br",
@@ -44805,6 +44842,14 @@
         "https://hathdata.com/conferir-nfse-de-fornecedor",
         "https://hathdata.com/simples-nacional-do-fornecedor",
         "https://hathdata.com/cnd-federal"
+      ]
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+      "nome": "Lei nº 8.245/1991 (Locações), arts. 37 e 38",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/analise-de-garantia-imobiliaria"
       ]
     },
     {
@@ -44998,6 +45043,7 @@
         "https://hathdata.com/cnae-pelo-cnpj",
         "https://hathdata.com/capital-social-cnpj",
         "https://hathdata.com/consulta-mei-pelo-cnpj",
+        "https://hathdata.com/analise-de-concorrente-em-licitacao",
         "https://hathdata.com/simples-nacional-do-fornecedor",
         "https://hathdata.com/certidao-fgts-empresa",
         "https://hathdata.com/cartao-cnpj",
