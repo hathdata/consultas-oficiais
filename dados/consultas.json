@@ -2,7 +2,7 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-22",
+  "geradoEm": "2026-12-25",
   "total": 806,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
@@ -1140,7 +1140,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1166,7 +1166,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1205,7 +1205,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1219,7 +1219,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-jaguaretama"
     },
     {
       "nome": "Prefeitura / CPOM",
@@ -1269,8 +1269,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-campos-verdes"
     },
     {
       "nome": "Prefeitura / GO / Catalão / Certidão Negativa de Débitos",
@@ -1296,7 +1296,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-firminopolis"
     },
     {
       "nome": "Prefeitura / GO / Goiânia / Certidão Negativa de Débitos",
@@ -1321,8 +1321,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-itumbiara"
     },
     {
       "nome": "Prefeitura / GO / Jataí / Certidão Negativa de Débitos",
@@ -1334,7 +1334,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1348,7 +1348,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-morrinhos-go"
     },
     {
       "nome": "Prefeitura / GO / Rio Verde / Certidão Negativa de Débitos",
@@ -1360,7 +1360,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1374,7 +1374,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-uruacu"
     },
     {
       "nome": "Prefeitura / MA / Balsas / Certidão Negativa de Débitos",
@@ -1386,8 +1386,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-balsas"
     },
     {
       "nome": "Prefeitura / MA / São Luís / Certidão do Imóvel (inscrição imobiliária)",
@@ -1426,7 +1426,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-araujos"
     },
     {
       "nome": "Prefeitura / MG / Belo Horizonte / Certidão Negativa de Débitos",
@@ -1505,8 +1505,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-itaguara"
     },
     {
       "nome": "Prefeitura / MG / Itaúna / Certidão Negativa de Débitos",
@@ -1518,8 +1518,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-itauna"
     },
     {
       "nome": "Prefeitura / MG / Janaúba / Certidão Negativa de Débitos",
@@ -1545,7 +1545,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-juatuba"
     },
     {
       "nome": "Prefeitura / MG / Luz / Certidão Negativa de Débitos",
@@ -1557,8 +1557,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-luz"
     },
     {
       "nome": "Prefeitura / MG / Montes Claros / Certidão Negativa de Débitos",
@@ -1611,7 +1611,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1638,7 +1638,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-santa-vitoria"
     },
     {
       "nome": "Prefeitura / MG / Uberaba / Certidão Negativa de Débitos",
@@ -1677,7 +1677,7 @@
         "CNPJ prestador",
         "Número nota"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -1690,8 +1690,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-chapadao-do-sul"
     },
     {
       "nome": "Prefeitura / MS / Mundo Novo / Certidão Negativa de Débitos",
@@ -1703,8 +1703,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-mundo-novo-ms"
     },
     {
       "nome": "Prefeitura / MS / Naviraí / Certidão Negativa de Débitos",
@@ -1717,7 +1717,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-navirai"
     },
     {
       "nome": "Prefeitura / MT / Cuiabá / Certidão Negativa de Débitos",
@@ -1756,7 +1756,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-mataraca"
     },
     {
       "nome": "Prefeitura / PE / Recife / Certidão Negativa de Débitos",
@@ -1794,7 +1794,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -2494,7 +2494,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -2521,8 +2521,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-touros"
     },
     {
       "nome": "Prefeitura / RS / Canela / Certidão Negativa de Débitos",
@@ -2535,7 +2535,7 @@
         "CNPJ"
       ],
       "situacao": "sob demanda",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-canela"
     },
     {
       "nome": "Prefeitura / RS / Caxias do Sul / Certidão Negativa de Débitos",
@@ -2612,8 +2612,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-tres-coroas"
     },
     {
       "nome": "Prefeitura / SC / Blumenau / Certidão Negativa de Débitos",
@@ -2783,8 +2783,8 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-laranjeiras"
     },
     {
       "nome": "Prefeitura / SP / Araçariguama / NFS-e (Nota Fiscal Eletrônica de Serviços)",
@@ -3830,7 +3830,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3843,7 +3843,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3908,7 +3908,7 @@
       "entrada": [
         "CNPJ do login"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3921,7 +3921,7 @@
       "entrada": [
         "CNPJ do login"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3934,7 +3934,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3947,7 +3947,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3960,7 +3960,7 @@
       "entrada": [
         "CNPJ do login"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3973,7 +3973,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -3986,7 +3986,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -4000,7 +4000,7 @@
         "CNPJ",
         "Número parcela"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -4013,7 +4013,7 @@
       "entrada": [
         "CNPJ do login"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -4026,7 +4026,7 @@
       "entrada": [
         "CNPJ do login"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -4039,7 +4039,7 @@
       "entrada": [
         "CNPJ"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
@@ -4052,7 +4052,7 @@
       "entrada": [
         "CNPJ do login"
       ],
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "pagina": null
     },
     {
