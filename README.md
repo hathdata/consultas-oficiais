@@ -2,25 +2,32 @@
 
 **A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.**
 
-Lista aberta das consultas que a [Hath Data](https://hathdata.com) faz em órgãos oficiais pelo documento da
-empresa: certidões, situação cadastral, processos e listas oficiais. Cada prefeitura vem com a guia da cidade e as
-páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
+A plataforma da [Hath Data](https://hathdata.com) hoje:
+
+| Consultas | Prefeituras | Estados |
+| --- | --- | --- |
+| **19.999+** | **2.446** | **27** |
+
+**Este repositório é uma seleção aberta do catálogo, não a cobertura inteira.** Ele reúne parte das consultas feitas em
+órgãos oficiais pelo documento da empresa: certidões, situação cadastral, processos e listas oficiais. As cidades com
+guia trazem as páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra. O catálogo da plataforma está em
+[hathdata.com/consultas](https://hathdata.com/consultas).
 
 [Página com busca e filtro](https://hathdata.github.io/consultas-oficiais/) · [Catálogo no site](https://hathdata.com/consultas) · [Guias por cidade](https://hathdata.com/guias)
 
-| Arquivo | O que tem | Registros |
+| Arquivo | O que tem | Registros nesta seleção |
 | --- | --- | --- |
 | [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 803 |
 | [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 429 (406 em produção, 26 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 8.278 |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 2.887 |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 8.313 |
+| [`dados/paginas.json`](dados/paginas.json) | seleção das páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 2.940 |
 
-**Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
-[página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Mapa do site**, página por página: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
+**Seleção aberta do catálogo**, por esfera e órgão: [`CATALOGO.md`](CATALOGO.md) e
+[página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Páginas do site** nesta seleção: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
 Atualizado em 26/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
-## Consultas por esfera
+## Consultas desta seleção, por esfera
 
 | Esfera | Consultas |
 | --- | --- |
@@ -30,12 +37,12 @@ Atualizado em 26/12/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 | Estadual | 98 |
 | Internacional | 7 |
 
-## Páginas do site por tipo
+## Páginas desta seleção, por tipo
 
 | Tipo | Páginas |
 | --- | --- |
-| API de CND por cidade | 1.401 |
-| Consulta por órgão | 620 |
+| API de CND por cidade | 1.442 |
+| Consulta por órgão | 632 |
 | Guia de cidade | 579 |
 | Guia e página de produto | 172 |
 | CND estadual | 27 |
@@ -46,7 +53,7 @@ Atualizado em 26/12/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 | Integração Omie | 7 |
 | Home | 1 |
 
-## Prefeituras em produção
+## Prefeituras em produção nesta seleção
 
 A certidão municipal não tem regra nacional: cada prefeitura define o portal, a validade e o que pede. A guia de
 cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
@@ -431,7 +438,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Palmas | TO | Certidão de Situação Fiscal; Certidão de Lançamento do Imóvel; Certidão de Decadência | [guia](https://hathdata.com/certidao-negativa-municipal-palmas) |
 | Porto Nacional | TO | ISS e nota fiscal e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-porto-nacional) |
 
-A lista completa, com as cidades sob demanda, está em [`dados/prefeituras.json`](dados/prefeituras.json) e na
+A seleção com as cidades sob demanda está em [`dados/prefeituras.json`](dados/prefeituras.json) e na
 [página do projeto](https://hathdata.github.io/consultas-oficiais/).
 
 ## Como usar
@@ -449,6 +456,7 @@ df.groupby("esfera").size()
 
 ## Regras dos dados
 
+- É uma seleção: os registros daqui não medem a cobertura da plataforma.
 - Só consultas feitas pelo **CNPJ** ou pela inscrição da empresa.
 - Fonte só de domínio **oficial** (gov.br, jus.br, leg.br, mp.br). Nada de blog, fórum ou concorrente.
 - Nenhum dado de contribuinte: a lista descreve as consultas, não o resultado delas.

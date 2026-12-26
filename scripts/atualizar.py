@@ -57,6 +57,8 @@ def baixar():
             dado = json.loads(r.read().decode('utf-8'))
         if not dado.get('total'):
             raise SystemExit(f'{arq}: veio vazio, nada foi gravado')
+        if arq == 'consultas.json' and not all((dado.get('plataforma') or {}).get(k) for k in ('consultas', 'prefeituras', 'estados')):
+            raise SystemExit(f'{arq}: veio sem os totais da plataforma, nada foi gravado')
         (DADOS / arq).write_text(json.dumps(dado, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
@@ -68,7 +70,14 @@ def br(n):
     return f'{n:,}'.replace(',', '.')
 
 
+def totais(c):
+    """Os totais da plataforma vêm do site, junto dos dados. Nunca digitar número aqui."""
+    t = c['plataforma']
+    return br(t['consultas']) + '+', br(t['prefeituras']), br(t['estados'])
+
+
 def readme(c, p, f, pg):
+    tc, tp, te = totais(c)
     esferas = Counter(x['esfera'] for x in c['consultas'])
     prod = [x for x in p['prefeituras'] if x['situacao'] == 'em produção' and x['guia']]
     prod.sort(key=lambda x: (x['uf'], x['cidade']))
@@ -81,37 +90,44 @@ def readme(c, p, f, pg):
 
 **{c['slogan']}**
 
-Lista aberta das consultas que a [Hath Data]({SITE}) faz em órgãos oficiais pelo documento da
-empresa: certidões, situação cadastral, processos e listas oficiais. Cada prefeitura vem com a guia da cidade e as
-páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra.
+A plataforma da [Hath Data]({SITE}) hoje:
+
+| Consultas | Prefeituras | Estados |
+| --- | --- | --- |
+| **{tc}** | **{tp}** | **{te}** |
+
+**Este repositório é uma seleção aberta do catálogo, não a cobertura inteira.** Ele reúne parte das consultas feitas em
+órgãos oficiais pelo documento da empresa: certidões, situação cadastral, processos e listas oficiais. As cidades com
+guia trazem as páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada regra. O catálogo da plataforma está em
+[hathdata.com/consultas]({SITE}/consultas).
 
 [Página com busca e filtro]({PAGES}) · [Catálogo no site]({SITE}/consultas) · [Guias por cidade]({SITE}/guias)
 
-| Arquivo | O que tem | Registros |
+| Arquivo | O que tem | Registros nesta seleção |
 | --- | --- | --- |
 | [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | {br(c['total'])} |
 | [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | {br(p['total'])} ({p['producao']} em produção, {p['estados']} estados) |
 | [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | {br(f['total'])} |
-| [`dados/paginas.json`](dados/paginas.json) | todas as páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | {br(pg['total'])} |
+| [`dados/paginas.json`](dados/paginas.json) | seleção das páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | {br(pg['total'])} |
 
-**Catálogo completo**, por esfera e órgão, com link para cada consulta: [`CATALOGO.md`](CATALOGO.md) e
-[página com filtro]({PAGES}consultas.html). **Mapa do site**, página por página: [{PAGES}paginas.html]({PAGES}paginas.html).
+**Seleção aberta do catálogo**, por esfera e órgão: [`CATALOGO.md`](CATALOGO.md) e
+[página com filtro]({PAGES}consultas.html). **Páginas do site** nesta seleção: [{PAGES}paginas.html]({PAGES}paginas.html).
 
 Atualizado em {dbr(c['geradoEm'])}, todo dia, a partir de `{SITE}/dados/abertos/`.
 
-## Consultas por esfera
+## Consultas desta seleção, por esfera
 
 | Esfera | Consultas |
 | --- | --- |
 {tabela_esfera}
 
-## Páginas do site por tipo
+## Páginas desta seleção, por tipo
 
 | Tipo | Páginas |
 | --- | --- |
 {tabela_tipos}
 
-## Prefeituras em produção
+## Prefeituras em produção nesta seleção
 
 A certidão municipal não tem regra nacional: cada prefeitura define o portal, a validade e o que pede. A guia de
 cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
@@ -120,7 +136,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | --- | --- | --- | --- |
 {linhas}
 
-A lista completa, com as cidades sob demanda, está em [`dados/prefeituras.json`](dados/prefeituras.json) e na
+A seleção com as cidades sob demanda está em [`dados/prefeituras.json`](dados/prefeituras.json) e na
 [página do projeto]({PAGES}).
 
 ## Como usar
@@ -138,6 +154,7 @@ df.groupby("esfera").size()
 
 ## Regras dos dados
 
+- É uma seleção: os registros daqui não medem a cobertura da plataforma.
 - Só consultas feitas pelo **CNPJ** ou pela inscrição da empresa.
 - Fonte só de domínio **oficial** (gov.br, jus.br, leg.br, mp.br). Nada de blog, fórum ou concorrente.
 - Nenhum dado de contribuinte: a lista descreve as consultas, não o resultado delas.
@@ -162,6 +179,7 @@ com monitoramento. [Consultas]({SITE}/consultas) · [API de CND]({SITE}/api-cnd)
 
 def pagina(c, p, f):
     e = html.escape
+    tc, tp, te = totais(c)
     esferas = Counter(x['esfera'] for x in c['consultas'])
     linhas = []
     for x in sorted(p['prefeituras'], key=lambda x: (x['situacao'] != 'em produção', x['uf'], x['cidade'])):
@@ -178,8 +196,8 @@ def pagina(c, p, f):
         '@type': 'Dataset',
         'name': 'Consultas oficiais por documento: dados abertos da Hath Data',
         'description': (
-            f'{c["total"]} consultas a órgãos oficiais pelo documento da empresa, {p["total"]} prefeituras '
-            f'({p["producao"]} em produção, {p["estados"]} estados) com a guia de cada cidade e {f["total"]} páginas oficiais citadas.'
+            f'Seleção aberta do catálogo da Hath Data, que tem {tc} consultas, {tp} prefeituras e cobertura nos {te} estados. '
+            f'Esta seleção traz {br(c["total"])} consultas, {br(p["total"])} prefeituras e {br(f["total"])} páginas oficiais citadas.'
         ),
         'url': PAGES,
         'sameAs': REPO,
@@ -226,12 +244,15 @@ footer{{margin-top:40px;color:var(--cinza);font-size:14px}}
 {marca()}
 <div class="ey">Dados abertos</div>
 <h1>Consultas oficiais por documento, <span>em dados abertos.</span></h1>
-<nav style="display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0 20px"><a href="./">Prefeituras</a><a href="consultas.html">Catálogo de consultas ({br(c['total'])})</a><a href="paginas.html">Mapa do site</a><a href="{REPO}">GitHub</a></nav>
-<p class="lead">{e(c['slogan'])} {br(c['total'])} consultas a órgãos oficiais pelo documento da empresa,
-{br(p['total'])} prefeituras com a guia de cada cidade e {br(f['total'])} páginas oficiais citadas. Atualizado em {dbr(c['geradoEm'])}.
+<nav style="display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0 20px"><a href="./">Prefeituras</a><a href="consultas.html">Seleção de consultas ({br(c['total'])})</a><a href="paginas.html">Páginas do site</a><a href="{REPO}">GitHub</a></nav>
+<p class="lead">{e(c['slogan'])}</p>
+<div class="ns"><div class="n"><b>{tc}</b><span>Consultas na plataforma</span></div><div class="n"><b>{tp}</b><span>Prefeituras na plataforma</span></div><div class="n"><b>{te}</b><span>Estados</span></div></div>
+<p class="lead"><b>Esta página é uma seleção aberta do catálogo, não a cobertura inteira</b>: {br(c['total'])} consultas pelo documento da
+empresa, {br(p['total'])} prefeituras e {br(f['total'])} páginas oficiais citadas. O catálogo está em <a href="{SITE}/consultas{UTM}">hathdata.com/consultas</a>. Atualizado em {dbr(c['geradoEm'])}.
 Fonte: <a href="{SITE}/{UTM}">hathdata.com</a>. Código e histórico: <a href="{REPO}">GitHub</a>.</p>
+<h2>Consultas desta seleção, por esfera</h2>
 <div class="ns">{cards}</div>
-<h2>Prefeituras</h2>
+<h2>Prefeituras desta seleção</h2>
 <p class="lead">A certidão municipal não tem regra nacional. Cada guia traz o portal, a validade e a norma da cidade; os números
 levam às páginas oficiais citadas.</p>
 <input id="q" type="search" placeholder="Filtrar por cidade ou UF" aria-label="Filtrar por cidade ou UF">
@@ -266,7 +287,7 @@ h2{margin-top:36px}footer{margin-top:40px;color:var(--cinza);font-size:14px}
 
 
 def nav(e):
-    return (f'<nav><a href="./">Prefeituras</a><a href="consultas.html">Catálogo de consultas</a><a href="paginas.html">Mapa do site</a>'
+    return (f'<nav><a href="./">Prefeituras</a><a href="consultas.html">Seleção de consultas</a><a href="paginas.html">Páginas do site</a>'
             f'<a href="{SITE}/{UTM}">hathdata.com</a><a href="{REPO}">GitHub</a></nav>')
 
 
@@ -281,6 +302,7 @@ def casca(titulo, descricao, url, corpo, ld=None):
 
 def pagina_consultas(c):
     e = html.escape
+    tc, tp, te = totais(c)
     linhas = []
     for x in sorted(c['consultas'], key=lambda x: (x['situacao'] != 'em produção', ESFERA_ORDEM.index(x['esfera']) if x['esfera'] in ESFERA_ORDEM else 9, x['nome'])):
         nome = f'<a href="{e(x["pagina"] + UTM)}">{e(x["nome"])}</a>' if x['pagina'] else e(x['nome'])
@@ -289,24 +311,26 @@ def pagina_consultas(c):
                       f'<td>{nome}</td><td class="m">{e(x["orgao"])}</td><td class="m">{e(ESFERAS.get(x["esfera"], x["esfera"]))}</td><td>{e(", ".join(x["ufs"]) or "BR")}</td>'
                       f'<td class="c m">{e(", ".join(x["entrada"]))}</td><td><span class="{sit}">{e(x["situacao"])}</span></td></tr>')
     opcoes = ''.join(f'<option value="{k}">{v}</option>' for k, v in ESFERAS.items())
-    corpo = (f'{marca()}<div class="ey">Dados abertos</div><h1>Catálogo de consultas oficiais, <span>completo.</span></h1>{nav(e)}'
-             f'<p class="lead">{br(c["total"])} consultas a órgãos oficiais pelo documento da empresa: '
+    corpo = (f'{marca()}<div class="ey">Dados abertos</div><h1>Consultas oficiais, <span>seleção aberta.</span></h1>{nav(e)}'
+             f'<p class="lead">A plataforma da Hath Data tem {tc} consultas, {tp} prefeituras e cobertura nos {te} estados. O catálogo está em '
+             f'<a href="{SITE}/consultas{UTM}">hathdata.com/consultas</a>.</p>'
+             f'<p class="lead">Esta seleção traz {br(c["total"])} consultas a órgãos oficiais pelo documento da empresa: '
              f'{br(sum(1 for x in c["consultas"] if x["situacao"] == "em produção"))} em produção e o restante sob demanda. '
-             f'Cada nome leva à página da consulta no hathdata.com. Atualizado em {dbr(c["geradoEm"])}.</p>'
+             f'Atualizado em {dbr(c["geradoEm"])}.</p>'
              f'<div class="fx"><input id="q" type="search" placeholder="Filtrar por consulta, órgão ou UF" aria-label="Filtrar">'
              f'<select id="es" aria-label="Esfera"><option value="">Todas as esferas</option>{opcoes}</select>'
              f'<select id="si" aria-label="Situação"><option value="">Toda situação</option><option value="sp">Em produção</option><option value="sd">Sob demanda</option></select></div>'
              f'<p id="n"></p><div class="tb"><table><thead><tr><th>Consulta</th><th class="m">Órgão</th><th class="m">Esfera</th><th>UF</th><th class="m">Entrada</th><th>Situação</th></tr></thead>'
              f'<tbody id="t">{"".join(linhas)}</tbody></table></div>'
              '<script>var q=document.getElementById("q"),es=document.getElementById("es"),si=document.getElementById("si"),n=document.getElementById("n");'
-             'function f(){var v=q.value.toLowerCase(),k=0;document.querySelectorAll("#t tr").forEach(function(r){var ok=r.dataset.q.indexOf(v)>-1&&(!es.value||r.dataset.e==es.value)&&(!si.value||r.dataset.s==si.value);r.style.display=ok?"":"none";if(ok)k++});n.textContent=k+" consultas"}'
+             'function f(){var v=q.value.toLowerCase(),k=0;document.querySelectorAll("#t tr").forEach(function(r){var ok=r.dataset.q.indexOf(v)>-1&&(!es.value||r.dataset.e==es.value)&&(!si.value||r.dataset.s==si.value);r.style.display=ok?"":"none";if(ok)k++});n.textContent=k+" consultas nesta seleção"}'
              'q.oninput=es.onchange=si.onchange=f;f()</script>')
-    ld = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Catálogo de consultas oficiais por documento (Hath Data)',
-          'description': f'{c["total"]} consultas a órgãos oficiais pelo documento da empresa, com órgão, esfera, UF, dado de entrada e situação.',
+    ld = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Consultas oficiais por documento: seleção aberta (Hath Data)',
+          'description': f'Seleção aberta do catálogo da Hath Data, que tem {tc} consultas: {br(c["total"])} consultas a órgãos oficiais pelo documento da empresa, com órgão, esfera, UF, dado de entrada e situação.',
           'url': PAGES + 'consultas.html', 'license': 'https://creativecommons.org/licenses/by/4.0/', 'isAccessibleForFree': True, 'inLanguage': 'pt-BR',
           'dateModified': c['geradoEm'], 'creator': {'@type': 'Organization', '@id': f'{SITE}/#organization', 'name': 'Hath Data', 'url': SITE},
           'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': f'{SITE}/dados/abertos/consultas.json'}]}
-    return casca('Catálogo de consultas oficiais por documento', ld['description'], PAGES + 'consultas.html', corpo, ld)
+    return casca('Consultas oficiais por documento: seleção aberta', ld['description'], PAGES + 'consultas.html', corpo, ld)
 
 
 def pagina_mapa(pg):
@@ -319,16 +343,18 @@ def pagina_mapa(pg):
         li = ''.join(f'<li><a href="{e(x["url"] + UTM)}">{e(x["titulo"] or x["url"])}</a>'
                      f'{" <span class=c>(" + br(len(x["consultas"])) + (" consulta)" if len(x["consultas"]) == 1 else " consultas)") + "</span>" if x["consultas"] else ""}</li>' for x in itens)
         blocos.append(f'<h2>{e(tipo[0].upper() + tipo[1:])} <span class="c">({br(len(itens))})</span></h2><ul>{li}</ul>')
-    corpo = (f'{marca()}<div class="ey">Dados abertos</div><h1>Mapa do hathdata.com, <span>página por página.</span></h1>{nav(e)}'
-             f'<p class="lead">As {br(pg["total"])} páginas públicas do site, agrupadas por tipo, com as consultas que cada uma atende. '
+    corpo = (f'{marca()}<div class="ey">Dados abertos</div><h1>Páginas do hathdata.com, <span>seleção aberta.</span></h1>{nav(e)}'
+             f'<p class="lead">{br(pg["total"])} páginas públicas do site nesta seleção, agrupadas por tipo, com as consultas que cada uma atende. '
              f'O mesmo conteúdo em <a href="{SITE}/dados/abertos/paginas.json">paginas.json</a>. Atualizado em {dbr(pg["geradoEm"])}.</p>{"".join(blocos)}')
-    return casca('Mapa do hathdata.com: todas as páginas', f'As {pg["total"]} páginas públicas do hathdata.com, por tipo.', PAGES + 'paginas.html', corpo)
+    return casca('Páginas do hathdata.com: seleção aberta', f'Seleção de {br(pg["total"])} páginas públicas do hathdata.com, por tipo.', PAGES + 'paginas.html', corpo)
 
 
 def catalogo_md(c):
-    partes = [f'# Catálogo completo de consultas\n\n{br(c["total"])} consultas a órgãos oficiais pelo documento da empresa, '
-              f'por esfera e órgão. Atualizado em {dbr(c["geradoEm"])}. Fonte: [hathdata.com/consultas]({SITE}/consultas). '
-              f'Com busca e filtro: [página do catálogo]({PAGES}consultas.html).\n']
+    tc, tp, te = totais(c)
+    partes = [f'# Seleção aberta do catálogo de consultas\n\nA plataforma da Hath Data tem {tc} consultas, {tp} prefeituras e cobertura nos {te} estados. '
+              f'Este arquivo é uma seleção, com {br(c["total"])} consultas a órgãos oficiais pelo documento da empresa, '
+              f'por esfera e órgão. Atualizado em {dbr(c["geradoEm"])}. Catálogo da plataforma: [hathdata.com/consultas]({SITE}/consultas). '
+              f'Com busca e filtro: [página da seleção]({PAGES}consultas.html).\n']
     por = {}
     for x in c['consultas']:
         por.setdefault(x['esfera'], {}).setdefault(x['orgao'], []).append(x)

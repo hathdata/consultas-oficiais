@@ -3,7 +3,14 @@
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
   "geradoEm": "2026-12-26",
-  "total": 8278,
+  "total": 8313,
+  "selecao": true,
+  "plataforma": {
+    "consultas": 19999,
+    "prefeituras": 2446,
+    "estados": 27,
+    "catalogo": "https://hathdata.com/consultas"
+  },
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "fontes": [
     {
@@ -5189,7 +5196,8 @@
       "nome": "TJRR: Sistema de Emissão de Certidões",
       "dominio": "certidao.tjrr.jus.br",
       "citadaEm": [
-        "https://hathdata.com/api-tjrr-certidao"
+        "https://hathdata.com/api-tjrr-certidao",
+        "https://hathdata.com/api-tjrr-certidao-de-falencia"
       ]
     },
     {
@@ -5430,7 +5438,8 @@
       "dominio": "certidoesunificadas.app.tjpe.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjpe",
-        "https://hathdata.com/api-tjpe-certidao"
+        "https://hathdata.com/api-tjpe-certidao",
+        "https://hathdata.com/api-tjpe-certidao-para-licitacao"
       ]
     },
     {
@@ -6119,7 +6128,8 @@
       "dominio": "cnc.tjdft.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjdft",
-        "https://hathdata.com/api-tjdft-certidao"
+        "https://hathdata.com/api-tjdft-certidao",
+        "https://hathdata.com/api-tjdft-certidao-de-falencia"
       ]
     },
     {
@@ -9280,7 +9290,8 @@
       "dominio": "esaj.tjsp.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjsp",
-        "https://hathdata.com/api-tjsp-certidao"
+        "https://hathdata.com/api-tjsp-certidao",
+        "https://hathdata.com/api-tjsp-certidao-de-falencia"
       ]
     },
     {
@@ -9426,7 +9437,8 @@
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjpi",
         "https://hathdata.com/certidao-negativa-municipal-parnaiba",
-        "https://hathdata.com/api-tjpi-certidao"
+        "https://hathdata.com/api-tjpi-certidao",
+        "https://hathdata.com/api-tjpi-certidao-de-falencia"
       ]
     },
     {
@@ -13340,7 +13352,8 @@
       "nome": "Prefeitura do Jaboatão dos Guararapes: página inicial",
       "dominio": "jaboatao.pe.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-jaboatao-dos-guararapes"
+        "https://hathdata.com/certidao-negativa-municipal-jaboatao-dos-guararapes",
+        "https://hathdata.com/api-cnd-jaboatao-dos-guararapes"
       ]
     },
     {
@@ -18196,7 +18209,8 @@
         "https://hathdata.com/certidao-negativa-tjpa",
         "https://hathdata.com/certidao-negativa-municipal-tucurui",
         "https://hathdata.com/certidao-negativa-municipal-moju",
-        "https://hathdata.com/api-tjpa-certidao"
+        "https://hathdata.com/api-tjpa-certidao",
+        "https://hathdata.com/api-tjpa-certidao-de-falencia"
       ]
     },
     {
@@ -18980,7 +18994,8 @@
       "dominio": "portalcertidoes.tjba.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjba",
-        "https://hathdata.com/api-tjba-certidao"
+        "https://hathdata.com/api-tjba-certidao",
+        "https://hathdata.com/api-tjba-certidao-de-falencia"
       ]
     },
     {
@@ -28936,7 +28951,8 @@
         "https://hathdata.com/certidao-negativa-tjam",
         "https://hathdata.com/certidao-negativa-municipal-manacapuru",
         "https://hathdata.com/certidao-negativa-municipal-humaita-am",
-        "https://hathdata.com/api-tjam-certidao"
+        "https://hathdata.com/api-tjam-certidao",
+        "https://hathdata.com/api-tjam-certidao-de-falencia"
       ]
     },
     {
@@ -28944,7 +28960,8 @@
       "nome": "TJES: Certidão Negativa de Nada Consta",
       "dominio": "sistemas.tjes.jus.br",
       "citadaEm": [
-        "https://hathdata.com/api-tjes-certidao"
+        "https://hathdata.com/api-tjes-certidao",
+        "https://hathdata.com/api-tjes-certidao-de-falencia"
       ]
     },
     {
@@ -31398,7 +31415,8 @@
       "dominio": "tucujuris.tjap.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjap",
-        "https://hathdata.com/api-tjap-certidao"
+        "https://hathdata.com/api-tjap-certidao",
+        "https://hathdata.com/api-tjap-certidao-de-falencia"
       ]
     },
     {
@@ -32689,6 +32707,14 @@
       ]
     },
     {
+      "url": "https://www.alagoinhas.ba.gov.br/",
+      "nome": "Prefeitura de Alagoinhas (BA)",
+      "dominio": "www.alagoinhas.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-alagoinhas"
+      ]
+    },
+    {
       "url": "https://www.alagoinhas.ba.gov.br/index.php/financas-tributos/",
       "nome": "Finanças e Tributos: serviços de balcão (Prefeitura)",
       "dominio": "www.alagoinhas.ba.gov.br",
@@ -33531,6 +33557,14 @@
       ]
     },
     {
+      "url": "https://www.antonioprado.rs.gov.br/",
+      "nome": "Prefeitura de Antônio Prado (RS)",
+      "dominio": "www.antonioprado.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-antonio-prado"
+      ]
+    },
+    {
       "url": "https://www.aparecidadoriodoce.go.gov.br/",
       "nome": "Prefeitura de Aparecida do Rio Doce (GO)",
       "dominio": "www.aparecidadoriodoce.go.gov.br",
@@ -33691,6 +33725,14 @@
       ]
     },
     {
+      "url": "https://www.aracaju.se.gov.br/",
+      "nome": "Prefeitura de Aracaju (SE)",
+      "dominio": "www.aracaju.se.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-aracaju"
+      ]
+    },
+    {
       "url": "https://www.aracati.ce.gov.br/",
       "nome": "Prefeitura de Aracati (CE)",
       "dominio": "www.aracati.ce.gov.br",
@@ -33808,6 +33850,14 @@
       "dominio": "www.araguacema.to.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-araguacema"
+      ]
+    },
+    {
+      "url": "https://www.araguaina.to.gov.br/",
+      "nome": "Prefeitura de Araguaína (TO)",
+      "dominio": "www.araguaina.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-araguaina"
       ]
     },
     {
@@ -34452,6 +34502,14 @@
       ]
     },
     {
+      "url": "https://www.auriflama.sp.gov.br/",
+      "nome": "Prefeitura de Auriflama (SP)",
+      "dominio": "www.auriflama.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-auriflama"
+      ]
+    },
+    {
       "url": "https://www.autazes.am.gov.br/",
       "nome": "Prefeitura de Autazes (AM)",
       "dominio": "www.autazes.am.gov.br",
@@ -34569,7 +34627,8 @@
       "nome": "Prefeitura Municipal de Bagé",
       "dominio": "www.bage.rs.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-bage"
+        "https://hathdata.com/certidao-negativa-municipal-bage",
+        "https://hathdata.com/api-cnd-bage"
       ]
     },
     {
@@ -34999,6 +35058,14 @@
       ]
     },
     {
+      "url": "https://www.barradopirai.rj.gov.br/",
+      "nome": "Prefeitura de Barra do Piraí (RJ)",
+      "dominio": "www.barradopirai.rj.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-barra-do-pirai"
+      ]
+    },
+    {
       "url": "https://www.barradoribeiro.rs.gov.br/",
       "nome": "Prefeitura de Barra do Ribeiro (RS)",
       "dominio": "www.barradoribeiro.rs.gov.br",
@@ -35246,6 +35313,14 @@
       "dominio": "www.bcb.gov.br",
       "citadaEm": [
         "https://hathdata.com/registrato-scr"
+      ]
+    },
+    {
+      "url": "https://www.bebedouro.sp.gov.br/",
+      "nome": "Prefeitura de Bebedouro (SP)",
+      "dominio": "www.bebedouro.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-bebedouro"
       ]
     },
     {
@@ -35620,6 +35695,14 @@
       ]
     },
     {
+      "url": "https://www.boituva.sp.gov.br/",
+      "nome": "Prefeitura de Boituva (SP)",
+      "dominio": "www.boituva.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-boituva"
+      ]
+    },
+    {
       "url": "https://www.boituva.sp.gov.br/carta-de-servicos",
       "nome": "Prefeitura de Boituva: Carta de Serviços",
       "dominio": "www.boituva.sp.gov.br",
@@ -35930,6 +36013,14 @@
       "dominio": "www.bracodotrombudo.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-braco-do-trombudo"
+      ]
+    },
+    {
+      "url": "https://www.braganca.sp.gov.br/",
+      "nome": "Prefeitura de Bragança Paulista (SP)",
+      "dominio": "www.braganca.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-braganca-paulista"
       ]
     },
     {
@@ -36487,6 +36578,14 @@
       ]
     },
     {
+      "url": "https://www.cacoal.ro.gov.br/",
+      "nome": "Prefeitura de Cacoal (RO)",
+      "dominio": "www.cacoal.ro.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-cacoal"
+      ]
+    },
+    {
       "url": "https://www.cacule.ba.gov.br/",
       "nome": "Prefeitura de Caculé (BA)",
       "dominio": "www.cacule.ba.gov.br",
@@ -36913,6 +37012,14 @@
       "dominio": "www.caldasbrandao.pb.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-caldas-brandao"
+      ]
+    },
+    {
+      "url": "https://www.caldasnovas.go.gov.br/",
+      "nome": "Prefeitura de Caldas Novas (GO)",
+      "dominio": "www.caldasnovas.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-caldas-novas"
       ]
     },
     {
@@ -38195,7 +38302,8 @@
       "nome": "Prefeitura de Campo Limpo Paulista",
       "dominio": "www.campolimpopaulista.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-campo-limpo-paulista"
+        "https://hathdata.com/certidao-negativa-municipal-campo-limpo-paulista",
+        "https://hathdata.com/api-cnd-campo-limpo-paulista"
       ]
     },
     {
@@ -38413,6 +38521,14 @@
       "dominio": "www.canavieiras.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-canavieiras"
+      ]
+    },
+    {
+      "url": "https://www.candeias.ba.gov.br/",
+      "nome": "Prefeitura de Candeias (BA)",
+      "dominio": "www.candeias.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-candeias"
       ]
     },
     {
@@ -40306,6 +40422,14 @@
       ]
     },
     {
+      "url": "https://www.cordeiropolis.sp.gov.br/",
+      "nome": "Prefeitura de Cordeirópolis (SP)",
+      "dominio": "www.cordeiropolis.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-cordeiropolis"
+      ]
+    },
+    {
       "url": "https://www.cordeiros.ba.gov.br/",
       "nome": "Prefeitura de Cordeiros (BA)",
       "dominio": "www.cordeiros.ba.gov.br",
@@ -41683,7 +41807,8 @@
       "nome": "Prefeitura de Embu-Guaçu: site oficial",
       "dominio": "www.embuguacu.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-embu-guacu"
+        "https://hathdata.com/certidao-negativa-municipal-embu-guacu",
+        "https://hathdata.com/api-cnd-embu-guacu"
       ]
     },
     {
@@ -41932,7 +42057,8 @@
       "nome": "Prefeitura Municipal de Estância",
       "dominio": "www.estancia.se.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-estancia"
+        "https://hathdata.com/certidao-negativa-municipal-estancia",
+        "https://hathdata.com/api-cnd-estancia"
       ]
     },
     {
@@ -42069,7 +42195,8 @@
       "nome": "Prefeitura de Extrema: site oficial",
       "dominio": "www.extrema.mg.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-extrema"
+        "https://hathdata.com/certidao-negativa-municipal-extrema",
+        "https://hathdata.com/api-cnd-extrema"
       ]
     },
     {
@@ -45774,6 +45901,14 @@
       ]
     },
     {
+      "url": "https://www.guanambi.ba.gov.br/",
+      "nome": "Prefeitura de Guanambi (BA)",
+      "dominio": "www.guanambi.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-guanambi"
+      ]
+    },
+    {
       "url": "https://www.guapiacu.sp.gov.br/",
       "nome": "Prefeitura de Guapiaçu (SP)",
       "dominio": "www.guapiacu.sp.gov.br",
@@ -45992,6 +46127,14 @@
       ]
     },
     {
+      "url": "https://www.guaratingueta.sp.gov.br/",
+      "nome": "Prefeitura de Guaratinguetá (SP)",
+      "dominio": "www.guaratingueta.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-guaratingueta"
+      ]
+    },
+    {
       "url": "https://www.guaratuba.pr.gov.br/",
       "nome": "Prefeitura de Guaratuba (PR)",
       "dominio": "www.guaratuba.pr.gov.br",
@@ -46053,6 +46196,14 @@
       "dominio": "www.gurinhem.pb.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-gurinhem"
+      ]
+    },
+    {
+      "url": "https://www.gurupi.to.gov.br/",
+      "nome": "Prefeitura de Gurupi (TO)",
+      "dominio": "www.gurupi.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-gurupi"
       ]
     },
     {
@@ -47236,6 +47387,14 @@
       ]
     },
     {
+      "url": "https://www.itabaiana.se.gov.br/",
+      "nome": "Prefeitura de Itabaiana (SE)",
+      "dominio": "www.itabaiana.se.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-itabaiana"
+      ]
+    },
+    {
       "url": "https://www.itaberaba.ba.gov.br/",
       "nome": "Prefeitura Municipal de Itaberaba: site oficial",
       "dominio": "www.itaberaba.ba.gov.br",
@@ -47321,6 +47480,14 @@
       "dominio": "www.itabirito.mg.leg.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-itabirito"
+      ]
+    },
+    {
+      "url": "https://www.itabuna.ba.gov.br/",
+      "nome": "Prefeitura de Itabuna (BA)",
+      "dominio": "www.itabuna.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-itabuna"
       ]
     },
     {
@@ -47804,6 +47971,14 @@
       ]
     },
     {
+      "url": "https://www.itapetinga.ba.gov.br/",
+      "nome": "Prefeitura de Itapetinga (BA)",
+      "dominio": "www.itapetinga.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-itapetinga"
+      ]
+    },
+    {
       "url": "https://www.itapetininga.sp.gov.br/",
       "nome": "Prefeitura de Itapetininga: página inicial",
       "dominio": "www.itapetininga.sp.gov.br",
@@ -47930,6 +48105,14 @@
       "dominio": "www.itapipoca.ce.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-itapipoca"
+      ]
+    },
+    {
+      "url": "https://www.itapira.sp.gov.br/",
+      "nome": "Prefeitura de Itapira (SP)",
+      "dominio": "www.itapira.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-itapira"
       ]
     },
     {
@@ -49303,6 +49486,14 @@
       "dominio": "www.juatuba.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-juatuba"
+      ]
+    },
+    {
+      "url": "https://www.juazeiro.ba.gov.br/",
+      "nome": "Prefeitura de Juazeiro (BA)",
+      "dominio": "www.juazeiro.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-juazeiro"
       ]
     },
     {
@@ -50873,6 +51064,14 @@
       ]
     },
     {
+      "url": "https://www.mairipora.sp.gov.br/",
+      "nome": "Prefeitura de Mairiporã (SP)",
+      "dominio": "www.mairipora.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-mairipora"
+      ]
+    },
+    {
       "url": "https://www.mairipora.sp.gov.br/cidadao/guia-de-servicos",
       "nome": "Guia de Serviços ao Usuário",
       "dominio": "www.mairipora.sp.gov.br",
@@ -51450,6 +51649,14 @@
       "dominio": "www.martinhocampos.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-martinho-campos"
+      ]
+    },
+    {
+      "url": "https://www.martinopolis.sp.gov.br/",
+      "nome": "Prefeitura de Martinópolis (SP)",
+      "dominio": "www.martinopolis.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-martinopolis"
       ]
     },
     {
@@ -52354,6 +52561,14 @@
       ]
     },
     {
+      "url": "https://www.montealto.sp.gov.br/",
+      "nome": "Prefeitura de Monte Alto (SP)",
+      "dominio": "www.montealto.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-monte-alto"
+      ]
+    },
+    {
       "url": "https://www.monteaprazivel.sp.gov.br/",
       "nome": "Prefeitura de Monte Aprazível (SP)",
       "dominio": "www.monteaprazivel.sp.gov.br",
@@ -52383,6 +52598,14 @@
       "dominio": "www.montecastelo.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-monte-castelo-sc"
+      ]
+    },
+    {
+      "url": "https://www.montecastelo.sp.gov.br/",
+      "nome": "Prefeitura de Monte Castelo (SP)",
+      "dominio": "www.montecastelo.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-monte-castelo"
       ]
     },
     {
@@ -53870,6 +54093,14 @@
       "dominio": "www.online.maceio.al.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-maceio"
+      ]
+    },
+    {
+      "url": "https://www.oriente.sp.gov.br/",
+      "nome": "Prefeitura de Oriente (SP)",
+      "dominio": "www.oriente.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-oriente"
       ]
     },
     {
@@ -56619,6 +56850,18 @@
         "https://hathdata.com/certidao-negativa-municipal-videira",
         "https://hathdata.com/api-cgu-ceis",
         "https://hathdata.com/api-cnd-ponta-grossa",
+        "https://hathdata.com/api-tjsp-certidao-de-falencia",
+        "https://hathdata.com/api-tjrs-certidao-de-falencia",
+        "https://hathdata.com/api-tjba-certidao-de-falencia",
+        "https://hathdata.com/api-tjpa-certidao-de-falencia",
+        "https://hathdata.com/api-tjdft-certidao-de-falencia",
+        "https://hathdata.com/api-tjes-certidao-de-falencia",
+        "https://hathdata.com/api-tjam-certidao-de-falencia",
+        "https://hathdata.com/api-tjal-certidao-de-falencia",
+        "https://hathdata.com/api-tjpi-certidao-de-falencia",
+        "https://hathdata.com/api-tjap-certidao-de-falencia",
+        "https://hathdata.com/api-tjrr-certidao-de-falencia",
+        "https://hathdata.com/api-tjpe-certidao-para-licitacao",
         "https://hathdata.com/consulta-empresarial-cnpj",
         "https://hathdata.com/cnae-pelo-cnpj",
         "https://hathdata.com/capital-social-cnpj",
@@ -59399,6 +59642,47 @@
         "https://hathdata.com/api-cnd-tres-lagoas",
         "https://hathdata.com/api-cnd-itarana",
         "https://hathdata.com/api-cnd-santa-rosa",
+        "https://hathdata.com/api-cnd-porto-nacional",
+        "https://hathdata.com/api-cnd-sao-joao-do-piaui",
+        "https://hathdata.com/api-cnd-martinopolis",
+        "https://hathdata.com/api-cnd-oriente",
+        "https://hathdata.com/api-cnd-poloni",
+        "https://hathdata.com/api-cnd-alagoinhas",
+        "https://hathdata.com/api-cnd-candeias",
+        "https://hathdata.com/api-cnd-guanambi",
+        "https://hathdata.com/api-cnd-itabuna",
+        "https://hathdata.com/api-cnd-itapetinga",
+        "https://hathdata.com/api-cnd-juazeiro",
+        "https://hathdata.com/api-cnd-senhor-do-bonfim",
+        "https://hathdata.com/api-cnd-caldas-novas",
+        "https://hathdata.com/api-cnd-extrema",
+        "https://hathdata.com/api-cnd-barra-do-pirai",
+        "https://hathdata.com/api-cnd-queimados",
+        "https://hathdata.com/api-cnd-cacoal",
+        "https://hathdata.com/api-cnd-bage",
+        "https://hathdata.com/api-cnd-aracaju",
+        "https://hathdata.com/api-cnd-estancia",
+        "https://hathdata.com/api-cnd-itabaiana",
+        "https://hathdata.com/api-cnd-araguaina",
+        "https://hathdata.com/api-cnd-gurupi",
+        "https://hathdata.com/api-cnd-jaboatao-dos-guararapes",
+        "https://hathdata.com/api-cnd-boituva",
+        "https://hathdata.com/api-cnd-campo-limpo-paulista",
+        "https://hathdata.com/api-cnd-bebedouro",
+        "https://hathdata.com/api-cnd-braganca-paulista",
+        "https://hathdata.com/api-cnd-cordeiropolis",
+        "https://hathdata.com/api-cnd-embu-guacu",
+        "https://hathdata.com/api-cnd-mairipora",
+        "https://hathdata.com/api-cnd-vitoria-do-mearim",
+        "https://hathdata.com/api-cnd-vitorino-freire",
+        "https://hathdata.com/api-cnd-sao-goncalo",
+        "https://hathdata.com/api-cnd-guaratingueta",
+        "https://hathdata.com/api-cnd-antonio-prado",
+        "https://hathdata.com/api-cnd-auriflama",
+        "https://hathdata.com/api-cnd-itapira",
+        "https://hathdata.com/api-cnd-monte-alto",
+        "https://hathdata.com/api-cnd-monte-castelo",
+        "https://hathdata.com/api-cnd-suzanapolis",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj",
         "https://hathdata.com/ipva-de-frota",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
@@ -59723,6 +60007,25 @@
         "https://hathdata.com/certidao-negativa-municipal-joao-pessoa",
         "https://hathdata.com/consulta-optante-simples-nacional",
         "https://hathdata.com/certidao-negativa-municipal-mariana",
+        "https://hathdata.com/api-cnd-porto-nacional",
+        "https://hathdata.com/api-cnd-alagoinhas",
+        "https://hathdata.com/api-cnd-candeias",
+        "https://hathdata.com/api-cnd-guanambi",
+        "https://hathdata.com/api-cnd-itabuna",
+        "https://hathdata.com/api-cnd-itapetinga",
+        "https://hathdata.com/api-cnd-juazeiro",
+        "https://hathdata.com/api-cnd-senhor-do-bonfim",
+        "https://hathdata.com/api-cnd-caldas-novas",
+        "https://hathdata.com/api-cnd-extrema",
+        "https://hathdata.com/api-cnd-barra-do-pirai",
+        "https://hathdata.com/api-cnd-queimados",
+        "https://hathdata.com/api-cnd-cacoal",
+        "https://hathdata.com/api-cnd-bage",
+        "https://hathdata.com/api-cnd-aracaju",
+        "https://hathdata.com/api-cnd-estancia",
+        "https://hathdata.com/api-cnd-itabaiana",
+        "https://hathdata.com/api-cnd-araguaina",
+        "https://hathdata.com/api-cnd-gurupi",
         "https://hathdata.com/cnae-pelo-cnpj",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj",
         "https://hathdata.com/nfse-nacional",
@@ -60013,6 +60316,14 @@
       ]
     },
     {
+      "url": "https://www.pmsg.rj.gov.br/",
+      "nome": "Prefeitura de São Gonçalo (RJ)",
+      "dominio": "www.pmsg.rj.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-goncalo"
+      ]
+    },
+    {
       "url": "https://www.pmsg.rj.gov.br/fazenda/",
       "nome": "Prefeitura de São Gonçalo (RJ): Secretaria Municipal de Fazenda",
       "dominio": "www.pmsg.rj.gov.br",
@@ -60139,6 +60450,14 @@
       "dominio": "www.policiacivil.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/antecedentes-criminais-policia-civil"
+      ]
+    },
+    {
+      "url": "https://www.poloni.sp.gov.br/",
+      "nome": "Prefeitura de Poloni (SP)",
+      "dominio": "www.poloni.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-poloni"
       ]
     },
     {
@@ -60403,6 +60722,14 @@
       "dominio": "www.portomurtinho.ms.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-porto-murtinho"
+      ]
+    },
+    {
+      "url": "https://www.portonacional.to.gov.br/",
+      "nome": "Prefeitura de Porto Nacional (TO)",
+      "dominio": "www.portonacional.to.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-porto-nacional"
       ]
     },
     {
@@ -61107,6 +61434,14 @@
       "dominio": "www.queimadanova.pi.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-queimada-nova"
+      ]
+    },
+    {
+      "url": "https://www.queimados.rj.gov.br/",
+      "nome": "Prefeitura de Queimados (RJ)",
+      "dominio": "www.queimados.rj.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-queimados"
       ]
     },
     {
@@ -64318,6 +64653,14 @@
       ]
     },
     {
+      "url": "https://www.saojoaodopiaui.pi.gov.br/",
+      "nome": "Prefeitura de São João do Piauí (PI)",
+      "dominio": "www.saojoaodopiaui.pi.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-joao-do-piaui"
+      ]
+    },
+    {
       "url": "https://www.saojoaodopolesine.rs.gov.br/",
       "nome": "Prefeitura de São João do Polêsine (RS)",
       "dominio": "www.saojoaodopolesine.rs.gov.br",
@@ -66072,6 +66415,14 @@
       ]
     },
     {
+      "url": "https://www.senhordobonfim.ba.gov.br/",
+      "nome": "Prefeitura de Senhor do Bonfim (BA)",
+      "dominio": "www.senhordobonfim.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-senhor-do-bonfim"
+      ]
+    },
+    {
       "url": "https://www.sentineladosul.rs.gov.br/",
       "nome": "Prefeitura de Sentinela do Sul (RS)",
       "dominio": "www.sentineladosul.rs.gov.br",
@@ -67201,6 +67552,14 @@
       ]
     },
     {
+      "url": "https://www.suzanapolis.sp.gov.br/",
+      "nome": "Prefeitura de Suzanápolis (SP)",
+      "dominio": "www.suzanapolis.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-suzanapolis"
+      ]
+    },
+    {
       "url": "https://www.tabatinga.sp.gov.br/",
       "nome": "Prefeitura de Tabatinga (SP)",
       "dominio": "www.tabatinga.sp.gov.br",
@@ -68099,7 +68458,8 @@
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjrs",
         "https://hathdata.com/api-tjrs-certidao",
-        "https://hathdata.com/api-tjrs-cartorios"
+        "https://hathdata.com/api-tjrs-cartorios",
+        "https://hathdata.com/api-tjrs-certidao-de-falencia"
       ]
     },
     {
@@ -70360,11 +70720,27 @@
       ]
     },
     {
+      "url": "https://www.vitoriadomearim.ma.gov.br/",
+      "nome": "Prefeitura de Vitória do Mearim (MA)",
+      "dominio": "www.vitoriadomearim.ma.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-vitoria-do-mearim"
+      ]
+    },
+    {
       "url": "https://www.vitoriadoxingu.pa.gov.br/",
       "nome": "Prefeitura de Vitória do Xingu (PA)",
       "dominio": "www.vitoriadoxingu.pa.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-vitoria-do-xingu"
+      ]
+    },
+    {
+      "url": "https://www.vitorinofreire.ma.gov.br/",
+      "nome": "Prefeitura de Vitorino Freire (MA)",
+      "dominio": "www.vitorinofreire.ma.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-vitorino-freire"
       ]
     },
     {
@@ -71545,7 +71921,8 @@
       "dominio": "www2.tjal.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjal",
-        "https://hathdata.com/api-tjal-certidao"
+        "https://hathdata.com/api-tjal-certidao",
+        "https://hathdata.com/api-tjal-certidao-de-falencia"
       ]
     },
     {

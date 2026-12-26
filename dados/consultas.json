@@ -1,9 +1,16 @@
 {
   "fonte": "https://hathdata.com",
-  "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
+  "descricao": "Seleção aberta do catálogo da Hath Data: consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa. O catálogo está em hathdata.com/consultas.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
   "geradoEm": "2026-12-26",
   "total": 803,
+  "selecao": true,
+  "plataforma": {
+    "consultas": 19999,
+    "prefeituras": 2446,
+    "estados": 27,
+    "catalogo": "https://hathdata.com/consultas"
+  },
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -1141,7 +1148,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-juazeiro"
     },
     {
       "nome": "Prefeitura / BA / Salvador / Certidão Negativa de Débitos",
@@ -9983,7 +9990,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjal-certidao"
+      "pagina": "https://hathdata.com/api-tjal-certidao-de-falencia"
     },
     {
       "nome": "TJAM / Certidão de Falência e Recuperação",
@@ -9996,7 +10003,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjam-certidao"
+      "pagina": "https://hathdata.com/api-tjam-certidao-de-falencia"
     },
     {
       "nome": "TJAP / Certidão de Falência e Recuperação",
@@ -10009,7 +10016,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjap-certidao"
+      "pagina": "https://hathdata.com/api-tjap-certidao-de-falencia"
     },
     {
       "nome": "TJBA / Certidão de Falência e Recuperação",
@@ -10022,7 +10029,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjba-certidao"
+      "pagina": "https://hathdata.com/api-tjba-certidao-de-falencia"
     },
     {
       "nome": "TJMS / Certidão de Falência e Recuperação",
@@ -10048,7 +10055,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjpa-certidao"
+      "pagina": "https://hathdata.com/api-tjpa-certidao-de-falencia"
     },
     {
       "nome": "TJPI / Certidão de Falência e Recuperação (1º e 2º graus)",
@@ -10061,7 +10068,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjpi-certidao"
+      "pagina": "https://hathdata.com/api-tjpi-certidao-de-falencia"
     },
     {
       "nome": "TJPI / Certidão de Falência e Recuperação (1º grau)",
@@ -10074,7 +10081,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjpi-certidao"
+      "pagina": "https://hathdata.com/api-tjpi-certidao-de-falencia"
     },
     {
       "nome": "TJPI / Certidão de Falência e Recuperação (2º grau)",
@@ -10087,7 +10094,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjpi-certidao"
+      "pagina": "https://hathdata.com/api-tjpi-certidao-de-falencia"
     },
     {
       "nome": "TJRS / Certidão de Falência e Recuperação",
@@ -10100,7 +10107,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjrs-certidao"
+      "pagina": "https://hathdata.com/api-tjrs-certidao-de-falencia"
     },
     {
       "nome": "TJSP / Certidão de Falência e Recuperação",
@@ -10113,7 +10120,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjsp-certidao"
+      "pagina": "https://hathdata.com/api-tjsp-certidao-de-falencia"
     },
     {
       "nome": "TJAC / Certidão de Falência e Recuperação",
@@ -10152,7 +10159,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjdft-certidao"
+      "pagina": "https://hathdata.com/api-tjdft-certidao-de-falencia"
     },
     {
       "nome": "TJES / Certidão de Falência e Recuperação",
@@ -10165,7 +10172,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjes-certidao"
+      "pagina": "https://hathdata.com/api-tjes-certidao-de-falencia"
     },
     {
       "nome": "TJGO / Certidão de Falência e Recuperação",
@@ -10308,7 +10315,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjrr-certidao"
+      "pagina": "https://hathdata.com/api-tjrr-certidao-de-falencia"
     },
     {
       "nome": "TJSC / Certidão de Falência e Recuperação",
@@ -10386,7 +10393,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjpe-certidao"
+      "pagina": "https://hathdata.com/api-tjpe-certidao-para-licitacao"
     },
     {
       "nome": "TJPE / Certidão para Fins de Licitação",
@@ -10399,7 +10406,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjpe-certidao"
+      "pagina": "https://hathdata.com/api-tjpe-certidao-para-licitacao"
     },
     {
       "nome": "TJRS / Certidão de Execução Patrimonial",
