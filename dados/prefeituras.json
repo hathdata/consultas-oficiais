@@ -2,10 +2,10 @@
   "fonte": "https://hathdata.com",
   "descricao": "Prefeituras atendidas, com a guia de cada cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-25",
-  "total": 415,
+  "geradoEm": "2026-12-26",
+  "total": 429,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
-  "producao": 392,
+  "producao": 406,
   "estados": 26,
   "prefeituras": [
     {
@@ -13,7 +13,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-abaetetuba",
       "api": null,
@@ -42,7 +42,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-abreu-e-lima",
       "api": null,
@@ -342,7 +342,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-alegrete",
       "api": null,
@@ -411,7 +411,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-alenquer",
       "api": null,
@@ -448,7 +448,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-alfenas",
       "api": null,
@@ -517,7 +517,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-almirante-tamandare",
       "api": null,
@@ -643,7 +643,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-altamira",
       "api": null,
@@ -724,7 +724,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-alvorada",
       "api": null,
@@ -786,7 +786,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-ananindeua",
       "api": null,
@@ -985,7 +985,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-apucarana",
       "api": null,
@@ -1232,6 +1232,63 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Aracati",
+      "uf": "CE",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-aracati",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Aracati: Secretaria de Finanças",
+          "url": "https://aracati.ce.gov.br/secretaria.php?sec=8"
+        },
+        {
+          "nome": "Lei Complementar nº 061/2025 (Código Tributário do Município)",
+          "url": "https://aracati.ce.gov.br/leis.php?id=3516"
+        },
+        {
+          "nome": "Lei Complementar nº 061/2025, texto em PDF",
+          "url": "https://aracati.ce.gov.br/arquivos/3516/LEI_COMPLEMENTAR_061_2025_0000001.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 078/2025 (alteração do Código)",
+          "url": "https://aracati.ce.gov.br/leis.php?id=3663"
+        },
+        {
+          "nome": "Lei Complementar nº 095/2026 (anexos III e IV do Código)",
+          "url": "https://aracati.ce.gov.br/leis.php?id=4187"
+        },
+        {
+          "nome": "Lei nº 774/2026 (REFIS 2026)",
+          "url": "https://aracati.ce.gov.br/arquivos/4056/Lei_Municipal_774_2026_0000001.pdf"
+        },
+        {
+          "nome": "Prefeitura de Aracati: anúncio do REFIS 2026",
+          "url": "https://aracati.ce.gov.br/informa/1387/prefeitura-de-aracati-lan-ou-o-refis-2026"
+        },
+        {
+          "nome": "Lei nº 703/2025 (dação em pagamento)",
+          "url": "https://aracati.ce.gov.br/leis.php?id=3397"
+        },
+        {
+          "nome": "Código Tributário Nacional (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Lei nº 14.133/2021 (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
+        },
+        {
+          "nome": "SEFAZ-CE: certidão negativa de débitos estaduais",
+          "url": "https://consultapublica.sefaz.ce.gov.br/certidaonegativa/preparar-consultar"
+        }
+      ]
+    },
+    {
       "cidade": "Aracruz",
       "uf": "ES",
       "situacao": "em produção",
@@ -1313,7 +1370,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-arapongas",
       "api": null,
@@ -1354,7 +1411,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-ararangua",
       "api": null,
@@ -1395,7 +1452,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-araruama",
       "api": null,
@@ -1472,7 +1529,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-araucaria",
       "api": null,
@@ -1545,7 +1602,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-arcoverde",
       "api": null,
@@ -1956,7 +2013,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND, ISS e nota fiscal e validação de certidão"
+        "CND, certidão imobiliária, ISS e nota fiscal e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-barbacena",
       "api": null,
@@ -2131,7 +2188,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "ISS e nota fiscal e validação de certidão"
+        "ISS e nota fiscal, extrato de débitos e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-barra-do-pirai",
       "api": null,
@@ -2239,6 +2296,75 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Barreiras",
+      "uf": "BA",
+      "situacao": "em produção",
+      "documentos": [
+        "CND e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-barreiras",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Barreiras (menu Serviços On-line, Portal de Serviços Tributários)",
+          "url": "https://barreiras.ba.gov.br/"
+        },
+        {
+          "nome": "Secretaria Municipal da Fazenda de Barreiras",
+          "url": "https://barreiras.ba.gov.br/secretaria-municipal-da-fazenda"
+        },
+        {
+          "nome": "Diário Oficial nº 4745, com a Lei nº 1.780/2026 (Refis 2026)",
+          "url": "https://barreiras.ba.gov.br/diario/pdf/2026/diario4745.pdf"
+        },
+        {
+          "nome": "Prefeitura: abertura do Refis 2026",
+          "url": "https://barreiras.ba.gov.br/barreiras-inicia-nesta-quinta-feira-1o-adesao-ao-refis-2026-com-descontos-de-ate-90-em-juros-e-multas/"
+        },
+        {
+          "nome": "Prefeitura: novo horário da Diretoria de Tributos",
+          "url": "https://barreiras.ba.gov.br/diretoria-de-tributos-de-barreiras-passa-a-atender-o-publico-das-8h-as-14h/"
+        },
+        {
+          "nome": "Diário Oficial nº 4758, com o Decreto nº 186/2026",
+          "url": "https://barreiras.ba.gov.br/diario/pdf/2026/diario4758.pdf"
+        },
+        {
+          "nome": "Comunicado da Fazenda sobre a NFS-e",
+          "url": "https://barreiras.ba.gov.br/wp-content/uploads/2025/12/mensagem-de-adequacao-sistema-notas-fiscais_versao-definitiva.pdf"
+        },
+        {
+          "nome": "Base de legislação da Câmara Municipal de Barreiras",
+          "url": "https://cmbarreiras.ba.gov.br/legislacao/"
+        },
+        {
+          "nome": "Atos Oficiais do Portal da Transparência de Barreiras",
+          "url": "https://portaldatransparencia.barreiras.ba.gov.br/atos-oficiais/"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Certidões da Receita Federal",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Certidão da SEFAZ Bahia",
+          "url": "https://servicos.sefaz.ba.gov.br/sistemas/DSCRE/Modulos/Publico/EmissaoCertidao.aspx"
+        }
+      ]
+    },
+    {
       "cidade": "Barreirinhas",
       "uf": "MA",
       "situacao": "em produção",
@@ -2326,7 +2452,7 @@
       "uf": "PB",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, ISS e nota fiscal e mais 2"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-bayeux",
       "api": null,
@@ -2383,7 +2509,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-bebedouro",
       "api": null,
@@ -2524,7 +2650,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-benevides",
       "api": null,
@@ -2764,7 +2890,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-bezerros",
       "api": null,
@@ -2863,7 +2989,7 @@
       "uf": "RR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-boa-vista",
       "api": null,
@@ -3048,7 +3174,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-botucatu",
       "api": null,
@@ -3117,11 +3243,60 @@
       ]
     },
     {
+      "cidade": "Bragança Paulista",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-braganca-paulista",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Bragança Paulista: Serviços Online",
+          "url": "https://braganca.sp.gov.br/servicos-online"
+        },
+        {
+          "nome": "Prefeitura: Perguntas frequentes",
+          "url": "https://www.braganca.sp.gov.br/transparencia-publica/ouvidoria-acesso-a-informacao/perguntas-frequentes"
+        },
+        {
+          "nome": "Prefeitura: Central de Atendimentos Agiliza",
+          "url": "https://braganca.sp.gov.br/agiliza"
+        },
+        {
+          "nome": "Prefeitura: Refis 2026",
+          "url": "https://braganca.sp.gov.br/assuntos/financas/refis-2026"
+        },
+        {
+          "nome": "Prefeitura: lançamento do Refis 2026",
+          "url": "https://braganca.sp.gov.br/assuntos/financas/refis-2026-comeca-nesta-quarta-feira-18-com-descontos-de-ate-100-em-juros-e-multas"
+        },
+        {
+          "nome": "Prefeitura: Secretaria Municipal de Finanças",
+          "url": "https://braganca.sp.gov.br/secretarias/financas"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Sefaz-SP: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        }
+      ]
+    },
+    {
       "cidade": "Brumado",
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, ISS e nota fiscal e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-brumado",
       "api": null,
@@ -3399,7 +3574,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cacapava",
       "api": null,
@@ -3448,7 +3623,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cachoeira-do-sul",
       "api": null,
@@ -3497,7 +3672,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cachoeiras-de-macacu",
       "api": null,
@@ -3542,7 +3717,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": null,
       "api": "https://hathdata.com/api-cnd-cachoeirinha",
@@ -3554,7 +3729,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": null,
       "api": "https://hathdata.com/api-cnd-cachoeirinha",
@@ -3852,7 +4027,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-camaqua",
       "api": null,
@@ -3986,7 +4161,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-camboriu",
       "api": null,
@@ -4072,7 +4247,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cameta",
       "api": null,
@@ -4239,7 +4414,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-campo-bom",
       "api": null,
@@ -4414,7 +4589,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-campo-largo",
       "api": null,
@@ -4552,7 +4727,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, ITBI e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-campo-mourao",
       "api": null,
@@ -4758,11 +4933,68 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Canindé",
+      "uf": "CE",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-caninde",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Canindé: Lei nº 2.384/2017 (Código Tributário do Município)",
+          "url": "https://caninde.ce.gov.br/leis.php?id=965"
+        },
+        {
+          "nome": "Prefeitura de Canindé: PDF da Lei nº 2.384/2017",
+          "url": "https://caninde.ce.gov.br/arquivos/965/LEI_MUNICIPAL_2.384_2017_0000001.pdf"
+        },
+        {
+          "nome": "Prefeitura de Canindé: serviços on-line",
+          "url": "https://caninde.ce.gov.br/servicos.php"
+        },
+        {
+          "nome": "Prefeitura de Canindé: Secretaria de Administração, Planejamento e Finanças",
+          "url": "https://caninde.ce.gov.br/secretaria.php?sec=2"
+        },
+        {
+          "nome": "Prefeitura de Canindé: Lei nº 2.682/2024 (REFIS/2024)",
+          "url": "https://caninde.ce.gov.br/leis.php?id=839"
+        },
+        {
+          "nome": "Prefeitura de Canindé: NFS-e do Simples Nacional no Emissor Nacional",
+          "url": "https://caninde.ce.gov.br/informa/1582/nfs-e-de-micro-e-pequenas-empresas-do-simples-pass"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966), arts. 205 e 206",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões de regularidade fiscal",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "SEFAZ-CE: consulta pública de certidão negativa",
+          "url": "https://consultapublica.sefaz.ce.gov.br/certidaonegativa/preparar-consultar"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        }
+      ]
+    },
+    {
       "cidade": "Canoinhas",
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-canoinhas",
       "api": null,
@@ -4823,7 +5055,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-capao-da-canoa",
       "api": null,
@@ -4937,7 +5169,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-caratinga",
       "api": null,
@@ -4994,7 +5226,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-carazinho",
       "api": null,
@@ -5108,7 +5340,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-carpina",
       "api": null,
@@ -5177,7 +5409,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-caruaru",
       "api": null,
@@ -5198,7 +5430,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 4"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 5"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-casa-nova",
       "api": null,
@@ -5315,7 +5547,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-castro",
       "api": null,
@@ -5368,7 +5600,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e certidão imobiliária"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cataguases",
       "api": null,
@@ -5772,7 +6004,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cianorte",
       "api": null,
@@ -5813,7 +6045,7 @@
       "uf": "AM",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-coari",
       "api": null,
@@ -5854,6 +6086,63 @@
         {
           "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        }
+      ]
+    },
+    {
+      "cidade": "Codó",
+      "uf": "MA",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão imobiliária"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-codo",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Codó: Atos Normativos Próprios",
+          "url": "https://www.codo.ma.gov.br/transparencia/atos-normativos-proprios"
+        },
+        {
+          "nome": "Prefeitura de Codó: site oficial",
+          "url": "https://www.codo.ma.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Codó: Estrutura Organizacional",
+          "url": "https://www.codo.ma.gov.br/estrutura-organizacional"
+        },
+        {
+          "nome": "Prefeitura de Codó: Transparência",
+          "url": "https://www.codo.ma.gov.br/transparencia"
+        },
+        {
+          "nome": "Emissor Nacional da NFS-e",
+          "url": "https://www.nfse.gov.br/EmissorNacional"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Secretaria da Fazenda do Maranhão",
+          "url": "https://portal.sefaz.ma.gov.br/"
+        },
+        {
+          "nome": "Caixa: consulta de regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Tribunal de Justiça do Maranhão",
+          "url": "https://www.tjma.jus.br"
         }
       ]
     },
@@ -5994,7 +6283,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-concordia",
       "api": null,
@@ -6035,7 +6324,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-conselheiro-lafaiete",
       "api": null,
@@ -6234,7 +6523,7 @@
       "uf": "MS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-corumba",
       "api": null,
@@ -6558,7 +6847,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cruz-alta",
       "api": null,
@@ -6615,7 +6904,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 5"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 6"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-cruz-das-almas",
       "api": null,
@@ -6992,7 +7281,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-dom-eliseu",
       "api": null,
@@ -7057,7 +7346,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-embu-guacu",
       "api": null,
@@ -7114,7 +7403,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-escada",
       "api": null,
@@ -7167,7 +7456,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-esmeraldas",
       "api": null,
@@ -7565,7 +7854,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e certidão imobiliária"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-farroupilha",
       "api": null,
@@ -7638,7 +7927,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-fazenda-rio-grande",
       "api": null,
@@ -7706,7 +7995,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-fernandopolis",
       "api": null,
@@ -7899,7 +8188,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND, ISS e nota fiscal e validação de certidão"
+        "CND, certidão imobiliária, ISS e nota fiscal e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-formiga",
       "api": null,
@@ -8345,7 +8634,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-gravata",
       "api": null,
@@ -8410,7 +8699,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, ITBI e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-gravatai",
       "api": null,
@@ -8457,7 +8746,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e certidão imobiliária"
+        "CND, certidão imobiliária, ITBI e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-guaiba",
       "api": null,
@@ -8659,7 +8948,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "Certidão imobiliária e validação de certidão"
+        "Certidão imobiliária, extrato de débitos e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-guaratingueta",
       "api": null,
@@ -8786,7 +9075,7 @@
           "url": "https://cidadao.gurupi.to.gov.br/carta-servico/cadastro-de-atividades-economico-sociais-cades"
         },
         {
-          "nome": "Carta de Serviços: CEC (WebISS)",
+          "nome": "Carta de Serviços: CEC",
           "url": "https://cidadao.gurupi.to.gov.br/carta-servico/cec-cadastro-eletronico-de-contribuinte-webiss"
         },
         {
@@ -9027,7 +9316,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, validação de certidão e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-ibirite",
       "api": null,
@@ -9309,7 +9598,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-igarape-miri",
       "api": null,
@@ -9380,7 +9669,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-ijui",
       "api": null,
@@ -9602,7 +9891,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-indaial",
       "api": null,
@@ -9801,7 +10090,7 @@
       "uf": "AM",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-iranduba",
       "api": null,
@@ -9866,7 +10155,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-irece",
       "api": null,
@@ -9903,7 +10192,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-itabirito",
       "api": null,
@@ -10339,7 +10628,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-itaperuna",
       "api": null,
@@ -10621,6 +10910,103 @@
         {
           "nome": "Sefaz-CE: certidão negativa",
           "url": "https://consultapublica.sefaz.ce.gov.br/certidaonegativa/preparar-consultar"
+        }
+      ]
+    },
+    {
+      "cidade": "Itapira",
+      "uf": "SP",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-itapira",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Itapira",
+          "url": "https://itapira.sp.gov.br/"
+        },
+        {
+          "nome": "Portal de Serviços SIA (certidões e autenticidade)",
+          "url": "http://servico.itapira.sp.gov.br:5661/servicosweb/home.jsf"
+        },
+        {
+          "nome": "Lei Complementar nº 6.298/2023 (Código Tributário)",
+          "url": "https://itapira.sp.gov.br/legislacao/h20231004154051.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 6.333/2023",
+          "url": "https://itapira.sp.gov.br/legislacao/h20231229110700.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 6.576/2025 (ITBI)",
+          "url": "https://itapira.sp.gov.br/legislacao/h20251126101934.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 6.577/2025 (ISSQN)",
+          "url": "https://itapira.sp.gov.br/legislacao/h20251126102115.pdf"
+        },
+        {
+          "nome": "Legislação municipal de Itapira",
+          "url": "https://itapira.sp.gov.br/legislacao-municipal"
+        },
+        {
+          "nome": "Lei nº 6.666/2026 (Refis 2026)",
+          "url": "https://itapira.sp.gov.br/imagens/files/lei%206666-26.pdf"
+        },
+        {
+          "nome": "Prefeitura: Refis 2026",
+          "url": "https://itapira.sp.gov.br/noticia/refis-2026-oferece-descontos-de-ate-99-em-juros-e-multas-de-dividas-com-a-prefeitura/11859"
+        },
+        {
+          "nome": "Modelos de requerimentos e protocolo",
+          "url": "https://itapira.sp.gov.br/pagina/secao-de-protocolo/132"
+        },
+        {
+          "nome": "Modelo de requerimento de certidão negativa",
+          "url": "https://itapira.sp.gov.br/dowloads/20200903095147.doc"
+        },
+        {
+          "nome": "Secretaria de Fazenda",
+          "url": "https://itapira.sp.gov.br/secretarias/fazenda/74"
+        },
+        {
+          "nome": "Valor da Terra Nua",
+          "url": "https://itapira.sp.gov.br/pagina/valor-da-terra-nua/128"
+        },
+        {
+          "nome": "Certificado de Registro Cadastral",
+          "url": "https://itapira.sp.gov.br/pagina/certificado-de-registro-cadastral/129"
+        },
+        {
+          "nome": "Portal da Transparência de Itapira",
+          "url": "http://transparencia.itapira.sp.gov.br:8079/Transparencia/"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Lei nº 14.133/2021",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Fazenda SP: certidões",
+          "url": "https://portal.fazenda.sp.gov.br/servicos/certidoes"
+        },
+        {
+          "nome": "Caixa: regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
         }
       ]
     },
@@ -11022,7 +11408,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-jacobina",
       "api": null,
@@ -11353,7 +11739,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-jau",
       "api": null,
@@ -11507,6 +11893,119 @@
       ]
     },
     {
+      "cidade": "Ji-Paraná",
+      "uf": "RO",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-ji-parana",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Ji-Paraná",
+          "url": "https://ji-parana.ro.gov.br/"
+        },
+        {
+          "nome": "Portal de Serviços (SIA) da Prefeitura de Ji-Paraná",
+          "url": "https://certidoes.ji-parana.ro.gov.br/servicosweb/home.jsf"
+        },
+        {
+          "nome": "Prefeitura de Ji-Paraná: serviços para empresas",
+          "url": "https://ji-parana.ro.gov.br/empresa/"
+        },
+        {
+          "nome": "Carta de Serviços ao Cidadão",
+          "url": "https://ji-parana.ro.gov.br/carta-de-servicos/"
+        },
+        {
+          "nome": "Perguntas Frequentes da Prefeitura",
+          "url": "https://ji-parana.ro.gov.br/faq/"
+        },
+        {
+          "nome": "Secretaria Municipal de Fazenda (Semfaz)",
+          "url": "https://ji-parana.ro.gov.br/secretarias/secretaria-municipal-de-fazenda/"
+        },
+        {
+          "nome": "Lei nº 2.910/2015: Código Tributário Municipal consolidado",
+          "url": "https://transparencia.ji-parana.ro.gov.br/novo/EXECUTIVO/publicacoes/publicacao/2026/10/40618"
+        },
+        {
+          "nome": "Lei nº 3.298/2019 (altera o art. 343 do CTM)",
+          "url": "https://transparencia.ji-parana.ro.gov.br/novo/EXECUTIVO/publicacoes/publicacao/2026/10/16860"
+        },
+        {
+          "nome": "Lei nº 3.813/2026: parcelamento tributário",
+          "url": "https://transparencia.ji-parana.ro.gov.br/novo/EXECUTIVO/publicacoes/publicacao/2026/10/83704"
+        },
+        {
+          "nome": "Lei nº 3.789/2025: REFIS JIPA",
+          "url": "https://transparencia.ji-parana.ro.gov.br/novo/EXECUTIVO/publicacoes/publicacao/2026/10/81515"
+        },
+        {
+          "nome": "Decreto nº 0529/2026: cobrança administrativa da dívida ativa",
+          "url": "https://transparencia.ji-parana.ro.gov.br/novo/EXECUTIVO/publicacoes/publicacao/2026/10/84080"
+        },
+        {
+          "nome": "Decreto nº 0147/2026: compensação tributária",
+          "url": "https://transparencia.ji-parana.ro.gov.br/novo/EXECUTIVO/publicacoes/publicacao/2026/10/82713"
+        },
+        {
+          "nome": "Processo digital: conferência de documentos",
+          "url": "https://eproc.ji-parana.ro.gov.br/servicos"
+        },
+        {
+          "nome": "ISSWEB: nota fiscal de serviços",
+          "url": "https://nfse.ji-parana.ro.gov.br/issweb/home.jsf"
+        },
+        {
+          "nome": "Notícia: prazo do REFIS JIPA",
+          "url": "https://ji-parana.ro.gov.br/noticias/prazo-do-refis-jipa-vence-em-29-dezembro-e-nao-sera-prorrogado/"
+        },
+        {
+          "nome": "Notícia: Simples Nacional e débitos municipais",
+          "url": "https://ji-parana.ro.gov.br/noticias/empresas-que-optarem-pelo-simples-nacional-nao-devem-ter-debitos-com-o-municipio/"
+        },
+        {
+          "nome": "Notícia: alvará de funcionamento 2026",
+          "url": "https://ji-parana.ro.gov.br/noticias/prazo-para-pagamento-do-alvara-de-2026-vence-na-sexta-feira-30/"
+        },
+        {
+          "nome": "Notícia: ponto da Semfaz no Tudo Aqui",
+          "url": "https://ji-parana.ro.gov.br/noticias/semfaz-instala-ponto-de-atendimento-no-tudo-aqui/"
+        },
+        {
+          "nome": "Sefin-RO: certidão negativa estadual",
+          "url": "https://portalcontribuinte.sefin.ro.gov.br/Publico/certidaoNegativa.jsp"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "TJRO: certidão unificada",
+          "url": "https://www.tjro.jus.br/certidao-unificada/"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Lei nº 14.133/2021",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
       "cidade": "João Pessoa",
       "uf": "PB",
       "situacao": "em produção",
@@ -11623,6 +12122,91 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Juazeiro do Norte",
+      "uf": "CE",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-juazeiro-do-norte",
+      "api": null,
+      "atualizadoEm": "2026-11-21",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura Municipal de Juazeiro do Norte",
+          "url": "https://www.juazeirodonorte.ce.gov.br/"
+        },
+        {
+          "nome": "Lei Complementar nº 93/2013 (Novo Código Tributário Municipal), ficha",
+          "url": "https://www.juazeirodonorte.ce.gov.br/leis.php?id=4031"
+        },
+        {
+          "nome": "Lei Complementar nº 93/2013, texto (PDF)",
+          "url": "https://www.juazeirodonorte.ce.gov.br/arquivos/4031/LEI%20COMPLEMENTAR_93_2013_0000001.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 143/2025 (Domicílio Tributário Eletrônico), ficha",
+          "url": "https://www.juazeirodonorte.ce.gov.br/leis.php?id=9029"
+        },
+        {
+          "nome": "Lei Complementar nº 143/2025, texto (PDF)",
+          "url": "https://www.juazeirodonorte.ce.gov.br/arquivos/9029/LEI_COMPLEMENTAR_143_2025_0000001.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 144/2025 (altera o CTM), ficha",
+          "url": "https://www.juazeirodonorte.ce.gov.br/leis.php?id=9262"
+        },
+        {
+          "nome": "Lei Complementar nº 144/2025, texto (PDF)",
+          "url": "https://www.juazeirodonorte.ce.gov.br/arquivos/9262/LEI_COMPLEMENTAR_144_2025_0000001.pdf"
+        },
+        {
+          "nome": "Carta de Serviços da Prefeitura",
+          "url": "https://www.juazeirodonorte.ce.gov.br/cartaservicos.php"
+        },
+        {
+          "nome": "Carta: certidão negativa/positiva de débitos",
+          "url": "https://www.juazeirodonorte.ce.gov.br/cartaservicos.php?id=256"
+        },
+        {
+          "nome": "Carta: certidão negativa/positiva ou com efeito de negativa",
+          "url": "https://www.juazeirodonorte.ce.gov.br/cartaservicos.php?id=232"
+        },
+        {
+          "nome": "Carta: emissão de certidões diversas",
+          "url": "https://www.juazeirodonorte.ce.gov.br/cartaservicos.php?id=215"
+        },
+        {
+          "nome": "Carta: certidão de quitação de ISS construção",
+          "url": "https://www.juazeirodonorte.ce.gov.br/cartaservicos.php?id=233"
+        },
+        {
+          "nome": "Carta: baixa de inscrição municipal",
+          "url": "https://www.juazeirodonorte.ce.gov.br/cartaservicos.php?id=253"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: regularidade do empregador (FGTS)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        },
+        {
+          "nome": "REDESIM",
+          "url": "https://www.gov.br/empresas-e-negocios/pt-br/redesim"
+        }
+      ]
+    },
+    {
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "situacao": "em produção",
@@ -11655,7 +12239,7 @@
       "uf": "SE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, ISS e nota fiscal e mais 2"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-lagarto",
       "api": null,
@@ -11814,7 +12398,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-limoeiro",
       "api": null,
@@ -11970,7 +12554,7 @@
       "uf": "MT",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-lucas-do-rio-verde",
       "api": null,
@@ -12244,7 +12828,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-mairipora",
       "api": null,
@@ -12289,7 +12873,7 @@
       "uf": "AM",
       "situacao": "em produção",
       "documentos": [
-        "CND"
+        "CND e certidão imobiliária"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-manacapuru",
       "api": null,
@@ -12506,7 +13090,7 @@
       "uf": "AM",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-manicore",
       "api": null,
@@ -12729,7 +13313,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-marechal-candido-rondon",
       "api": null,
@@ -12818,7 +13402,7 @@
       "uf": "AL",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-marechal-deodoro",
       "api": null,
@@ -12867,7 +13451,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-mariana",
       "api": null,
@@ -12982,7 +13566,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-marituba",
       "api": null,
@@ -13156,7 +13740,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-medianeira",
       "api": null,
@@ -13213,7 +13797,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-mococa",
       "api": null,
@@ -13482,7 +14066,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-moreno",
       "api": null,
@@ -13644,7 +14228,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e certidão imobiliária"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-muriae",
       "api": null,
@@ -13764,7 +14348,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "Validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-navegantes",
       "api": null,
@@ -13977,7 +14561,7 @@
       "uf": "SE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, ISS e nota fiscal e mais 2"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-nossa-senhora-do-socorro",
       "api": null,
@@ -14333,7 +14917,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-novo-hamburgo",
       "api": null,
@@ -14478,7 +15062,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-ouricuri",
       "api": null,
@@ -14694,7 +15278,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-palmares",
       "api": null,
@@ -14778,7 +15362,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-palmas",
       "api": "https://hathdata.com/api-cnd-palmas",
@@ -14860,7 +15444,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-paragominas",
       "api": null,
@@ -14983,7 +15567,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-paranavai",
       "api": null,
@@ -15044,7 +15628,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-parauapebas",
       "api": null,
@@ -15300,7 +15884,7 @@
       "uf": "PB",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, ISS e nota fiscal e mais 2"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-patos",
       "api": null,
@@ -15381,7 +15965,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-paudalho",
       "api": null,
@@ -15446,7 +16030,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário e validação de certidão"
+        "CND, cadastro mobiliário, extrato de débitos e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-paulinia",
       "api": null,
@@ -15507,7 +16091,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-paulista",
       "api": null,
@@ -15568,7 +16152,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 4"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 5"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-paulo-afonso",
       "api": null,
@@ -15649,7 +16233,7 @@
       "uf": "AL",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-penedo",
       "api": null,
@@ -15740,7 +16324,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-pesqueira",
       "api": null,
@@ -15809,11 +16393,76 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Picos",
+      "uf": "PI",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-picos",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura Municipal de Picos",
+          "url": "https://www2.picos.pi.gov.br/"
+        },
+        {
+          "nome": "Portal de Serviços, SIA (Sistema de Arrecadação)",
+          "url": "https://www2.picos.pi.gov.br/servicosweb/home.jsf"
+        },
+        {
+          "nome": "Lei nº 3.472/2025, Código Tributário do Município (PDF)",
+          "url": "https://www2.picos.pi.gov.br/juridico/wp-content/uploads/2026/01/LEI-3472-2025-CODIGO-TRIBUTARIO-MUNICIPAL-PICOS-2025-OFICIAL-.pdf"
+        },
+        {
+          "nome": "Decreto nº 05/2026, IPTU 2026 (PDF)",
+          "url": "https://www2.picos.pi.gov.br/juridico/wp-content/uploads/2026/05/DECRETO-05-2026-IPTU-2026-.pdf"
+        },
+        {
+          "nome": "Lei nº 3.404/2025, IPTU Premiado (PDF)",
+          "url": "https://www2.picos.pi.gov.br/juridico/wp-content/uploads/2025/12/LEI-3404-2025-IPTU-PREMIADO.pdf"
+        },
+        {
+          "nome": "Atos e Publicações Oficiais do Município",
+          "url": "https://www2.picos.pi.gov.br/juridico/"
+        },
+        {
+          "nome": "Sistema de Protocolo Web",
+          "url": "https://www2.picos.pi.gov.br/sse_protocolo/"
+        },
+        {
+          "nome": "Consulta de Processos",
+          "url": "https://www2.picos.pi.gov.br/sseweb/"
+        },
+        {
+          "nome": "Modelo de requerimento padrão",
+          "url": "https://www2.picos.pi.gov.br/pdf/req_padrao.docx"
+        },
+        {
+          "nome": "NFS-e Nacional, Prefeitura de Picos",
+          "url": "https://www2.picos.pi.gov.br/nfse/"
+        },
+        {
+          "nome": "Câmara Municipal de Picos",
+          "url": "https://picos.pi.leg.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Certidão negativa estadual, PI Digital",
+          "url": "https://pidigital.pi.gov.br/app/catalog/financas-e-pagamentos/emitir-certidao-negativa-debitos"
+        }
+      ]
+    },
+    {
       "cidade": "Pindamonhangaba",
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-pindamonhangaba",
       "api": null,
@@ -15906,7 +16555,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-pinhais",
       "api": null,
@@ -16027,7 +16676,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-piraquara",
       "api": null,
@@ -16217,11 +16866,80 @@
       ]
     },
     {
+      "cidade": "Ponta Porã",
+      "uf": "MS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-ponta-pora",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Portal de Serviços SIA (Prefeitura de Ponta Porã)",
+          "url": "https://sia.pontapora.ms.gov.br/servicosweb/home.jsf"
+        },
+        {
+          "nome": "Carta de Serviços: área tributária (Certidão de Débito Municipal)",
+          "url": "https://pontapora.ms.gov.br/v2/central-de-servicos-e-sistemas-digitais/carta-de-servicos/?PublicoAlvo=&Categoria=5"
+        },
+        {
+          "nome": "Código Tributário Municipal (LC 72/2010), consolidado pela Câmara",
+          "url": "https://www.camarapontapora.ms.gov.br/public/pdf/14eb6aa3017371a3c8393d2e79012cdc-1614092146.pdf"
+        },
+        {
+          "nome": "Prefeitura de Ponta Porã: Legislação",
+          "url": "https://pontapora.ms.gov.br/v2/legislacao/"
+        },
+        {
+          "nome": "Central de Serviços: ISS e Alvará",
+          "url": "https://pontapora.ms.gov.br/v2/central-de-servicos-e-sistemas-digitais/iss-e-alvara/"
+        },
+        {
+          "nome": "Central de Serviços: IPTU",
+          "url": "https://pontapora.ms.gov.br/v2/central-de-servicos-e-sistemas-digitais/iptu/"
+        },
+        {
+          "nome": "CAC: Centro de Atendimento ao Cidadão",
+          "url": "https://pontapora.ms.gov.br/v2/cac-centro-de-atendimento-ao-cidadao-de-ponta-pora/"
+        },
+        {
+          "nome": "Secretaria Municipal de Fazenda e Planejamento Orçamentário",
+          "url": "https://pontapora.ms.gov.br/v2/secretarias/secretaria-municipal-de-fazenda-e-planejamento-orcamentario/"
+        },
+        {
+          "nome": "Cobrança amigável da dívida ativa de 2025 (27/01/2026)",
+          "url": "https://pontapora.ms.gov.br/v2/prefeitura-de-ponta-pora-inicia-cobranca-amigavel-da-divida-ativa-de-2025/"
+        },
+        {
+          "nome": "Regulariza Ponta Porã: fim do prazo (11/11/2026)",
+          "url": "https://pontapora.ms.gov.br/v2/prazo-para-pagar-impostos-atrasados-com-100-de-isencao-de-juros-e-multas-termina-nesta-sexta-feira/"
+        },
+        {
+          "nome": "Lista dos inscritos em dívida ativa",
+          "url": "https://pontapora.ms.gov.br/v2/lista-dos-inscritos-em-divida-ativa/"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Secretaria de Estado de Fazenda de MS",
+          "url": "https://www.sefaz.ms.gov.br/"
+        }
+      ]
+    },
+    {
       "cidade": "Portel",
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "Cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-portel",
       "api": null,
@@ -16440,7 +17158,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-pouso-alegre",
       "api": null,
@@ -16506,7 +17224,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND e certidão imobiliária"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-praia-grande",
       "api": "https://hathdata.com/api-cnd-praia-grande",
@@ -16615,6 +17333,124 @@
       ]
     },
     {
+      "cidade": "Quixadá",
+      "uf": "CE",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-quixada",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Quixadá",
+          "url": "https://quixada.ce.gov.br/"
+        },
+        {
+          "nome": "Carta de Serviços",
+          "url": "https://quixada.ce.gov.br/cartaservicos.php"
+        },
+        {
+          "nome": "Secretaria Municipal de Planejamento e Finanças",
+          "url": "https://quixada.ce.gov.br/secretaria.php?sec=13"
+        },
+        {
+          "nome": "Lei Complementar nº 43/2025 (Código Tributário e de Rendas)",
+          "url": "https://quixada.ce.gov.br/leis.php?id=1183"
+        },
+        {
+          "nome": "LC 43/2025, texto em PDF",
+          "url": "https://quixada.ce.gov.br/arquivos/1183/LEI_COMPLEMENTAR_43_2025_0000001.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 002/2009 (código anterior)",
+          "url": "https://quixada.ce.gov.br/leis.php?id=797"
+        },
+        {
+          "nome": "Código Tributário Nacional (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Lei nº 14.133/2021 (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "SEFAZ-CE: certidão negativa",
+          "url": "https://consultapublica.sefaz.ce.gov.br/certidaonegativa/preparar-consultar"
+        },
+        {
+          "nome": "Caixa: CRF do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        }
+      ]
+    },
+    {
+      "cidade": "Quixeramobim",
+      "uf": "CE",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, cadastro mobiliário e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-quixeramobim",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Quixeramobim",
+          "url": "https://quixeramobim.ce.gov.br/"
+        },
+        {
+          "nome": "Lei Complementar nº 141/2025 (Código Tributário), página de Leis",
+          "url": "https://quixeramobim.ce.gov.br/leis.php?id=2371"
+        },
+        {
+          "nome": "Lei Complementar nº 141/2025, PDF",
+          "url": "https://quixeramobim.ce.gov.br/arquivos/2371/LC__LEI_COMPLEMENTAR_141_2025_0000001.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 146/2026 (PROREFIS 2026)",
+          "url": "https://quixeramobim.ce.gov.br/leis.php?id=2951"
+        },
+        {
+          "nome": "Decreto nº 5.598/2026 (prorrogação do PROREFIS 2026)",
+          "url": "https://quixeramobim.ce.gov.br/arquivos/3104/Decreto_5.598_2026_0000001.pdf"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Lei nº 14.133/2021 (licitações)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: CRF do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "SEFAZ-CE: certidão negativa",
+          "url": "https://consultapublica.sefaz.ce.gov.br/certidaonegativa/preparar-consultar"
+        }
+      ]
+    },
+    {
       "cidade": "Recife",
       "uf": "PE",
       "situacao": "em produção",
@@ -16682,7 +17518,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-registro",
       "api": null,
@@ -16763,7 +17599,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-resende",
       "api": null,
@@ -17253,7 +18089,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-rio-do-sul",
       "api": null,
@@ -17427,7 +18263,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-rolandia",
       "api": null,
@@ -17484,7 +18320,7 @@
       "uf": "RO",
       "situacao": "em produção",
       "documentos": [
-        "CND, ISS e nota fiscal e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-rolim-de-moura",
       "api": null,
@@ -18105,7 +18941,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-santa-izabel-do-para",
       "api": null,
@@ -18348,7 +19184,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-santa-rosa",
       "api": null,
@@ -18532,7 +19368,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 4"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 5"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-santo-amaro",
       "api": null,
@@ -18618,7 +19454,7 @@
       "uf": "BA",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária, cadastro mobiliário e mais 5"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 6"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-santo-antonio-de-jesus",
       "api": null,
@@ -18783,7 +19619,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-bento-do-sul",
       "api": null,
@@ -18994,7 +19830,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-carlos",
       "api": null,
@@ -19107,7 +19943,7 @@
       "uf": "SE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, ISS e nota fiscal e mais 2"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-cristovao",
       "api": null,
@@ -19184,7 +20020,7 @@
       "uf": "PA",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-felix-do-xingu",
       "api": null,
@@ -19259,7 +20095,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "Certidão imobiliária, cadastro mobiliário e validação de certidão"
+        "Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-goncalo",
       "api": null,
@@ -19487,7 +20323,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-lourenco-da-mata",
       "api": null,
@@ -19759,7 +20595,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sao-roque",
       "api": null,
@@ -19824,12 +20660,117 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": null,
       "api": "https://hathdata.com/api-cnd-sarandi",
       "atualizadoEm": null,
       "fontesOficiais": []
+    },
+    {
+      "cidade": "Senador Canedo",
+      "uf": "GO",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-senador-canedo",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Senador Canedo",
+          "url": "https://senadorcanedo.go.gov.br/"
+        },
+        {
+          "nome": "Emitir Certidão do Contribuinte (carta do serviço)",
+          "url": "https://senadorcanedo.go.gov.br/servico/emitir-certidao-do-contribuinte/"
+        },
+        {
+          "nome": "Portal de Serviços (SIA), indicado no site da Prefeitura",
+          "url": "https://servicosweb.senadorcanedo.go.gov.br/servicosweb/home.jsf"
+        },
+        {
+          "nome": "Portal de Serviços: módulo Contribuinte",
+          "url": "https://servicosweb.senadorcanedo.go.gov.br/servicosweb/contribuinte.jsf"
+        },
+        {
+          "nome": "Nota Fiscal de Serviços Eletrônica",
+          "url": "https://servicosweb.senadorcanedo.go.gov.br/issweb/home.jsf"
+        },
+        {
+          "nome": "IPTU, ITU e ITBI",
+          "url": "https://senadorcanedo.go.gov.br/iptu-itu-e-itbi/"
+        },
+        {
+          "nome": "Emitir ITBI (carta do serviço)",
+          "url": "https://senadorcanedo.go.gov.br/servico/emitir-itbi/"
+        },
+        {
+          "nome": "Emitir IPTU (carta do serviço)",
+          "url": "https://senadorcanedo.go.gov.br/servico/emitir-iptu/"
+        },
+        {
+          "nome": "Alvarás, certidões e licenças (carta do serviço)",
+          "url": "https://senadorcanedo.go.gov.br/servico/alvaras-certidoes-e-licencas/"
+        },
+        {
+          "nome": "SEFAZ: competências e atendimento",
+          "url": "https://senadorcanedo.go.gov.br/estrutura/sefaz-secretaria-municipal-de-fazenda-e-financas-publicas/"
+        },
+        {
+          "nome": "SEFAZ: Coordenação de Dívida Ativa",
+          "url": "https://senadorcanedo.go.gov.br/estrutura/sefaz-secretaria-municipal-de-fazenda-e-financas-publicas/superintendencia-da-receita-e-fiscalizacao/coordenacao-de-divida-ativa/"
+        },
+        {
+          "nome": "SEFAZ: Coordenação de Processos Tributários",
+          "url": "https://senadorcanedo.go.gov.br/estrutura/sefaz-secretaria-municipal-de-fazenda-e-financas-publicas/superintendencia-de-planejamento-e-execucao-orcamentaria/coordenacao-de-processos-tributarios/"
+        },
+        {
+          "nome": "SEFAZ: Coordenação do Contencioso Fiscal",
+          "url": "https://senadorcanedo.go.gov.br/estrutura/sefaz-secretaria-municipal-de-fazenda-e-financas-publicas/superintendencia-da-receita-e-fiscalizacao/coordenacao-do-contencioso-fiscal/"
+        },
+        {
+          "nome": "Lei Orgânica do Município (Câmara Municipal, atualizada em 2025)",
+          "url": "https://senadorcanedo.go.leg.br/wp-content/uploads/2025/12/Lei-organica-Senador-Canedo-Atualizada-2025.pdf"
+        },
+        {
+          "nome": "Prefeitura: Refis 2026 (lançamento)",
+          "url": "https://senadorcanedo.go.gov.br/prefeitura-de-senador-canedo-lanca-refis-2026-com-ate-100-de-desconto-em-juros-e-multas/"
+        },
+        {
+          "nome": "Prefeitura: Refis 2026 prorrogado até 5 de outubro",
+          "url": "https://senadorcanedo.go.gov.br/prefeitura-de-senador-canedo-prorroga-prazo-do-refis-2026-ate-5-de-outubro/"
+        },
+        {
+          "nome": "Prefeitura: mutirão com o TJGO até 3 de novembro",
+          "url": "https://senadorcanedo.go.gov.br/prefeitura-e-tjgo-prorrogam-mutirao-de-negociacao-de-dividas-ate-dia-4-em-senador-canedo/"
+        },
+        {
+          "nome": "Prefeitura: NFS-e do Simples no Emissor Nacional",
+          "url": "https://senadorcanedo.go.gov.br/empresas-do-simples-nacional-deverao-tem-nfs-e-no-emissor-nacional-a-partir-de-novembro/"
+        },
+        {
+          "nome": "Prefeitura: atualização do sistema de Escrita Fiscal",
+          "url": "https://senadorcanedo.go.gov.br/sistema-de-escrita-fiscal-de-senador-canedo-sera-atualizado-em-dezembro/"
+        },
+        {
+          "nome": "Edital de Credenciamento nº 006/2025",
+          "url": "https://senadorcanedo.go.gov.br/wp-content/uploads/2025/10/EDITAL_DE_CREDENCIAMENTO_006_2025_BARRACAS-PARA-O-DIA-DE-FINADOS-1.pdf"
+        },
+        {
+          "nome": "Diário Oficial de Senador Canedo",
+          "url": "https://diario.senadorcanedo.go.gov.br/"
+        },
+        {
+          "nome": "Secretaria da Economia de Goiás: emissão de certidão",
+          "url": "https://www.sefaz.go.gov.br/Certidao/Emissao/default.asp"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
     },
     {
       "cidade": "Senhor do Bonfim",
@@ -20189,7 +21130,7 @@
       "uf": "SP",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-sumare",
       "api": null,
@@ -20278,7 +21219,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND, cadastro mobiliário, extrato de débitos e mais 1"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-surubim",
       "api": null,
@@ -20575,6 +21516,63 @@
       ]
     },
     {
+      "cidade": "Tefé",
+      "uf": "AM",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-tefe",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Tefé, Portal de Serviços (SIA)",
+          "url": "https://tefe.am.gov.br/servicos/portal-de-servicos-sia"
+        },
+        {
+          "nome": "Prefeitura de Tefé, catálogo de serviços",
+          "url": "https://tefe.am.gov.br/servicos"
+        },
+        {
+          "nome": "Prefeitura de Tefé, Nota Fiscal (ISSWeb)",
+          "url": "https://tefe.am.gov.br/servicos/nota-fiscal"
+        },
+        {
+          "nome": "Secretaria Municipal da Fazenda de Tefé",
+          "url": "https://tefe.am.gov.br/secretarias/smf"
+        },
+        {
+          "nome": "Lei Complementar nº 193/2022, Código Tributário (Câmara Municipal)",
+          "url": "https://sapl.tefe.am.leg.br/norma/144"
+        },
+        {
+          "nome": "Lei Complementar nº 193/2022, PDF",
+          "url": "https://sapl.tefe.am.leg.br/media/sapl/public/normajuridica/2022/144/lei_193_2022.pdf"
+        },
+        {
+          "nome": "Lei nº 203/2022, altera o Código Tributário",
+          "url": "https://sapl.tefe.am.leg.br/norma/152"
+        },
+        {
+          "nome": "Lei nº 191/2022, Refis municipal",
+          "url": "https://sapl.tefe.am.leg.br/norma/142"
+        },
+        {
+          "nome": "Diário Oficial de Tefé",
+          "url": "https://tefe.am.gov.br/diario-oficial"
+        },
+        {
+          "nome": "Câmara Municipal de Tefé",
+          "url": "https://www.tefe.am.leg.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
       "cidade": "Telêmaco Borba",
       "uf": "PR",
       "situacao": "em produção",
@@ -20659,7 +21657,7 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-teresopolis",
       "api": null,
@@ -20876,7 +21874,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-timoteo",
       "api": null,
@@ -21095,7 +22093,7 @@
       "uf": "MS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-tres-lagoas",
       "api": null,
@@ -21343,7 +22341,7 @@
       "uf": "PR",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-uniao-da-vitoria",
       "api": null,
@@ -21432,7 +22430,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-uruguaiana",
       "api": null,
@@ -21551,7 +22549,7 @@
       "uf": "MG",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-varginha",
       "api": null,
@@ -21656,7 +22654,7 @@
       "uf": "RS",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, cadastro mobiliário e validação de certidão"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-viamao",
       "api": null,
@@ -21810,7 +22808,7 @@
       "uf": "SC",
       "situacao": "em produção",
       "documentos": [
-        "CND, certidão imobiliária e validação de certidão"
+        "CND, certidão imobiliária, ITBI e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-videira",
       "api": null,
@@ -21974,7 +22972,7 @@
       "uf": "PE",
       "situacao": "em produção",
       "documentos": [
-        "CND e validação de certidão"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-vitoria-de-santo-antao",
       "api": null,

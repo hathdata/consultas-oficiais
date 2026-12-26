@@ -2,15 +2,15 @@
   "fonte": "https://hathdata.com",
   "descricao": "Todas as páginas públicas do hathdata.com (sitemap), com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-25",
-  "total": 2747,
+  "geradoEm": "2026-12-26",
+  "total": 2887,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "tipos": {
-    "API de CND por cidade": 1268,
+    "API de CND por cidade": 1401,
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 613,
+    "consulta por órgão": 620,
     "guia de cidade": 579,
     "guia e página de produto": 172,
     "home": 1,
@@ -96,6 +96,24 @@
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Adustina (BA): certidão negativa de débitos",
       "h1": "API de CND de Adustina, BA: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-afranio",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Afrânio (PE): certidão negativa de débitos",
+      "h1": "API de CND de Afrânio: a certidão de débitos por API",
+      "descricao": "Afrânio (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-afua",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Afuá (PA): certidão negativa de débitos",
+      "h1": "API de CND de Afuá: pedido, PDF e situação",
       "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
@@ -251,6 +269,15 @@
       "h1": "API de CND de Almenara: pedido, PDF e situação",
       "descricao": "",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-alta-floresta",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Alta Floresta (MT): válida por 30 dias",
+      "h1": "API de CND de Alta Floresta: pedido, PDF e situação",
+      "descricao": "Alta Floresta (MT): a certidão negativa de débitos sai pela API da Hath, válida por 30 dias, conferível pelo código de autenticidade.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -796,6 +823,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-arcoverde",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Arcoverde (PE): certidão negativa de débitos",
+      "h1": "API de CND de Arcoverde, PE: emitida na fonte",
+      "descricao": "Arcoverde (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-areia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Areia (PB): certidão negativa de débitos",
@@ -931,11 +967,29 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-avai",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Avaí (SP): certidão negativa de débitos",
+      "h1": "API de CND de Avaí, SP: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Avaí (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-babaculandia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Babaçulândia (TO): com código de conferência",
       "h1": "API de CND de Babaçulândia: pedido, PDF e situação",
       "descricao": "Babaçulândia (TO): a certidão negativa de débitos sai pela API da Hath, válida por 30 dias, conferível pelo código verificador.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-bacurituba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bacurituba (MA): certidão negativa de débitos",
+      "h1": "API de CND de Bacurituba: a certidão de débitos por API",
+      "descricao": "Certidão de tributos municipais de Bacurituba (MA) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -946,6 +1000,15 @@
       "h1": "API de CND de Baianópolis, BA: emitida na fonte",
       "descricao": "Emita a certidão de débitos de Baianópolis (BA) por API. Emitida pela Secretaria Municipal de Finanças. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-balbinos",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Balbinos (SP): certidão negativa de débitos",
+      "h1": "API de CND de Balbinos: a certidão negativa de débitos no seu sistema",
+      "descricao": "Balbinos (SP): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -1140,6 +1203,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-barra-do-garcas",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Barra do Garças (MT): válida por 30 dias",
+      "h1": "API de CND de Barra do Garças: a certidão de débitos por API",
+      "descricao": "Certidão de tributos municipais de Barra do Garças (MT) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-barra-do-ouro",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Barra do Ouro (TO): válida por 30 dias",
@@ -1173,6 +1245,15 @@
       "h1": "API de CND de Barracão, PR: emitida na fonte",
       "descricao": "Barracão (PR): a certidão negativa de débitos sai pela API da Hath, conferível pelo código de controle.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-barreiras",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Barreiras (BA): válida por 90 dias",
+      "h1": "API de CND de Barreiras: a certidão negativa de débitos no seu sistema",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -1223,6 +1304,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-bayeux",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bayeux (PB): certidão negativa de débitos",
+      "h1": "API de CND de Bayeux: pedido, PDF e situação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-belem-de-maria",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Belém de Maria (PE): válida por 30 dias",
@@ -1255,6 +1345,15 @@
       "titulo": "API de CND de Benedito Novo (SC): válida por 90 dias",
       "h1": "API de CND de Benedito Novo: Secretaria Municipal de Finanças",
       "descricao": "Benedito Novo (SC): a certidão negativa de débitos sai pela API da Hath, válida por 90 dias.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-bento-goncalves",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bento Gonçalves (RS): válida por 90 dias",
+      "h1": "API de CND de Bento Gonçalves, RS: emitida na fonte",
+      "descricao": "Emita a certidão de débitos de Bento Gonçalves (RS) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -1369,6 +1468,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-boa-vista-rr",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Boa Vista (RR): válida por 90 dias",
+      "h1": "API de CND de Boa Vista (RR): validade de 90 dias",
+      "descricao": "Emita a certidão de débitos de Boa Vista (RR) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-bodo",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Bodó (RN): integração sob demanda",
@@ -1468,6 +1576,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-bom-lugar",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bom Lugar (MA): certidão negativa de débitos",
+      "h1": "API de CND de Bom Lugar: pedido, PDF e situação",
+      "descricao": "Emita a certidão de débitos de Bom Lugar (MA) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-bom-progresso",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Bom Progresso (RS): integração sob demanda",
@@ -1504,12 +1621,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-bonfim-rr",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bonfim (RR): certidão negativa de débitos",
+      "h1": "API de CND de Bonfim-RR: direto na prefeitura",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-boninal",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Boninal (BA): certidão negativa de débitos",
       "h1": "API de CND de Boninal (BA): PDF oficial e situação lida",
       "descricao": "",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-bonito-ms",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Bonito (MS): com código de conferência",
+      "h1": "API de CND de Bonito (MS): pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Bonito (MS) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -1585,6 +1720,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-brasilandia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Brasilândia (MS): certidão negativa de débitos",
+      "h1": "API de CND de Brasilândia, MS: emitida na fonte",
+      "descricao": "Brasilândia (MS): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-brasileia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Brasiléia (AC): com código de conferência",
@@ -1600,6 +1744,15 @@
       "h1": "API de CND de Brasília: uma certidão no lugar de duas",
       "descricao": "API de CND de Brasília: no DF não há prefeitura, e uma certidão da Receita do DF cobre o que em outro lugar seriam a municipal e a estadual. Como fica a chamada, o JSON e a validade de 90 dias.",
       "atualizadoEm": "2026-10-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-brauna",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Braúna (SP): certidão negativa de débitos",
+      "h1": "API de CND de Braúna: direto na prefeitura",
+      "descricao": "Emita a certidão de débitos de Braúna (SP) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -1720,6 +1873,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-buritis-ro",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Buritis (RO): certidão negativa de débitos",
+      "h1": "API de CND de Buritis-RO: direto na prefeitura",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-buritizal",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Buritizal (SP): com código de conferência",
@@ -1762,6 +1924,15 @@
       "h1": "API de CND de Cabreúva (SP): validade de 90 dias",
       "descricao": "Cabreúva (SP): a certidão de débitos sai pela API da Hath, válida por 90 dias.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-cabrobo",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cabrobó (PE): certidão negativa de débitos",
+      "h1": "API de CND de Cabrobó: direto na prefeitura",
+      "descricao": "Cabrobó (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -1882,6 +2053,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-caiabu",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Caiabu (SP): certidão negativa de débitos",
+      "h1": "API de CND de Caiabu: a certidão de débitos por API",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-caiaponia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Caiapônia (GO): com código de conferência",
@@ -1936,6 +2116,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-cajobi",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cajobi (SP): certidão negativa de débitos",
+      "h1": "API de CND de Cajobi: pedido, PDF e situação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-caldas",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Caldas (MG): certidão de débitos",
@@ -1960,6 +2149,15 @@
       "h1": "API de CND de Califórnia: a certidão municipal no seu sistema",
       "descricao": "",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-camanducaia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Camanducaia (MG): certidão negativa de débitos",
+      "h1": "API de CND de Camanducaia, MG: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Camanducaia (MG) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -2276,6 +2474,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-caninde",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Canindé (CE): certidão negativa de débitos",
+      "h1": "API de CND de Canindé: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Canindé (CE) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-caninde-de-sao-francisco",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Canindé de São Francisco (SE)",
@@ -2393,6 +2600,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-cardoso",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cardoso (SP): certidão negativa de débitos",
+      "h1": "API de CND de Cardoso: direto na prefeitura",
+      "descricao": "Cardoso (SP): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-carire",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Cariré (CE): certidão negativa",
@@ -2447,6 +2663,33 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-carpina",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Carpina (PE): certidão negativa de débitos",
+      "h1": "API de CND de Carpina: pedido, PDF e situação",
+      "descricao": "Carpina (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-caruaru",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Caruaru (PE): certidão negativa de débitos",
+      "h1": "API de CND de Caruaru: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Caruaru (PE) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-casa-nova",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Casa Nova (BA): válida por 90 dias",
+      "h1": "API de CND de Casa Nova: a certidão de débitos por API",
+      "descricao": "Emita a certidão de débitos de Casa Nova (BA) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-cascavel",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Cascavel (PR): finalidade e quatro chaves",
@@ -2483,12 +2726,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-castilho",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Castilho (SP): certidão negativa de débitos",
+      "h1": "API de CND de Castilho, SP: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-castro",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Castro (PR): certidão de débitos",
       "h1": "API de CND de Castro: Secretaria Municipal da Fazenda",
       "descricao": "Castro (PR): a certidão de débitos sai pela API da Hath.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-castro-alves",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Castro Alves (BA): com código de conferência",
+      "h1": "API de CND de Castro Alves: pedido, PDF e situação",
+      "descricao": "Emita a certidão de débitos de Castro Alves (BA) por API. Emitida pela Secretaria de Finanças e Planejamento. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -2525,6 +2786,15 @@
       "h1": "API de CND de Caxias (MA): cada pedido, um número novo",
       "descricao": "",
       "atualizadoEm": "2026-12-10",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ceara-mirim",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ceará-Mirim (RN): com código de conferência",
+      "h1": "API de CND de Ceará-Mirim (RN): validade de 30 dias",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -2674,6 +2944,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-clementina",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Clementina (SP): certidão negativa de débitos",
+      "h1": "API de CND de Clementina, SP: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Clementina (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-clevelandia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Clevelândia (PR): certidão de débitos",
@@ -2707,6 +2986,15 @@
       "h1": "API de CND de Cocalinho (MT): validade de 90 dias",
       "descricao": "Certidão de tributos municipais de Cocalinho (MT) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-24",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-coelho-neto",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Coelho Neto (MA): certidão negativa de débitos",
+      "h1": "API de CND de Coelho Neto: pedido, PDF e situação",
+      "descricao": "Emita a certidão de débitos de Coelho Neto (MA) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -2779,6 +3067,15 @@
       "h1": "API de CND de Concórdia: a certidão de débitos por API",
       "descricao": "Emita a certidão de débitos de Concórdia (SC) por API. Emitida pela Secretaria Municipal da Fazenda. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-conde-pb",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Conde (PB): certidão negativa de débitos",
+      "h1": "API de CND de Conde-PB: a certidão negativa de débitos no seu sistema",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -3043,6 +3340,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-cruz",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cruz (CE): certidão negativa de débitos",
+      "h1": "API de CND de Cruz, CE: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-cruz-alta",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cruz Alta (RS): Secretaria da Fazenda",
+      "h1": "API de CND de Cruz Alta (RS): validade de 90 dias",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-cruz-machado",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Cruz Machado (PR): Secretaria de Finanças",
@@ -3057,6 +3372,15 @@
       "titulo": "API de CND de Cruzália (SP): integração sob demanda",
       "h1": "API de CND de Cruzália, SP: a cidade entra com o seu projeto",
       "descricao": "Cruzália (SP): certidão municipal por API, com integração sob demanda. Veja a entrada, a resposta e o que já está ativo na cidade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-cubatao",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cubatão (SP): certidão negativa de débitos",
+      "h1": "API de CND de Cubatão, SP: emitida na fonte",
+      "descricao": "Emita a certidão de débitos de Cubatão (SP) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -3097,6 +3421,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-curimata",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Curimatá (PI): certidão negativa de débitos",
+      "h1": "API de CND de Curimatá: a certidão negativa de débitos no seu sistema",
+      "descricao": "Curimatá (PI): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-curitiba",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Curitiba: débitos e dívida ativa pelo CNPJ",
@@ -3119,6 +3452,15 @@
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Currais Novos (RN): válida por 60 dias",
       "h1": "API de CND de Currais Novos: a certidão municipal no seu sistema",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-cutias",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Cutias (AP): certidão negativa de débitos",
+      "h1": "API de CND de Cutias: pedido, PDF e situação",
       "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
@@ -3273,6 +3615,24 @@
       "titulo": "API de CND de Dona Francisca (RS): válida por 90 dias",
       "h1": "API de CND de Dona Francisca: pedido, PDF e situação",
       "descricao": "Emita a certidão de débitos de Dona Francisca (RS) por API. Emitida pela Secretaria Municipal da Fazenda. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-dormentes",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Dormentes (PE): certidão negativa de débitos",
+      "h1": "API de CND de Dormentes: direto na prefeitura",
+      "descricao": "Certidão de tributos municipais de Dormentes (PE) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-dourado",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Dourado (SP): certidão negativa de débitos",
+      "h1": "API de CND de Dourado: pedido, PDF e situação",
+      "descricao": "Emita a certidão de débitos de Dourado (SP) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -3480,6 +3840,24 @@
       "titulo": "API de CND de Estiva Gerbi (SP): integração sob demanda",
       "h1": "API de CND de Estiva Gerbi: ligada quando você precisa",
       "descricao": "Integração sob demanda da certidão de débitos de Estiva Gerbi (SP): entrada, formato da resposta e consultas da cidade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-euclides-da-cunha",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Euclides da Cunha (BA): válida por 90 dias",
+      "h1": "API de CND de Euclides da Cunha: a certidão de débitos por API",
+      "descricao": "Euclides da Cunha (BA): a certidão negativa da empresa sai pela API da Hath, válida por 90 dias.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-extremoz",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Extremoz (RN): certidão negativa de débitos",
+      "h1": "API de CND de Extremoz: a certidão negativa de débitos no seu sistema",
+      "descricao": "Extremoz (RN): a certidão negativa de débitos sai pela API da Hath.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -3834,6 +4212,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-garanhuns",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Garanhuns (PE): certidão negativa de débitos",
+      "h1": "API de CND de Garanhuns: a certidão de débitos por API",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-garca",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Garça (SP): Departamento de Rendas",
@@ -3911,6 +4298,15 @@
       "titulo": "API de CND de Getúlio Vargas (RS): válida por 60 dias",
       "h1": "API de CND de Getúlio Vargas: pedido, PDF e situação",
       "descricao": "Getúlio Vargas (RS): a certidão negativa de débitos municipais sai pela API da Hath, válida por 60 dias, conferível pelo código de autenticação.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-girau-do-ponciano",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Girau do Ponciano (AL): válida por 60 dias",
+      "h1": "API de CND de Girau do Ponciano (AL): validade de 60 dias",
+      "descricao": "Certidão de tributos municipais de Girau do Ponciano (AL) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -4086,6 +4482,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-gravata",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Gravatá (PE): certidão negativa de débitos",
+      "h1": "API de CND de Gravatá: pedido, PDF e situação",
+      "descricao": "Gravatá (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-gravatai",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Gravataí (RS): Secretaria da Fazenda",
@@ -4119,6 +4524,15 @@
       "h1": "API de CND de Guaçuí: a certidão de débitos por API",
       "descricao": "",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-guaiba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Guaíba (RS): certidão negativa de débitos",
+      "h1": "API de CND de Guaíba: a certidão de débitos por API",
+      "descricao": "Emita a certidão de débitos de Guaíba (RS) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -4167,12 +4581,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-guapiacu",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Guapiaçu (SP): certidão negativa de débitos",
+      "h1": "API de CND de Guapiaçu, SP: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-guapimirim",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Guapimirim (RJ): Secretaria de Fazenda",
       "h1": "API de CND de Guapimirim: a certidão de débitos por API",
       "descricao": "Emita a certidão de débitos de Guapimirim (RJ) por API. Emitida pela Secretaria de Fazenda. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-guara",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Guará (SP): certidão negativa de débitos",
+      "h1": "API de CND de Guará: a certidão negativa de débitos no seu sistema",
+      "descricao": "Certidão de tributos municipais de Guará (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -4358,6 +4790,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-herculandia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Herculândia (SP): certidão negativa de débitos",
+      "h1": "API de CND de Herculândia: a certidão negativa de débitos no seu sistema",
+      "descricao": "Emita a certidão de débitos de Herculândia (SP) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-hidrolandia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Hidrolândia (GO): certidão de débitos",
@@ -4400,6 +4841,15 @@
       "h1": "API de CND de Hortolândia: por pessoa ou por cadastro",
       "descricao": "",
       "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-humaita-am",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Humaitá (AM): certidão negativa de débitos",
+      "h1": "API de CND de Humaitá-AM: direto na prefeitura",
+      "descricao": "Emita a certidão de débitos de Humaitá (AM) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -4655,6 +5105,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-imovel-rural-federal",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND do Imóvel Rural (ITR) pelo CIB",
+      "h1": "API CND do Imóvel Rural pelo CIB (Receita e PGFN): uma por CIB",
+      "descricao": "API da certidão de débitos federais do imóvel rural: informe o CIB, antigo NIRF, e receba o PDF da Receita e da PGFN com a situação, o município e a validade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "Receita Federal / PGFN / CND do Imóvel Rural"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-cnd-imperatriz",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Imperatriz (MA): válida por 30 dias",
@@ -4736,6 +5197,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-inocencia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Inocência (MS): certidão negativa de débitos",
+      "h1": "API de CND de Inocência: direto na prefeitura",
+      "descricao": "Inocência (MS): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-iomere",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Iomerê (SC): com código de conferência",
@@ -4786,6 +5256,15 @@
       "titulo": "API de CND de Ipixuna do Pará (PA): pelo CNPJ",
       "h1": "API de CND de Ipixuna do Pará: a certidão negativa de débitos no seu sistema",
       "descricao": "API da certidão negativa de débitos de Ipixuna do Pará (PA) pelo CNPJ: o PDF oficial e a situação lida no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ipojuca",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ipojuca (PE): certidão negativa de débitos",
+      "h1": "API de CND de Ipojuca: pedido, PDF e situação",
+      "descricao": "Ipojuca (PE): a certidão negativa de débitos sai pela API da Hath.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -4922,6 +5401,15 @@
       "h1": "API de CND de Irauçuba: a certidão negativa de empresa no seu sistema",
       "descricao": "Irauçuba (CE): a certidão negativa de empresa sai pela API da Hath, válida por 90 dias, conferível pelo código de validação.",
       "atualizadoEm": "2026-12-24",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-irupi",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Irupi (ES): válida por 60 dias",
+      "h1": "API de CND de Irupi (ES): validade de 60 dias",
+      "descricao": "Certidão de tributos municipais de Irupi (ES) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -5154,12 +5642,39 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-itaocara",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itaocara (RJ): certidão negativa de débitos",
+      "h1": "API de CND de Itaocara, RJ: emitida na fonte",
+      "descricao": "Itaocara (RJ): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-itapecerica",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itapecerica (MG): certidão negativa de débitos",
+      "h1": "API de CND de Itapecerica, MG: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Itapecerica (MG) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-itapema",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Itapema (SC): certidão de débito pelo CNPJ",
       "h1": "API de CND de Itapema: rastreada pelo CNPJ",
       "descricao": "",
       "atualizadoEm": "2026-10-27",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-itapemirim",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itapemirim (ES): com código de conferência",
+      "h1": "API de CND de Itapemirim, ES: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Itapemirim (ES) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -5235,12 +5750,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-itapora",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itaporã (MS): certidão negativa de débitos",
+      "h1": "API de CND de Itaporã, MS: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Itaporã (MS) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-itapua-do-oeste",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Itapuã do Oeste (RO): válida por 90 dias",
       "h1": "API de CND de Itapuã do Oeste: pedido, PDF e situação",
       "descricao": "Emita a certidão de débitos de Itapuã do Oeste (RO) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-24",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-itapui",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Itapuí (SP): certidão negativa de débitos",
+      "h1": "API de CND de Itapuí, SP: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -5437,6 +5970,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-jacareacanga",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Jacareacanga (PA): certidão de débitos",
+      "h1": "API de CND de Jacareacanga, PA: emitida na fonte",
+      "descricao": "Emita a certidão de débitos de Jacareacanga (PA) por API. Emitida pelo Departamento de Tributos. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-jacarei",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Jacareí (SP): certidão mobiliária",
@@ -5453,6 +5995,15 @@
       "titulo": "API de CND de Jacarezinho (PR): integração sob demanda",
       "h1": "API de CND de Jacarezinho: sob demanda",
       "descricao": "Integração sob demanda da certidão de débitos de Jacarezinho (PR): entrada, formato da resposta e consultas da cidade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-jaci",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Jaci (SP): certidão negativa de débitos",
+      "h1": "API de CND de Jaci: a certidão negativa de débitos no seu sistema",
+      "descricao": "Certidão de tributos municipais de Jaci (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -5558,6 +6109,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-jandira",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Jandira (SP): certidão negativa de débitos",
+      "h1": "API de CND de Jandira: pedido, PDF e situação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-janiopolis",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Janiópolis (PR): Departamento de Tributação",
@@ -5581,6 +6141,15 @@
       "titulo": "API de CND de Japaratuba (SE): válida por 60 dias",
       "h1": "API de CND de Japaratuba: a certidão negativa de débitos de issqn no seu sistema",
       "descricao": "Certidão de tributos municipais de Japaratuba (SE) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-japora",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Japorã (MS): certidão negativa de débitos",
+      "h1": "API de CND de Japorã, MS: emitida na fonte",
+      "descricao": "Certidão de tributos municipais de Japorã (MS) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -5639,6 +6208,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-jatai",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Jataí (GO): certidão negativa de débitos",
+      "h1": "API de CND de Jataí (GO): PDF oficial e situação lida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "Prefeitura / GO / Jataí / Certidão Negativa de Débitos"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-cnd-jau",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Jaú (SP): Secretaria de Estado da Saude",
@@ -5681,6 +6261,15 @@
       "h1": "API de CND de Jesuítas: a certidão de débitos por API",
       "descricao": "Jesuítas (PR): a certidão negativa de debitos sai pela API da Hath, válida por 60 dias.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ji-parana",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ji-Paraná (RO): certidão negativa de débitos",
+      "h1": "API de CND de Ji-Paraná: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Ji-Paraná (RO) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -5769,6 +6358,15 @@
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de José Boiteux (SC): válida por 90 dias",
       "h1": "API de CND de José Boiteux, SC: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-jose-raydan",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de José Raydan (MG): certidão negativa de débitos",
+      "h1": "API de CND de José Raydan: a certidão negativa de débitos no seu sistema",
       "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
@@ -5866,6 +6464,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-labrea",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Lábrea (AM): certidão negativa de débitos",
+      "h1": "API de CND de Lábrea: a certidão negativa de débitos no seu sistema",
+      "descricao": "Emita a certidão de débitos de Lábrea (AM) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-lacerdopolis",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Lacerdópolis (SC): válida por 90 dias",
@@ -5884,6 +6491,15 @@
       "consultas": [
         "Prefeitura / SC / Lages / Certidão Negativa de Débitos"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-lago-verde",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Lago Verde (MA): certidão negativa de débitos",
+      "h1": "API de CND de Lago Verde: direto na prefeitura",
+      "descricao": "Certidão de tributos municipais de Lago Verde (MA) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-cnd-lagoa-bonita-do-sul",
@@ -6077,6 +6693,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-limoeiro",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Limoeiro (PE): certidão negativa de débitos",
+      "h1": "API de CND de Limoeiro: pedido, PDF e situação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-lindoia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Lindóia (SP): certidão negativa de débitos",
+      "h1": "API de CND de Lindóia: pedido, PDF e situação",
+      "descricao": "Emita a certidão de débitos de Lindóia (SP) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-livramento-de-nossa-senhora",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Livramento de Nossa Senhora (BA)",
@@ -6110,6 +6744,24 @@
       "h1": "API de CND de Lontras: pedido, PDF e situação",
       "descricao": "Emita a certidão de débitos de Lontras (SC) por API. Emitida pela Secretaria Municipal de Finanças. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-lucas-do-rio-verde",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Lucas do Rio Verde (MT): válida por 30 dias",
+      "h1": "API de CND de Lucas do Rio Verde: Secretaria de Finanças",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-luiziania",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Luiziânia (SP): certidão negativa de débitos",
+      "h1": "API de CND de Luiziânia (SP): PDF oficial e situação lida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -6155,6 +6807,15 @@
       "h1": "API de CND de Macedônia (SP): validade de 30 dias",
       "descricao": "",
       "atualizadoEm": "2026-12-24",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-maceio",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Maceió (AL): certidão negativa de débitos",
+      "h1": "API de CND de Maceió (AL): validade de 90 dias",
+      "descricao": "Emita a certidão de débitos de Maceió (AL) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -6392,11 +7053,29 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-marapoama",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Marapoama (SP): certidão negativa de débitos",
+      "h1": "API de CND de Marapoama: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Marapoama (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-marau",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Maraú (BA): certidão negativa de débitos",
       "h1": "API de CND de Maraú: a certidão negativa de débitos no seu sistema",
       "descricao": "Maraú (BA): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-marcolandia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Marcolândia (PI): com código de conferência",
+      "h1": "API de CND de Marcolândia: a certidão de débitos por API",
+      "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -6610,6 +7289,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-melgaco",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Melgaço (PA): certidão negativa de débitos",
+      "h1": "API de CND de Melgaço: a certidão de débitos por API",
+      "descricao": "Certidão de tributos municipais de Melgaço (PA) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-mercedes",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Mercedes (PR): válida por 60 dias",
@@ -6669,6 +7357,15 @@
       "titulo": "API de CND de Miracema (RJ): válida por 90 dias",
       "h1": "API de CND de Miracema: pedido, PDF e situação",
       "descricao": "Miracema (RJ): a certidão negativa de débito sai pela API da Hath, válida por 90 dias, conferível pelo código de autenticidade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-mirador-ma",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Mirador (MA): certidão negativa de débitos",
+      "h1": "API de CND de Mirador (MA): pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Mirador (MA) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -6871,6 +7568,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-moreno",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Moreno (PE): certidão negativa de débitos",
+      "h1": "API de CND de Moreno: a certidão de débitos por API",
+      "descricao": "Moreno (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-morrinhos-go",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Morrinhos (GO): integração sob demanda",
@@ -6936,6 +7642,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-mossoro",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Mossoró (RN): certidão negativa de débitos",
+      "h1": "API de CND de Mossoró (RN): PDF oficial e situação lida",
+      "descricao": "Emita a certidão de débitos de Mossoró (RN) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-mostardas",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Mostardas (RS): Secretaria de Finaças",
@@ -6993,8 +7708,8 @@
       "url": "https://hathdata.com/api-cnd-municipal",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND municipal: certidão da prefeitura por CNPJ",
-      "h1": "API de CND municipal: 2130 prefeituras pelo CNPJ",
-      "descricao": "API de CND municipal: 2130 prefeituras em 26 estados, 2107 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
+      "h1": "API de CND municipal: 2446 prefeituras pelo CNPJ",
+      "descricao": "API de CND municipal: 2446 prefeituras em 26 estados, 2423 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
       "atualizadoEm": "2026-10-13",
       "consultas": []
     },
@@ -7049,6 +7764,15 @@
       "titulo": "API de CND de Natividade (TO): com código de conferência",
       "h1": "API de CND de Natividade (TO): pedido, PDF e situação",
       "descricao": "Emita a certidão de débitos de Natividade (TO) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-navegantes",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Navegantes (SC): certidão de débitos",
+      "h1": "API de CND de Navegantes (SC): validade de 60 dias",
+      "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7124,6 +7848,15 @@
       "h1": "API de CND de Niterói: uma certidão para todos os débitos",
       "descricao": "",
       "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-nossa-senhora-do-socorro",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nossa Senhora do Socorro (SE)",
+      "h1": "API de CND de Nossa Senhora do Socorro: a certidão negativa de débitos no seu sistema",
+      "descricao": "Certidão de tributos municipais de Nossa Senhora do Socorro (SE) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -7226,6 +7959,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-nova-lacerda",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nova Lacerda (MT): válida por 30 dias",
+      "h1": "API de CND de Nova Lacerda: a certidão de débitos no seu sistema",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-nova-lima",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Nova Lima (MG): certidão plena",
@@ -7235,11 +7977,29 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-nova-mamore",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nova Mamoré (RO): certidão negativa de débitos",
+      "h1": "API de CND de Nova Mamoré: direto na prefeitura",
+      "descricao": "Nova Mamoré (RO): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-nova-maringa",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Nova Maringá (MT): Secretaria de Fazenda",
       "h1": "API de CND de Nova Maringá, MT: emitida na fonte",
       "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-nova-mutum",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nova Mutum (MT): Secretaria de Fazenda",
+      "h1": "API de CND de Nova Mutum: a certidão negativa de débitos no seu sistema",
+      "descricao": "Nova Mutum (MT): a certidão negativa de débitos sai pela API da Hath, válida por 90 dias, conferível pelo código de autenticidade.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7285,6 +8045,15 @@
       "titulo": "API de CND de Nova Ramada (RS): válida por 30 dias",
       "h1": "API de CND de Nova Ramada: Secretaria da Fazenda",
       "descricao": "Nova Ramada (RS): a certidão negativa de tributos municipais e ambientais sai pela API da Hath, válida por 30 dias, conferível pelo código de autenticidade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-nova-russas",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nova Russas (CE): certidão negativa de débitos",
+      "h1": "API de CND de Nova Russas: a certidão negativa de débitos no seu sistema",
+      "descricao": "Certidão de tributos municipais de Nova Russas (CE) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7352,11 +8121,38 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-novo-hamburgo",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Novo Hamburgo (RS): válida por 60 dias",
+      "h1": "API de CND de Novo Hamburgo: Secretaria Municipal da Fazenda",
+      "descricao": "Novo Hamburgo (RS): a certidão negativa de débito municipal sai pela API da Hath, válida por 60 dias.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-novo-horizonte-sc",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Novo Horizonte (SC): válida por 90 dias",
       "h1": "API de CND de Novo Horizonte (SC): pedido, PDF e situação",
       "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-nuporanga",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Nuporanga (SP): certidão negativa de débitos",
+      "h1": "API de CND de Nuporanga: direto na prefeitura",
+      "descricao": "Nuporanga (SP): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ocaucu",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ocauçu (SP): certidão negativa de débitos",
+      "h1": "API de CND de Ocauçu, SP: emitida na fonte",
+      "descricao": "Ocauçu (SP): a certidão negativa de débitos sai pela API da Hath.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7375,6 +8171,15 @@
       "titulo": "API de CND de Oliveira (MG): válida por 30 dias",
       "h1": "API de CND de Oliveira: Secretaria Municipal da Fazenda",
       "descricao": "Certidão de tributos municipais de Oliveira (MG) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-onda-verde",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Onda Verde (SP): certidão negativa de débitos",
+      "h1": "API de CND de Onda Verde: a certidão negativa de débitos no seu sistema",
+      "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7406,6 +8211,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-oroco",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Orocó (PE): certidão negativa de débitos",
+      "h1": "API de CND de Orocó (PE): PDF oficial e situação lida",
+      "descricao": "Emita a certidão de débitos de Orocó (PE) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-osasco",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Osasco (SP): certidão e cadastro mobiliário (CMC)",
@@ -7422,6 +8236,15 @@
       "titulo": "API de CND de Osório (RS): Secretaria de Finanças",
       "h1": "API de CND de Osório (RS): validade de 90 dias",
       "descricao": "Certidão de tributos municipais de Osório (RS) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ouricuri",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ouricuri (PE): certidão negativa de débitos",
+      "h1": "API de CND de Ouricuri: pedido, PDF e situação",
+      "descricao": "Emita a certidão de débitos de Ouricuri (PE) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7644,6 +8467,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-para-de-minas",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pará de Minas (MG): com código de conferência",
+      "h1": "API de CND de Pará de Minas: pedido, PDF e situação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "Prefeitura / MG / Pará de Minas / Certidão Negativa de Débitos"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-cnd-paracuru",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Paracuru (CE): Secretaria de Finanças",
@@ -7797,6 +8631,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-parnagua",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Parnaguá (PI): certidão negativa de débitos",
+      "h1": "API de CND de Parnaguá: a certidão de débitos por API",
+      "descricao": "Certidão de tributos municipais de Parnaguá (PI) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-parobe",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Parobé (RS): certidão de débitos",
@@ -7838,6 +8681,15 @@
       "titulo": "API de CND de Pau Brasil (BA): certidão negativa da empresa",
       "h1": "API de CND de Pau Brasil: direto na prefeitura",
       "descricao": "Pau Brasil (BA): a certidão negativa da empresa sai pela API da Hath, válida por 90 dias.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-paudalho",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Paudalho (PE): certidão negativa de débitos",
+      "h1": "API de CND de Paudalho: direto na prefeitura",
+      "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -7941,6 +8793,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-pedreiras",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pedreiras (MA): certidão negativa de débitos",
+      "h1": "API de CND de Pedreiras (MA): PDF oficial e situação lida",
+      "descricao": "Pedreiras (MA): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-pedrinhas-paulista",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Pedrinhas Paulista (SP): válida por 30 dias",
@@ -7965,6 +8826,15 @@
       "h1": "API de CND de Pedro Canário: a certidão de débitos por API",
       "descricao": "Emita a certidão de débitos de Pedro Canário (ES) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-pedro-ii",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pedro II (PI): certidão negativa de débitos",
+      "h1": "API de CND de Pedro II (PI): PDF oficial e situação lida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -7995,12 +8865,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-penalva",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Penalva (MA): certidão negativa de débitos",
+      "h1": "API de CND de Penalva (MA): PDF oficial e situação lida",
+      "descricao": "Penalva (MA): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-pendencias",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Pendências (RN): com código de conferência",
       "h1": "API de CND de Pendências: Secretaria Municipal da Fazenda",
       "descricao": "Pendências (RN): a certidão negativa de débitos fiscais sai pela API da Hath, conferível pelo código de validação.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-penedo",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Penedo (AL): válida por 59 dias",
+      "h1": "API de CND de Penedo, AL: emitida na fonte",
+      "descricao": "Penedo (AL): a certidão negativa de débitos tributários sai pela API da Hath, válida por 59 dias, conferível pelo código de autenticação.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -8090,6 +8978,15 @@
       "titulo": "API de CND de Pilar de Goiás (GO): Secretaria da Fazenda",
       "h1": "API de CND de Pilar de Goiás: a certidão negativa de débitos no seu sistema",
       "descricao": "Certidão de tributos municipais de Pilar de Goiás (GO) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-pilar-do-sul",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pilar do Sul (SP): com código de conferência",
+      "h1": "API de CND de Pilar do Sul: Secretaria Gestora da Fazenda Municipal",
+      "descricao": "",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -8199,6 +9096,15 @@
       "h1": "API de CND de Pirajuba: pedido, PDF e situação",
       "descricao": "Emita a certidão de débitos de Pirajuba (MG) por API. Emitida pela Secretaria Municipal da Receita. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-pirajui",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pirajuí (SP): certidão negativa de débitos",
+      "h1": "API de CND de Pirajuí: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Pirajuí (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -8346,6 +9252,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-poco-fundo",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Poço Fundo (MG): certidão negativa de débitos",
+      "h1": "API de CND de Poço Fundo: a certidão de débitos por API",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-pojuca",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Pojuca (BA): certidão negativa de débitos",
@@ -8373,12 +9288,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-pongai",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pongaí (SP): certidão negativa de débitos",
+      "h1": "API de CND de Pongaí (SP): PDF oficial e situação lida",
+      "descricao": "Pongaí (SP): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-ponta-grossa",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Ponta Grossa (PR): 8 finalidades, 60 dias",
       "h1": "API de CND de Ponta Grossa: imóveis e atividades numa certidão só",
       "descricao": "",
       "atualizadoEm": "2026-11-15",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ponta-pora",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ponta Porã (MS): com código de conferência",
+      "h1": "API de CND de Ponta Porã: Centro de Atendimento ao Cidadão",
+      "descricao": "Ponta Porã (MS): a certidão de débitos sai pela API da Hath, válida por 30 dias, conferível pelo código de controle.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -8459,6 +9392,15 @@
       "titulo": "API de CND de Portelândia (GO): com código de conferência",
       "h1": "API de CND de Portelândia: a certidão de débitos no seu sistema",
       "descricao": "Emita a certidão de débitos de Portelândia (GO) por API. Emitida pela Secretaria da Fazenda. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-porto",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Porto (PI): certidão negativa de débitos",
+      "h1": "API de CND de Porto, PI: emitida na fonte",
+      "descricao": "Porto (PI): a certidão negativa de débitos sai pela API da Hath.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -8579,6 +9521,24 @@
       "titulo": "API de CND de Posse (GO): certidão negativa de débitos",
       "h1": "API de CND de Posse (GO): PDF oficial e situação lida",
       "descricao": "Posse (GO): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-potim",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Potim (SP): certidão negativa de débitos",
+      "h1": "API de CND de Potim (SP): PDF oficial e situação lida",
+      "descricao": "Potim (SP): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-pouso-alegre",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Pouso Alegre (MG): com código de conferência",
+      "h1": "API de CND de Pouso Alegre, MG: emitida na fonte",
+      "descricao": "Emita a certidão de débitos de Pouso Alegre (MG) por API. Emitida pela Secretaria Municipal de Finanças. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -8819,6 +9779,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-quixelo",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Quixelô (CE): certidão negativa de débitos",
+      "h1": "API de CND de Quixelô (CE): PDF oficial e situação lida",
+      "descricao": "Quixelô (CE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-ramilandia",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Ramilândia (PR): integração sob demanda",
@@ -9012,6 +9981,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-rifaina",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Rifaina (SP): certidão negativa de débitos",
+      "h1": "API de CND de Rifaina: a certidão de débitos por API",
+      "descricao": "Certidão de tributos municipais de Rifaina (SP) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-rio-bom",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Rio Bom (PR): com código de conferência",
@@ -9113,6 +10091,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-rio-do-sul",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Rio do Sul (SC): válida por 90 dias",
+      "h1": "API de CND de Rio do Sul (SC): validade de 90 dias",
+      "descricao": "Rio do Sul (SC): a certidão de débitos sai pela API da Hath, válida por 90 dias.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-rio-dos-bois",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Rio dos Bois (TO): com código de conferência",
@@ -9158,11 +10145,31 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-rio-verde",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Rio Verde (GO): Secretaria da Fazenda",
+      "h1": "API de CND de Rio Verde: pedido, PDF e situação",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "Prefeitura / GO / Rio Verde / Certidão Negativa de Débitos"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-cnd-rio-verde-de-mato-grosso",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Rio Verde de Mato Grosso (MS)",
       "h1": "API de CND de Rio Verde de Mato Grosso: a certidão de débitos no seu sistema",
       "descricao": "Rio Verde de Mato Grosso (MS): a certidão de débitos sai pela API da Hath, válida por 30 dias, conferível pelo código de controle.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-riolandia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Riolândia (SP): certidão negativa de débitos",
+      "h1": "API de CND de Riolândia: direto na prefeitura",
+      "descricao": "Emita a certidão de débitos de Riolândia (SP) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -9181,6 +10188,15 @@
       "titulo": "API de CND de Rodrigues Alves (AC): Secretaria de Finanças",
       "h1": "API de CND de Rodrigues Alves (AC): PDF oficial e situação lida",
       "descricao": "Emita a certidão de débitos de Rodrigues Alves (AC) por API. Emitida pela Secretaria de Finanças. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-rolim-de-moura",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Rolim de Moura (RO): válida por 60 dias",
+      "h1": "API de CND de Rolim de Moura: a certidão negativa de débitos no seu sistema",
+      "descricao": "Certidão de tributos municipais de Rolim de Moura (RO) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -9347,6 +10363,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-santa-cruz-do-capibaribe",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Santa Cruz do Capibaribe (PE)",
+      "h1": "API de CND de Santa Cruz do Capibaribe: pedido, PDF e situação",
+      "descricao": "Santa Cruz do Capibaribe (PE): a certidão negativa de débitos sai pela API da Hath.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-santa-cruz-pe",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Santa Cruz (PE): válida por 90 dias",
@@ -9451,6 +10476,15 @@
       "titulo": "API de CND de Santa Rita do Passa Quatro (SP)",
       "h1": "API de CND de Santa Rita do Passa Quatro: a certidão negativa de débitos no seu sistema",
       "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-santa-rosa",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Santa Rosa (RS): certidão negativa de débitos",
+      "h1": "API de CND de Santa Rosa, RS: emitida na fonte",
+      "descricao": "Emita a certidão de débitos de Santa Rosa (RS) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -9612,6 +10646,24 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-santo-antonio-do-descoberto",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Santo Antônio do Descoberto (GO)",
+      "h1": "API de CND de Santo Antônio do Descoberto (GO): validade de 30 dias",
+      "descricao": "Certidão de tributos municipais de Santo Antônio do Descoberto (GO) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-santo-antonio-do-jacinto",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Santo Antônio do Jacinto (MG)",
+      "h1": "API de CND de Santo Antônio do Jacinto: a certidão de débitos no seu sistema",
+      "descricao": "Santo Antônio do Jacinto (MG): a certidão de débitos sai pela API da Hath, válida por 60 dias, conferível pela chave impressa.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-santo-antonio-do-leverger",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Santo Antônio do Leverger (MT)",
@@ -9715,6 +10767,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-cnd-sao-domingos-do-araguaia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de São Domingos do Araguaia (PA)",
+      "h1": "API de CND de São Domingos do Araguaia: direto na prefeitura",
+      "descricao": "Certidão de tributos municipais de São Domingos do Araguaia (PA) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-sao-domingos-go",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de São Domingos (GO): válida por 30 dias",
@@ -9757,6 +10818,15 @@
       "h1": "API de CND de São Francisco do Sul: tributos e dívida ativa",
       "descricao": "API da Certidão Negativa de Débitos de São Francisco do Sul (SC) pelo CNPJ: tributos municipais, inscritos ou não em dívida ativa, 60 dias e número para autenticar.",
       "atualizadoEm": "2026-11-06",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-sao-goncalo-do-amarante-rn",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de São Gonçalo do Amarante (RN)",
+      "h1": "API de CND de São Gonçalo do Amarante, RN: emitida na fonte",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -10075,11 +11145,29 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-sao-pedro-dos-ferros",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de São Pedro dos Ferros (MG): válida por 90 dias",
+      "h1": "API de CND de São Pedro dos Ferros: pedido, PDF e situação",
+      "descricao": "São Pedro dos Ferros (MG): a certidão de débitos sai pela API da Hath, válida por 90 dias, conferível pela chave impressa.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-sao-raimundo-das-mangabeiras",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de São Raimundo das Mangabeiras (MA)",
       "h1": "API de CND de São Raimundo das Mangabeiras: a certidão municipal no seu sistema",
       "descricao": "Certidão de tributos municipais de São Raimundo das Mangabeiras (MA) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-sao-roque",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de São Roque (SP): certidão negativa de débitos",
+      "h1": "API de CND de São Roque (SP): PDF oficial e situação lida",
+      "descricao": "Emita a certidão de débitos de São Roque (SP) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -10210,6 +11298,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-selviria",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Selvíria (MS): certidão negativa de débitos",
+      "h1": "API de CND de Selvíria: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Selvíria (MS) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-senador-georgino-avelino",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Senador Georgino Avelino (RN)",
@@ -10269,6 +11366,15 @@
       "titulo": "API de CND de Serra Redonda (PB): válida por 60 dias",
       "h1": "API de CND de Serra Redonda: a certidão de débitos no seu sistema",
       "descricao": "Serra Redonda (PB): a certidão de débitos sai pela API da Hath, válida por 60 dias, conferível pelo código de autenticação.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-serra-talhada",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Serra Talhada (PE): com código de conferência",
+      "h1": "API de CND de Serra Talhada: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Serra Talhada (PE) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -10350,6 +11456,15 @@
       "titulo": "API de CND de Severiano de Almeida (RS): válida por 180 dias",
       "h1": "API de CND de Severiano de Almeida, RS: emitida na fonte",
       "descricao": "Severiano de Almeida (RS): a certidão negativa de débitos sai pela API da Hath, válida por 180 dias, conferível pelo código de autenticidade.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-sidrolandia",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Sidrolândia (MS): certidão negativa de débitos",
+      "h1": "API de CND de Sidrolândia: direto na prefeitura",
+      "descricao": "Emita a certidão de débitos de Sidrolândia (MS) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -10468,6 +11583,15 @@
       "h1": "API de CND de Sumaré: a certidão de débitos no seu sistema",
       "descricao": "Emita a certidão de débitos de Sumaré (SP) por API. Emitida pela Secretaria Municipal de Finanças e Orçamento. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-surubim",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Surubim (PE): certidão negativa de débitos",
+      "h1": "API de CND de Surubim: direto na prefeitura",
+      "descricao": "Certidão de tributos municipais de Surubim (PE) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -10615,12 +11739,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-tarabai",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Tarabai (SP): certidão negativa de débitos",
+      "h1": "API de CND de Tarabai: direto na prefeitura",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-taubate",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Taubaté (SP): certidão do devedor",
       "h1": "",
       "descricao": "",
       "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-tefe",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Tefé (AM): certidão negativa de débitos",
+      "h1": "API de CND de Tefé: pedido, PDF e situação",
+      "descricao": "Certidão de tributos municipais de Tefé (AM) pelo CNPJ, direto na fonte. A resposta traz o PDF e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -10782,6 +11924,15 @@
       "titulo": "API de CND de Toritama (PE): válida por 60 dias",
       "h1": "API de CND de Toritama: pedido, PDF e situação",
       "descricao": "Certidão de tributos municipais de Toritama (PE) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-torixoreu",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Torixoréu (MT): certidão negativa de débitos",
+      "h1": "API de CND de Torixoréu: pedido, PDF e situação",
+      "descricao": "Torixoréu (MT): a certidão negativa de débitos sai pela API da Hath, válida por 30 dias, conferível pelo código de controle.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -10972,6 +12123,15 @@
       "h1": "API de CND de Uauá: pedido, PDF e situação",
       "descricao": "Emita a certidão de débitos de Uauá (BA) por API. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-ubaitaba",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Ubaitaba (BA): válida por 60 dias",
+      "h1": "API de CND de Ubaitaba: a certidão de débitos por API",
+      "descricao": "Certidão de tributos municipais de Ubaitaba (BA) pelo CNPJ, direto na fonte. A resposta traz o PDF, a validade e se a certidão saiu negativa ou positiva.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -11193,6 +12353,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-varginha",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Varginha (MG): certidão negativa de débitos",
+      "h1": "API de CND de Varginha (MG): PDF oficial e situação lida",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-varjao",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Varjão (GO): com código de conferência",
@@ -11301,6 +12470,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-cnd-viamao",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Viamão (RS): certidão negativa de débitos",
+      "h1": "API de CND de Viamão: a certidão de débitos por API",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-cnd-viana-es",
       "tipo": "API de CND por cidade",
       "titulo": "API de CND de Viana (ES): válida por 30 dias",
@@ -11378,6 +12556,24 @@
       "titulo": "API de CND de Vila Rica (MT): certidão de débitos",
       "h1": "API de CND de Vila Rica: Secretaria de Finanças",
       "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-vila-valerio",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Vila Valério (ES): válida por 60 dias",
+      "h1": "API de CND de Vila Valério (ES): validade de 60 dias",
+      "descricao": "Vila Valério (ES): a certidão negativa de débitos sai pela API da Hath, válida por 60 dias, conferível pela chave impressa.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-vila-velha",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Vila Velha (ES): certidão negativa",
+      "h1": "API de CND de Vila Velha: a certidão de débitos por API",
+      "descricao": "Emita a certidão de débitos de Vila Velha (ES) por API. Emitida pela Secretaria Municipal de Finanças. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
     },
@@ -11487,6 +12683,15 @@
       "h1": "API de CND de Xavantina (SC): PDF oficial e situação lida",
       "descricao": "Emita a certidão de débitos de Xavantina (SC) por API. Emitida pela Secretaria de Finanças. PDF da prefeitura, situação e validade no JSON.",
       "atualizadoEm": "2026-12-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-cnd-xexeu",
+      "tipo": "API de CND por cidade",
+      "titulo": "API de CND de Xexéu (PE): certidão negativa de débitos",
+      "h1": "API de CND de Xexéu: direto na prefeitura",
+      "descricao": "Emita a certidão de débitos de Xexéu (PE) por API. PDF da prefeitura, situação e validade no JSON.",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -11735,9 +12940,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 19929+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 19999+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "19929+ consultas oficiais coletadas por automação em órgãos públicos, 19779+ com documento em PDF emitido na própria fonte e 167.798+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "19999+ consultas oficiais coletadas por automação em órgãos públicos, 19849+ com documento em PDF emitido na própria fonte e 168.222+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -11751,10 +12956,8 @@
       "consultas": [
         "TJAC / Certidão Cível",
         "TJCE / Certidão Cível",
-        "TJDFT / Certidão Cível",
         "TJRJ / Certidão Cível",
-        "TJRO / Certidão Cível",
-        "TJRR / Certidão Cível"
+        "TJRO / Certidão Cível"
       ]
     },
     {
@@ -11776,10 +12979,8 @@
       "consultas": [
         "TJAC / Certidão Criminal",
         "TJCE / Certidão Criminal",
-        "TJDFT / Certidão Criminal",
         "TJRJ / Certidão Criminal",
-        "TJRO / Certidão Criminal",
-        "TJRR / Certidão Criminal"
+        "TJRO / Certidão Criminal"
       ]
     },
     {
@@ -11810,10 +13011,8 @@
       "consultas": [
         "TJAC / Certidão de Falência e Recuperação",
         "TJCE / Certidão de Falência e Recuperação",
-        "TJDFT / Certidão de Falência e Recuperação",
         "TJRJ / Certidão de Falência e Recuperação",
-        "TJRO / Certidão de Falência e Recuperação",
-        "TJRR / Certidão de Falência e Recuperação"
+        "TJRO / Certidão de Falência e Recuperação"
       ]
     },
     {
@@ -11835,7 +13034,6 @@
       "consultas": [
         "SEFAZ / AM / Certidão Negativa de Débitos",
         "SEFAZ / PE / Certidão Negativa de Débitos",
-        "SEFAZ / SE / Certidão Negativa de Débitos",
         "SEFAZ / Todas as UFs / Certidão Negativa de Débitos Estaduais (ICMS)"
       ]
     },
@@ -11872,7 +13070,6 @@
         "TRT19 / Certidão Trabalhista",
         "TRT20 / Certidão Trabalhista",
         "TRT22 / Certidão Trabalhista",
-        "TRT23 / Certidão Trabalhista",
         "TRT24 / Certidão Trabalhista"
       ]
     },
@@ -15956,6 +17153,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-receita-comprovantes-de-pagamento",
+      "tipo": "consulta por órgão",
+      "titulo": "API de Comprovantes de DARF e DAS na Receita",
+      "h1": "API Comprovantes de Pagamento da Receita Federal: a arrecadação do período",
+      "descricao": "API dos comprovantes de arrecadação da Receita Federal: DARF, DAS, DAE e DJE por período, com PDF, código de receita, principal, multa e juros.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-receita-contatos-compartilhados",
       "tipo": "consulta por órgão",
       "titulo": "Empresas no mesmo endereço, telefone ou e-mail: API",
@@ -16049,6 +17255,15 @@
       "consultas": [
         "Receita Federal / Situação cadastral do CNPJ (base pública)"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-receita-situacao-fiscal",
+      "tipo": "consulta por órgão",
+      "titulo": "API Situação Fiscal da Receita (relatório em PDF)",
+      "h1": "API Situação Fiscal da Receita Federal e da PGFN: o que trava a CND federal",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-receita-vinculos-societarios",
@@ -17419,6 +18634,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-se-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "API de CND Estadual de Sergipe (Sefaz-SE)",
+      "h1": "API Certidão Negativa da Sefaz-SE (Sergipe): a CND estadual da Sefaz-SE",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "SEFAZ / SE / Certidão Negativa de Débitos"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-se-inscricao-estadual",
       "tipo": "consulta por órgão",
       "titulo": "Inscrição estadual SE: a IE de Sergipe pelo CCC",
@@ -17601,6 +18827,15 @@
       "h1": "Validar certidão da Serra (ES): o controle se confere no PDF",
       "descricao": "API da Consulta de Certidão da Serra (ES): pela chave ou pela identificação e controle, a reimpressão do PDF sem gastar número e a conferência do controle no documento.",
       "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sicaf",
+      "tipo": "consulta por órgão",
+      "titulo": "API SICAF: CRC e restrição para contratar",
+      "h1": "API SICAF: certificado e restrição para contratar: cadastro e restrição do fornecedor",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
       "consultas": []
     },
     {
@@ -17957,6 +19192,19 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-tjes-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "API Certidão Negativa do TJES: nove opções",
+      "h1": "API Certidão Negativa do TJES (Espírito Santo): nove opções, 30 dias",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "TJES / Certidão Cível",
+        "TJES / Certidão Criminal",
+        "TJES / Certidão de Falência e Recuperação"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-tjes-processos",
       "tipo": "consulta por órgão",
       "titulo": "API Processos do TJES (Projudi) pelo CNPJ",
@@ -17964,10 +19212,7 @@
       "descricao": "",
       "atualizadoEm": "2026-10-27",
       "consultas": [
-        "TJES / Certidão Cível",
-        "TJES / Certidão Criminal",
-        "TJES / Processos Judiciais",
-        "TJES / Certidão de Falência e Recuperação"
+        "TJES / Processos Judiciais"
       ]
     },
     {
@@ -18148,6 +19393,18 @@
         "TJPI / Certidão de Falência e Recuperação (1º e 2º graus)",
         "TJPI / Certidão de Falência e Recuperação (1º grau)",
         "TJPI / Certidão de Falência e Recuperação (2º grau)"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-tjrr-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "API Certidão do TJRR: criminal, militar e falência",
+      "h1": "API Certidão do TJRR (Roraima): criminal, militar e falência",
+      "descricao": "",
+      "atualizadoEm": "2026-12-25",
+      "consultas": [
+        "TJRR / Certidão Criminal",
+        "TJRR / Certidão de Falência e Recuperação"
       ]
     },
     {
@@ -18477,6 +19734,15 @@
         "TRT2 / Certidão Trabalhista de Processos Físicos",
         "TRT2 / Certidão Trabalhista Eletrônica"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-trt23-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "API Certidão Trabalhista do TRT23 (MT)",
+      "h1": "API Certidão Trabalhista do TRT23 (Mato Grosso): a certidão do TRT23",
+      "descricao": "API da certidão de ações trabalhistas do TRT23, de Mato Grosso, com verificação de autenticidade, certidão de precatórios e consulta de processos arquivados.",
+      "atualizadoEm": "2026-12-25",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-trt3-certidao",
@@ -20130,9 +21396,7 @@
       "h1": "CND de Cuiabá: emissão e validação no Portal da Fazenda",
       "descricao": "A CND de Cuiabá sai no Portal da Fazenda e pode ser validada no mesmo lugar. A validade é fixada por decreto e vem na certidão. No imóvel, sem CND o cartório não registra.",
       "atualizadoEm": "2026-11-10",
-      "consultas": [
-        "Prefeitura / MT / Cuiabá / Certidão Negativa de Débitos"
-      ]
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/certidao-negativa-municipal-curitiba",
@@ -25463,7 +26727,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 19.929+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 19.999+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -25535,7 +26799,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 19.929+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 19.999+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },

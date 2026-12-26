@@ -2,8 +2,8 @@
   "fonte": "https://hathdata.com",
   "descricao": "Consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-25",
-  "total": 806,
+  "geradoEm": "2026-12-26",
+  "total": 803,
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
   "consultas": [
     {
@@ -1335,7 +1335,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-jatai"
     },
     {
       "nome": "Prefeitura / GO / Morrinhos / Certidão Negativa de Débitos",
@@ -1361,7 +1361,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-rio-verde"
     },
     {
       "nome": "Prefeitura / GO / Uruaçu / Certidão Negativa de Débitos",
@@ -1612,7 +1612,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-para-de-minas"
     },
     {
       "nome": "Prefeitura / MG / Ribeirão das Neves / Certidão Negativa de Débitos",
@@ -1678,7 +1678,7 @@
         "Número nota"
       ],
       "situacao": "em produção",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-campo-grande-ms"
     },
     {
       "nome": "Prefeitura / MS / Chapadão do Sul / Certidão Negativa de Débitos",
@@ -1730,7 +1730,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-cuiaba"
+      "pagina": "https://hathdata.com/api-cnd-cuiaba"
     },
     {
       "nome": "Prefeitura / MT / Rondonópolis / Certidão Negativa de Débitos",
@@ -4403,15 +4403,15 @@
       "pagina": "https://hathdata.com/api-simples-nacional"
     },
     {
-      "nome": "Receita Federal / Situação Fiscal",
+      "nome": "Receita Federal / PGFN / CND do Imóvel Rural",
       "orgao": "Receita Federal",
       "esfera": "federal",
       "ufs": [],
       "entrada": [
-        "Perfil procurador CNPJ"
+        "CIB"
       ],
-      "situacao": "sob demanda",
-      "pagina": null
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-imovel-rural-federal"
     },
     {
       "nome": "SEFAZ / AC / Certidão Negativa de Débitos",
@@ -5245,7 +5245,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-negativa-de-debitos-estaduais"
+      "pagina": "https://hathdata.com/api-sefaz-se-certidao"
     },
     {
       "nome": "SEFAZ / SP / Cadin",
@@ -5687,19 +5687,6 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-stf-certidao-objeto-e-pe"
-    },
-    {
-      "nome": "TJDF / Nada Consta",
-      "orgao": "Tribunais de Justiça",
-      "esfera": "judiciario",
-      "ufs": [
-        "DF"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
     },
     {
       "nome": "TJGO / Nada Consta",
@@ -7987,7 +7974,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-civel"
+      "pagina": "https://hathdata.com/api-tjdft-certidao"
     },
     {
       "nome": "TJES / Certidão Cível",
@@ -8000,7 +7987,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjes-processos"
+      "pagina": "https://hathdata.com/api-tjes-certidao"
     },
     {
       "nome": "TJGO / Certidão Cível",
@@ -8112,19 +8099,6 @@
       "esfera": "judiciario",
       "ufs": [
         "RO"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-civel"
-    },
-    {
-      "nome": "TJRR / Certidão Cível",
-      "orgao": "Tribunais de Justiça",
-      "esfera": "judiciario",
-      "ufs": [
-        "RR"
       ],
       "entrada": [
         "CNPJ"
@@ -8700,7 +8674,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-criminal"
+      "pagina": "https://hathdata.com/api-tjdft-certidao"
     },
     {
       "nome": "TJES / Certidão Criminal",
@@ -8713,7 +8687,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjes-processos"
+      "pagina": "https://hathdata.com/api-tjes-certidao"
     },
     {
       "nome": "TJGO / Certidão Criminal",
@@ -8856,7 +8830,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-criminal"
+      "pagina": "https://hathdata.com/api-tjrr-certidao"
     },
     {
       "nome": "TJRS / Certidão Criminal",
@@ -9949,19 +9923,6 @@
       "pagina": "https://hathdata.com/consultas/certidao-trabalhista"
     },
     {
-      "nome": "TRT23 / Certidão Trabalhista",
-      "orgao": "Justiça do Trabalho",
-      "esfera": "judiciario",
-      "ufs": [
-        "MT"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-trabalhista"
-    },
-    {
       "nome": "TRT24 / Certidão Trabalhista",
       "orgao": "Justiça do Trabalho",
       "esfera": "judiciario",
@@ -10191,7 +10152,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-de-falencia-e-recuperacao"
+      "pagina": "https://hathdata.com/api-tjdft-certidao"
     },
     {
       "nome": "TJES / Certidão de Falência e Recuperação",
@@ -10204,7 +10165,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/api-tjes-processos"
+      "pagina": "https://hathdata.com/api-tjes-certidao"
     },
     {
       "nome": "TJGO / Certidão de Falência e Recuperação",
@@ -10347,7 +10308,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/consultas/certidao-de-falencia-e-recuperacao"
+      "pagina": "https://hathdata.com/api-tjrr-certidao"
     },
     {
       "nome": "TJSC / Certidão de Falência e Recuperação",
