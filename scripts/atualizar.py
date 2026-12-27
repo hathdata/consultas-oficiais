@@ -16,6 +16,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / 'dados'
 SITE = 'https://hathdata.com'
+API = 'https://api.hathdata.com/api/v1/public/platform-stats'
 REPO = 'https://github.com/hathdata/consultas-oficiais'
 PAGES = 'https://hathdata.github.io/consultas-oficiais/'
 ARQUIVOS = ['consultas.json', 'prefeituras.json', 'fontes-oficiais.json', 'paginas.json']
@@ -62,6 +63,27 @@ def baixar():
         (DADOS / arq).write_text(json.dumps(dado, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
+def baixar_uso():
+    """Totais da plataforma direto da API pública, todo dia. Falhou ou veio estranho: fica a última leitura gravada."""
+    arq = DADOS / 'plataforma.json'
+    antes = json.loads(arq.read_text(encoding='utf-8')) if arq.exists() else {}
+    try:
+        req = urllib.request.Request(API, headers={'User-Agent': 'consultas-oficiais-sync'})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            dado = json.loads(r.read().decode('utf-8'))
+        s = {i['key']: i['value'] for i in dado['items']}
+        novo = {'respondidas': s['queries'], 'documentos': s['documents'], 'consultas': s['datasets'], 'lidoEm': dado['generatedAt'][:10]}
+        for k in ('respondidas', 'documentos', 'consultas'):
+            if not isinstance(novo[k], int) or novo[k] <= 0 or novo[k] < antes.get(k, 0) * 0.9:
+                raise ValueError(f'{k} = {novo[k]} (antes {antes.get(k)})')
+    except Exception as erro:  # noqa: BLE001
+        if not antes:
+            raise
+        print(f'plataforma: fica a leitura de {antes["lidoEm"]} ({erro})')
+        return
+    arq.write_text(json.dumps(novo, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
 def ler(arq):
     return json.loads((DADOS / arq).read_text(encoding='utf-8'))
 
@@ -71,9 +93,14 @@ def br(n):
 
 
 def totais(c):
-    """Os totais da plataforma vêm do site, junto dos dados. Nunca digitar número aqui."""
+    """Consultas vêm da API (dados/plataforma.json); prefeituras e estados, do site. Nunca digitar número aqui."""
     t = c['plataforma']
-    return br(t['consultas']) + '+', br(t['prefeituras']), br(t['estados'])
+    return br(ler('plataforma.json')['consultas']) + '+', br(t['prefeituras']), br(t['estados'])
+
+
+def uso_texto():
+    u = ler('plataforma.json')
+    return f'Até {dbr(u["lidoEm"])}, a plataforma respondeu {br(u["respondidas"])} consultas e emitiu {br(u["documentos"])} documentos.'
 
 
 def readme(c, p, f, pg):
@@ -95,6 +122,8 @@ A plataforma da [Hath Data]({SITE}) hoje:
 | Consultas | Prefeituras | Estados |
 | --- | --- | --- |
 | **{tc}** | **{tp}** | **{te}** |
+
+{uso_texto()}
 
 **Este repositório é uma seleção aberta do catálogo, não a cobertura inteira.** Ele reúne parte das consultas feitas em
 órgãos oficiais pelo documento da empresa: certidões, situação cadastral, processos e listas oficiais. As cidades com
@@ -247,6 +276,7 @@ footer{{margin-top:40px;color:var(--cinza);font-size:14px}}
 <nav style="display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0 20px"><a href="./">Prefeituras</a><a href="consultas.html">Seleção de consultas ({br(c['total'])})</a><a href="paginas.html">Páginas do site</a><a href="{REPO}">GitHub</a></nav>
 <p class="lead">{e(c['slogan'])}</p>
 <div class="ns"><div class="n"><b>{tc}</b><span>Consultas na plataforma</span></div><div class="n"><b>{tp}</b><span>Prefeituras na plataforma</span></div><div class="n"><b>{te}</b><span>Estados</span></div></div>
+<p class="lead">{e(uso_texto())}</p>
 <p class="lead"><b>Esta página é uma seleção aberta do catálogo, não a cobertura inteira</b>: {br(c['total'])} consultas pelo documento da
 empresa, {br(p['total'])} prefeituras e {br(f['total'])} páginas oficiais citadas. O catálogo está em <a href="{SITE}/consultas{UTM}">hathdata.com/consultas</a>. Atualizado em {dbr(c['geradoEm'])}.
 Fonte: <a href="{SITE}/{UTM}">hathdata.com</a>. Código e histórico: <a href="{REPO}">GitHub</a>.</p>
@@ -371,6 +401,7 @@ def catalogo_md(c):
 def main():
     if '--local' not in sys.argv:
         baixar()
+        baixar_uso()
     c, p, f, pg = ler('consultas.json'), ler('prefeituras.json'), ler('fontes-oficiais.json'), ler('paginas.json')
     (RAIZ / 'README.md').write_text(readme(c, p, f, pg), encoding='utf-8')
     (RAIZ / 'CATALOGO.md').write_text(catalogo_md(c), encoding='utf-8')
