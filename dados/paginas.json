@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção das páginas públicas do hathdata.com, com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-27",
-  "total": 2940,
+  "geradoEm": "2026-12-28",
+  "total": 2958,
   "selecao": true,
   "plataforma": {
-    "consultas": 19999,
+    "consultas": 20012,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
@@ -17,9 +17,10 @@
     "artigo": 25,
     "catálogo de consultas": 20,
     "CND estadual": 27,
-    "consulta por órgão": 632,
+    "consulta por órgão": 647,
+    "consulta: comarca do TJMG": 1,
     "guia de cidade": 579,
-    "guia e página de produto": 172,
+    "guia e página de produto": 174,
     "home": 1,
     "integração Omie": 7,
     "integração RD Station CRM": 22,
@@ -7997,7 +7998,7 @@
       "tipo": "API de CND por cidade",
       "titulo": "API de CND municipal: certidão da prefeitura por CNPJ",
       "h1": "API de CND municipal: 2446 prefeituras pelo CNPJ",
-      "descricao": "API de CND municipal: 2446 prefeituras em 26 estados, 2423 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
+      "descricao": "API de CND municipal: 2446 prefeituras em 26 estados, 2309 já em produção, com a certidão mobiliária, a do imóvel e o PDF oficial. Veja, cidade por cidade, o que sai e a página da API.",
       "atualizadoEm": "2026-10-13",
       "consultas": []
     },
@@ -13318,9 +13319,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 19999+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 20012+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "19999+ consultas oficiais coletadas por automação em órgãos públicos, 19849+ com documento em PDF emitido na própria fonte e 168.223+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "20012+ consultas oficiais coletadas por automação em órgãos públicos, 19862+ com documento em PDF emitido na própria fonte e 168.249+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -17377,6 +17378,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-pge-sp-debitos-renavam",
+      "tipo": "consulta por órgão",
+      "titulo": "IPVA na dívida ativa SP por Renavam: API para frota",
+      "h1": "API Dívida Ativa de IPVA por Renavam (PGE-SP): o que ficou para trás no veículo",
+      "descricao": "API que verifica pelo Renavam se o veículo tem IPVA inscrito na dívida ativa de São Paulo, com CDA, exercício, placa, chassi e saldo.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "PGE / SP / IPVA Inscrito em Dívida Ativa por Renavam"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-pgfn-divida-ativa",
       "tipo": "consulta por órgão",
       "titulo": "API Dívida Ativa da União (PGFN) pelo CNPJ",
@@ -17855,6 +17867,17 @@
       "atualizadoEm": "2026-11-05",
       "consultas": [
         "Prefeitura / PE / Recife / Certidão de Quitação de ITBI"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-ri-digital-visualizacao-de-matricula",
+      "tipo": "consulta por órgão",
+      "titulo": "API de matrícula de imóvel: BH, Contagem e Betim",
+      "h1": "API Visualização de Matrícula (RI Digital): ver antes de pedir certidão",
+      "descricao": "API que pede no RI Digital a visualização da matrícula do imóvel em Belo Horizonte, Contagem e Betim e entrega a imagem em PDF, com cotação antes do pedido.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "ONR / RI Digital / Visualização de Matrícula (Belo Horizonte, Contagem e Betim)"
       ]
     },
     {
@@ -18477,6 +18500,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-sefaz-df-certidao-de-imovel-e-veiculo",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de imóvel e veículo do DF: API da Receita",
+      "h1": "API Certidão de Imóvel e de Veículo do DF: a certidão do bem, não do dono",
+      "descricao": "API da certidão de débitos do Distrito Federal por inscrição do imóvel ou por Renavam, útil em compra, venda e transferência.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "SEFAZ / DF / Certidão de Imóvel e de Veículo"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-df-inscricao-estadual",
       "tipo": "consulta por órgão",
       "titulo": "Inscrição estadual DF: CF/DF e situação no SINTEGRA",
@@ -18610,6 +18644,17 @@
       "descricao": "",
       "atualizadoEm": "2026-12-07",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sefaz-mg-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CDT de MG: API pelo código de autenticidade",
+      "h1": "Validar CDT de Minas Gerais: valide antes de aceitar",
+      "descricao": "API que confere a Certidão de Débitos Tributários da SEF-MG pelo código de 32 caracteres e baixa de novo o documento registrado na Secretaria.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "SEFAZ / MG / Validação da CDT"
+      ]
     },
     {
       "url": "https://hathdata.com/api-sefaz-ms-certidao",
@@ -19032,6 +19077,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-sefaz-se-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar CND de Sergipe: API por número e autenticação",
+      "h1": "Validar CND da Sefaz de Sergipe: dois números confirmam a CND",
+      "descricao": "API que verifica a certidão negativa estadual de Sergipe com o número e o código de autenticação e informa titular, emissão e vencimento.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "SEFAZ / SE / Validação de Certidão"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-sefaz-sp-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API de CND Estadual de São Paulo (Certidão Única SEFAZ/PGE)",
@@ -19214,6 +19270,15 @@
       "h1": "API SICAF: certificado e restrição para contratar: cadastro e restrição do fornecedor",
       "descricao": "",
       "atualizadoEm": "2026-12-25",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-sicaf-restricao-para-contratar",
+      "tipo": "consulta por órgão",
+      "titulo": "Restrição para contratar no SICAF: API por CNPJ ou nome",
+      "h1": "API Restrição para Contratar (SICAF): o fornecedor está impedido?",
+      "descricao": "",
+      "atualizadoEm": "2026-12-28",
       "consultas": []
     },
     {
@@ -19583,6 +19648,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-tjap-incidente-de-personalidade-juridica",
+      "tipo": "consulta por órgão",
+      "titulo": "Desconsideração da personalidade jurídica: certidão TJAP",
+      "h1": "API Certidão de Incidente de Personalidade Jurídica (TJAP): há pedido para alcançar os bens do sócio?",
+      "descricao": "API da certidão de incidente de personalidade jurídica do TJAP: informa se a empresa ou o sócio responde a pedido de desconsideração no Amapá.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-tjba-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Certidão do TJBA: 1º grau, 2º grau e juizados",
@@ -19753,6 +19827,15 @@
         "TJMS / Certidão de Inventário",
         "TJMS / Certidão de Falência e Recuperação"
       ]
+    },
+    {
+      "url": "https://hathdata.com/api-tjms-certidao-de-falencia",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de falência do TJMS: o que mudou e como pedir",
+      "h1": "API Certidão de Falência do TJMS: a falência mudou de portal",
+      "descricao": "A certidão de falência de Mato Grosso do Sul saiu do e-SAJ e exige conta gov.br prata ou ouro no novo portal. Integração sob demanda.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
     },
     {
       "url": "https://hathdata.com/api-tjmt-certidao",
@@ -20223,6 +20306,17 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-trt12-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão do TRT12 (SC): API pelo código",
+      "h1": "Validar certidão trabalhista do TRT12 (SC): confira a certidão do TRT12",
+      "descricao": "API para verificar se a certidão trabalhista catarinense é autêntica: código do TRT12 na entrada, conteúdo registrado no tribunal na saída.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "TRT12 / Verificar Certidão Trabalhista e de Advogado"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-trt2-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Certidão Trabalhista do TRT2 (SP) pela raiz do CNPJ",
@@ -20235,6 +20329,17 @@
       ]
     },
     {
+      "url": "https://hathdata.com/api-trt2-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão do TRT2 (SP): API pelo código",
+      "h1": "Validar certidão trabalhista do TRT2 (SP): a certidão do prestador é verdadeira?",
+      "descricao": "API que confere certidão do PJe do TRT2 (São Paulo) pelo código impresso e devolve situação, critério de busca e data da emissão original.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "TRT2 / Verificar Certidão Trabalhista e de Advogado"
+      ]
+    },
+    {
       "url": "https://hathdata.com/api-trt23-certidao",
       "tipo": "consulta por órgão",
       "titulo": "API Certidão Trabalhista do TRT23 (MT)",
@@ -20242,6 +20347,37 @@
       "descricao": "API da certidão de ações trabalhistas do TRT23, de Mato Grosso, com verificação de autenticidade, certidão de precatórios e consulta de processos arquivados.",
       "atualizadoEm": "2026-12-25",
       "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-trt23-certidao-de-precatorios",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de precatórios do TRT23: API por CNPJ do ente",
+      "h1": "API Certidão de Precatórios do TRT23: o ente público está em dia?",
+      "descricao": "API da certidão de regularidade no pagamento de precatórios do TRT23, para municípios, autarquias e estado de Mato Grosso, com 30 dias de validade.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "TRT23 / Certidão de Regularidade de Precatórios"
+      ]
+    },
+    {
+      "url": "https://hathdata.com/api-trt23-processos-arquivados",
+      "tipo": "consulta por órgão",
+      "titulo": "Processos arquivados no TRT23 (MT): API por CNPJ ou nome",
+      "h1": "API Processos Arquivados do TRT23: o histórico que a certidão omite",
+      "descricao": "",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-trt23-validar-certidao",
+      "tipo": "consulta por órgão",
+      "titulo": "Validar certidão do TRT23 (MT): API pelo código",
+      "h1": "Validar certidão trabalhista do TRT23 (MT): verifique a certidão do TRT23",
+      "descricao": "API que checa no TRT23 a certidão trabalhista de Mato Grosso recebida de terceiros, com o resultado impresso e a data em que foi emitida.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": [
+        "TRT23 / Verificar Certidão Trabalhista e de Advogado"
+      ]
     },
     {
       "url": "https://hathdata.com/api-trt3-certidao",
@@ -20324,12 +20460,30 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/api-tse-crimes-eleitorais",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de crimes eleitorais (TSE): API com PDF",
+      "h1": "API Certidão de Crimes Eleitorais: o que o TSE certifica",
+      "descricao": "API da certidão de crimes eleitorais do TSE: mostra se há condenação definitiva anotada no cadastro do eleitor. Para nomeações e integridade.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/api-tse-doadores-e-fornecedores",
       "tipo": "consulta por órgão",
       "titulo": "Doadores e fornecedores de campanha TSE: consulta por CNPJ",
       "h1": "Doadores e fornecedores de campanha: o CNPJ nas contas eleitorais do TSE",
       "descricao": "",
       "atualizadoEm": "2026-12-08",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-tse-quitacao-eleitoral",
+      "tipo": "consulta por órgão",
+      "titulo": "Certidão de quitação eleitoral por API, com PDF do TSE",
+      "h1": "API Certidão de Quitação Eleitoral: a certidão da admissão e da posse",
+      "descricao": "",
+      "atualizadoEm": "2026-12-28",
       "consultas": []
     },
     {
@@ -20398,6 +20552,15 @@
       "h1": "Validar certidão de Vargem Grande Paulista (SP): código e titular juntos",
       "descricao": "",
       "atualizadoEm": "2026-12-02",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/api-tjmg-certidao-de-falencia",
+      "tipo": "consulta: comarca do TJMG",
+      "titulo": "Certidão de falência do TJMG: API por CNPJ e comarca",
+      "h1": "API Certidão de Falência do TJMG: falência se pede na comarca da sede",
+      "descricao": "API da certidão de falência e concordata do TJMG no RUPE: CNPJ, razão social exata e comarca da sede, com três meses de validade.",
+      "atualizadoEm": "2026-12-28",
       "consultas": []
     },
     {
@@ -26511,6 +26674,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/dados-publicos-para-agentes-de-ia",
+      "tipo": "guia e página de produto",
+      "titulo": "API de dados públicos do Brasil para agente de IA",
+      "h1": "Dados públicos para agentes de IA: a resposta vem do órgão, não da memória do modelo",
+      "descricao": "Como conectar um agente de IA a órgãos públicos do Brasil: quatro caminhos comparados, exemplo de resposta em JSON e as regras para a IA não inventar a situação de uma empresa.",
+      "atualizadoEm": "2026-12-27",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/data-de-abertura-cnpj",
       "tipo": "guia e página de produto",
       "titulo": "Data de abertura do CNPJ: onde ver e o que mudou na Receita",
@@ -26934,6 +27106,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/plataforma-de-integracao-de-dados-publicos",
+      "tipo": "guia e página de produto",
+      "titulo": "Plataforma de integração de dados públicos do Brasil",
+      "h1": "Plataforma de integração de dados públicos do Brasil: uma API para os órgãos que a sua empresa consulta",
+      "descricao": "",
+      "atualizadoEm": "2026-12-27",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/politica-de-terceiros",
       "tipo": "guia e página de produto",
       "titulo": "Política de terceiros: como escrever, capítulo por capítulo",
@@ -27226,7 +27407,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 19.999+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 20.012+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -27298,7 +27479,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 19.999+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 20.012+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },

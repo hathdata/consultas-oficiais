@@ -2,17 +2,17 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção de prefeituras atendidas, com a guia da cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-27",
+  "geradoEm": "2026-12-28",
   "total": 429,
   "selecao": true,
   "plataforma": {
-    "consultas": 19999,
+    "consultas": 20012,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
   },
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
-  "producao": 406,
+  "producao": 401,
   "estados": 26,
   "prefeituras": [
     {
@@ -4588,6 +4588,18 @@
         {
           "nome": "Carta de Serviços: Emissão de Certidão (negativa, positiva e positiva com débitos)",
           "url": "https://cartadeservicos.campogrande.ms.gov.br/servicos/emissao-de-certidao/"
+        },
+        {
+          "nome": "Portal SIAT, Prefeitura de Campo Grande",
+          "url": "https://siatportal.campogrande.ms.gov.br/portal-servicos"
+        },
+        {
+          "nome": "Certidão Financeira de Débitos Gerais (tela de emissão)",
+          "url": "https://siatportal.campogrande.ms.gov.br/servicos/cidadao/certidao"
+        },
+        {
+          "nome": "Sefaz Campo Grande: Certidões e Fichas",
+          "url": "https://www.campogrande.ms.gov.br/sefaz/certidoes-fichas/"
         }
       ]
     },
@@ -5840,7 +5852,7 @@
     {
       "cidade": "Caxias do Sul",
       "uf": "RS",
-      "situacao": "em produção",
+      "situacao": "sob demanda",
       "documentos": [
         "Certidão Negativa de Débitos"
       ],
@@ -12067,6 +12079,10 @@
         {
           "nome": "Lei Complementar nº 116/2003, arts. 3º, 4º e 6º",
           "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+        },
+        {
+          "nome": "Receita Municipal de João Pessoa: Certidão de Regularidade Fiscal (Pessoa)",
+          "url": "https://receita.joaopessoa.pb.gov.br/dsf_jpa_portal/inicial.do?evento=montaMenu&acronym=EMITIRCERTIDAOFINANCEIRAPES"
         }
       ]
     },
@@ -13028,6 +13044,10 @@
         {
           "nome": "Lei Complementar nº 116/2003, arts. 3º, 4º e 6º",
           "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+        },
+        {
+          "nome": "Semef Atende: Emissão de CND",
+          "url": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=257"
         }
       ]
     },
@@ -14861,7 +14881,7 @@
     {
       "cidade": "Novo Gama",
       "uf": "GO",
-      "situacao": "em produção",
+      "situacao": "sob demanda",
       "documentos": [
         "CND, certidão imobiliária e validação de certidão"
       ],
@@ -18088,6 +18108,10 @@
         {
           "nome": "Diário Oficial do Município do Rio: Decreto Rio nº 53.949/2024 (Certidão de Visto Fiscal do ISS; Decreto 14.602/1996)",
           "url": "https://doweb.rio.rj.gov.br/apifront/portal/edicoes/imprimir_materia/1033481/6376"
+        },
+        {
+          "nome": "Procuradoria da Dívida Ativa do Rio: requerimento de certidão",
+          "url": "https://daminternet.rio.rj.gov.br/certidao/Requerimento"
         }
       ]
     },
@@ -20299,13 +20323,17 @@
         {
           "nome": "Código Tributário Nacional (Lei nº 5.172/1966), arts. 151 e 206",
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Portal de Serviços da Secretaria de Finanças: Certidões",
+          "url": "https://financas.sjp.pr.gov.br/#/certidoes"
         }
       ]
     },
     {
       "cidade": "São Leopoldo",
       "uf": "RS",
-      "situacao": "em produção",
+      "situacao": "sob demanda",
       "documentos": [
         "Certidão Negativa de Débito Geral",
         "Certidão Negativa do Imóvel",
@@ -20594,6 +20622,10 @@
         {
           "nome": "Prefeitura de São Paulo, Fazenda: Certidão Conjunta de Débitos de Tributos Imobiliários",
           "url": "https://prefeitura.sp.gov.br/web/fazenda/w/servicos/certidoes/2407"
+        },
+        {
+          "nome": "Prefeitura de São Paulo, Fazenda: emissor da Certidão Conjunta",
+          "url": "https://duc.prefeitura.sp.gov.br/certidoes/forms_anonimo/frmConsultaEmissaoCertificado.aspx"
         }
       ]
     },
@@ -21069,7 +21101,7 @@
     {
       "cidade": "Sorocaba",
       "uf": "SP",
-      "situacao": "em produção",
+      "situacao": "sob demanda",
       "documentos": [
         "Certidão Negativa de Débitos"
       ],
@@ -21088,6 +21120,10 @@
         {
           "nome": "Prefeitura de Sorocaba, Central 156: Certidão Negativa de Débitos Imobiliários",
           "url": "https://atendimento156.sorocaba.sp.gov.br/portal156/carta-servico/assunto/A8613389-7F78-E811-99C2-005056BF74CB/"
+        },
+        {
+          "nome": "Prefeitura de Sorocaba, Sefaz: Emitir Certidão Negativa de Tributos Municipais",
+          "url": "https://portalsiat.sorocaba.sp.gov.br/dsf_sod_portal/inicial.do?evento=montaMenu&acronym=EMITIRCERTIDAONEGATIVATRIBUTOSMUNICIPAIS"
         }
       ]
     },
@@ -21656,6 +21692,14 @@
         {
           "nome": "Portal de Negociação: perguntas e contato",
           "url": "https://portal.teresina.pi.gov.br/portal-web/paginas/faq/faq.jsf"
+        },
+        {
+          "nome": "Semf Teresina: Portal de Serviços",
+          "url": "https://servicos-semf.pmt.pi.gov.br/"
+        },
+        {
+          "nome": "Semf Teresina: emissão da Certidão Conjunta Negativa",
+          "url": "https://portal.teresina.pi.gov.br/dsf_the_portal/inicial.do?evento=montaMenu&acronym=PES_CCNDA"
         }
       ]
     },
@@ -22488,7 +22532,7 @@
     {
       "cidade": "Valinhos",
       "uf": "SP",
-      "situacao": "em produção",
+      "situacao": "sob demanda",
       "documentos": [
         "Validar Certidão (Mobiliário e ISSQN)"
       ],

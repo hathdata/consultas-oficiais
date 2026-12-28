@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-27",
-  "total": 8313,
+  "geradoEm": "2026-12-28",
+  "total": 8334,
   "selecao": true,
   "plataforma": {
-    "consultas": 19999,
+    "consultas": 20012,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
@@ -4977,7 +4977,8 @@
       "nome": "SEF-MG: Certidão de Débitos Tributários",
       "dominio": "cdt.fazenda.mg.gov.br",
       "citadaEm": [
-        "https://hathdata.com/api-sefaz-mg-certidao"
+        "https://hathdata.com/api-sefaz-mg-certidao",
+        "https://hathdata.com/api-sefaz-mg-validar-certidao"
       ]
     },
     {
@@ -5363,6 +5364,14 @@
       "dominio": "certidoes.tjac.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjac"
+      ]
+    },
+    {
+      "url": "https://certidoes.tjms.jus.br",
+      "nome": "TJMS: Certidões, com gov.br",
+      "dominio": "certidoes.tjms.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjms-certidao-de-falencia"
       ]
     },
     {
@@ -6713,6 +6722,7 @@
         "https://hathdata.com/consulta-cnd-automatizada",
         "https://hathdata.com/api-cnd",
         "https://hathdata.com/api-crf-fgts",
+        "https://hathdata.com/dados-publicos-para-agentes-de-ia",
         "https://hathdata.com/rotina-fiscal-escritorio-contabil"
       ]
     },
@@ -7639,6 +7649,14 @@
       ]
     },
     {
+      "url": "https://daminternet.rio.rj.gov.br/certidao/Requerimento",
+      "nome": "Procuradoria da Dívida Ativa do Rio: requerimento de certidão",
+      "dominio": "daminternet.rio.rj.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro"
+      ]
+    },
+    {
       "url": "https://damolandia.go.gov.br/",
       "nome": "Prefeitura de Damolândia (GO)",
       "dominio": "damolandia.go.gov.br",
@@ -8428,6 +8446,14 @@
       ]
     },
     {
+      "url": "https://duc.prefeitura.sp.gov.br/certidoes/forms_anonimo/frmConsultaEmissaoCertificado.aspx",
+      "nome": "Prefeitura de São Paulo, Fazenda: emissor da Certidão Conjunta",
+      "dominio": "duc.prefeitura.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-sao-paulo"
+      ]
+    },
+    {
       "url": "https://e-gov.meriti.rj.gov.br/",
       "nome": "Prefeitura de São João de Meriti: e-GOV, serviços eletrônicos",
       "dominio": "e-gov.meriti.rj.gov.br",
@@ -9021,7 +9047,8 @@
       "dominio": "eproc1.tjto.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjto",
-        "https://hathdata.com/api-tjto-certidao"
+        "https://hathdata.com/api-tjto-certidao",
+        "https://hathdata.com/api-tjto-certidao-de-falencia"
       ]
     },
     {
@@ -10397,9 +10424,10 @@
     },
     {
       "url": "https://financas.sjp.pr.gov.br/#/certidoes",
-      "nome": "Prefeitura de São José dos Pinhais: Portal de Serviços, Certidões",
+      "nome": "Portal de Serviços da Secretaria de Finanças: Certidões",
       "dominio": "financas.sjp.pr.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-sao-jose-dos-pinhais",
         "https://hathdata.com/api-sao-jose-dos-pinhais-certidao-socioeconomica",
         "https://hathdata.com/api-sao-jose-dos-pinhais-certidao-de-imovel"
       ]
@@ -14054,6 +14082,14 @@
       ]
     },
     {
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei12799.aspx",
+      "nome": "Sefaz-SP: Lei nº 12.799/2008 (Cadin Estadual)",
+      "dominio": "legislacao.fazenda.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/divida-ativa-sp"
+      ]
+    },
+    {
       "url": "https://legislacao.riobonito.rj.gov.br/",
       "nome": "Legislação municipal de Rio Bonito",
       "dominio": "legislacao.riobonito.rj.gov.br",
@@ -17487,6 +17523,14 @@
       ]
     },
     {
+      "url": "https://pje.trt12.jus.br/certidoes/",
+      "nome": "TRT12: PJe Certidões, Atividades",
+      "dominio": "pje.trt12.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-trt12-validar-certidao"
+      ]
+    },
+    {
       "url": "https://pje.trt12.jus.br/certidoes/trabalhista/emissao",
       "nome": "TRT12: PJe Certidões",
       "dominio": "pje.trt12.jus.br",
@@ -17499,7 +17543,16 @@
       "nome": "TRT2: PJe Certidões",
       "dominio": "pje.trt2.jus.br",
       "citadaEm": [
-        "https://hathdata.com/api-trt2-certidao"
+        "https://hathdata.com/api-trt2-certidao",
+        "https://hathdata.com/api-trt2-validar-certidao"
+      ]
+    },
+    {
+      "url": "https://pje.trt23.jus.br/certidoes/",
+      "nome": "TRT23: PJe Certidões, Atividades",
+      "dominio": "pje.trt23.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-trt23-validar-certidao"
       ]
     },
     {
@@ -17508,6 +17561,14 @@
       "dominio": "pje.trt23.jus.br",
       "citadaEm": [
         "https://hathdata.com/api-trt23-certidao"
+      ]
+    },
+    {
+      "url": "https://pje.trt23.jus.br/gprec-frontend/certidao",
+      "nome": "TRT23: GPrec, Certidão de Precatórios",
+      "dominio": "pje.trt23.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-trt23-certidao-de-precatorios"
       ]
     },
     {
@@ -18833,6 +18894,14 @@
       ]
     },
     {
+      "url": "https://portal.teresina.pi.gov.br/dsf_the_portal/inicial.do?evento=montaMenu&acronym=PES_CCNDA",
+      "nome": "Semf Teresina: emissão da Certidão Conjunta Negativa",
+      "dominio": "portal.teresina.pi.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-teresina"
+      ]
+    },
+    {
       "url": "https://portal.teresina.pi.gov.br/dsf_the_portal/plc/recursos/decreto-11333-30-06-2011.pdf",
       "nome": "Prefeitura de Teresina: Decreto nº 11.333/2011 (certidões e declarações)",
       "dominio": "portal.teresina.pi.gov.br",
@@ -18880,7 +18949,8 @@
       "nome": "TRT23: processos arquivados",
       "dominio": "portal.trt23.jus.br",
       "citadaEm": [
-        "https://hathdata.com/api-trt23-certidao"
+        "https://hathdata.com/api-trt23-certidao",
+        "https://hathdata.com/api-trt23-processos-arquivados"
       ]
     },
     {
@@ -19390,6 +19460,14 @@
     {
       "url": "https://portalsiat.sorocaba.sp.gov.br/dsf_sod_portal/inicial.do",
       "nome": "Prefeitura de Sorocaba, Sefaz: Portal de Serviços SIAT",
+      "dominio": "portalsiat.sorocaba.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-sorocaba"
+      ]
+    },
+    {
+      "url": "https://portalsiat.sorocaba.sp.gov.br/dsf_sod_portal/inicial.do?evento=montaMenu&acronym=EMITIRCERTIDAONEGATIVATRIBUTOSMUNICIPAIS",
+      "nome": "Prefeitura de Sorocaba, Sefaz: Emitir Certidão Negativa de Tributos Municipais",
       "dominio": "portalsiat.sorocaba.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-sorocaba"
@@ -20590,6 +20668,14 @@
       ]
     },
     {
+      "url": "https://receita.joaopessoa.pb.gov.br/dsf_jpa_portal/inicial.do?evento=montaMenu&acronym=EMITIRCERTIDAOFINANCEIRAPES",
+      "nome": "Receita Municipal de João Pessoa: Certidão de Regularidade Fiscal (Pessoa)",
+      "dominio": "receita.joaopessoa.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-joao-pessoa"
+      ]
+    },
+    {
       "url": "https://receita.joaopessoa.pb.gov.br/dte/paginas/portal",
       "nome": "Receita Municipal de João Pessoa: Domicílio Tributário Eletrônico (DTE)",
       "dominio": "receita.joaopessoa.pb.gov.br",
@@ -21213,6 +21299,14 @@
       "dominio": "rupe.tjmg.jus.br",
       "citadaEm": [
         "https://hathdata.com/api-tjmg-certidao"
+      ]
+    },
+    {
+      "url": "https://rupe.tjmg.jus.br/rupe/justica/publico/certidoes/criarSolicitacaoCertidao.rupe",
+      "nome": "TJMG: RUPE, Certidão Judicial",
+      "dominio": "rupe.tjmg.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjmg-certidao-de-falencia"
       ]
     },
     {
@@ -25163,7 +25257,8 @@
       "dominio": "sec.tjmt.jus.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-tjmt",
-        "https://hathdata.com/api-tjmt-certidao"
+        "https://hathdata.com/api-tjmt-certidao",
+        "https://hathdata.com/api-tjmt-certidao-de-falencia"
       ]
     },
     {
@@ -25925,9 +26020,10 @@
     },
     {
       "url": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=257",
-      "nome": "Semef Atende: Emissão de CND (serviço 257)",
+      "nome": "Semef Atende: Emissão de CND",
       "dominio": "semefatende.manaus.am.gov.br",
       "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-manaus",
         "https://hathdata.com/api-cnd-manaus",
         "https://hathdata.com/api-manaus-certidao-por-inscricao-municipal",
         "https://hathdata.com/api-manaus-certidao-de-imovel"
@@ -26331,6 +26427,14 @@
       "dominio": "servicodados.ibge.gov.br",
       "citadaEm": [
         "https://hathdata.com/cnae-pelo-cnpj"
+      ]
+    },
+    {
+      "url": "https://servicos-semf.pmt.pi.gov.br/",
+      "nome": "Semf Teresina: Portal de Serviços",
+      "dominio": "servicos-semf.pmt.pi.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-teresina"
       ]
     },
     {
@@ -28273,6 +28377,22 @@
       "dominio": "siat.maceio.al.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-maceio"
+      ]
+    },
+    {
+      "url": "https://siatportal.campogrande.ms.gov.br/portal-servicos",
+      "nome": "Portal SIAT, Prefeitura de Campo Grande",
+      "dominio": "siatportal.campogrande.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-campo-grande"
+      ]
+    },
+    {
+      "url": "https://siatportal.campogrande.ms.gov.br/servicos/cidadao/certidao",
+      "nome": "Certidão Financeira de Débitos Gerais (tela de emissão)",
+      "dominio": "siatportal.campogrande.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-campo-grande"
       ]
     },
     {
@@ -31410,6 +31530,14 @@
       ]
     },
     {
+      "url": "https://tucujuris.tjap.jus.br/pages/certidao-incidente-personalidade-juridica/certidao-incidente-personalidade-juridica.html",
+      "nome": "TJAP: Tucujuris, Certidão de Incidente de Personalidade Jurídica",
+      "dominio": "tucujuris.tjap.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/api-tjap-incidente-de-personalidade-juridica"
+      ]
+    },
+    {
       "url": "https://tucujuris.tjap.jus.br/pages/certidao-publica/certidao-publica.html",
       "nome": "TJAP: Tucujuris, certidão pública",
       "dominio": "tucujuris.tjap.jus.br",
@@ -32229,7 +32357,8 @@
       "citadaEm": [
         "https://hathdata.com/cnd-estadual-df",
         "https://hathdata.com/api-sefaz-df-certidao",
-        "https://hathdata.com/api-sefaz-df-validar-certidao"
+        "https://hathdata.com/api-sefaz-df-validar-certidao",
+        "https://hathdata.com/api-sefaz-df-certidao-de-imovel-e-veiculo"
       ]
     },
     {
@@ -32688,6 +32817,14 @@
         "https://hathdata.com/ipva-de-frota",
         "https://hathdata.com/tabela-fipe-frota",
         "https://hathdata.com/comunicacao-de-venda-de-veiculo"
+      ]
+    },
+    {
+      "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2023/lei-17843-07.11.2023.html",
+      "nome": "Alesp: Lei nº 17.843/2023 (transação e cobrança da dívida ativa)",
+      "dominio": "www.al.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/divida-ativa-sp"
       ]
     },
     {
@@ -38201,6 +38338,14 @@
       ]
     },
     {
+      "url": "https://www.campogrande.ms.gov.br/sefaz/certidoes-fichas/",
+      "nome": "Sefaz Campo Grande: Certidões e Fichas",
+      "dominio": "www.campogrande.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-negativa-municipal-campo-grande"
+      ]
+    },
+    {
       "url": "https://www.campolargo.pr.gov.br/",
       "nome": "Prefeitura de Campo Largo",
       "dominio": "www.campolargo.pr.gov.br",
@@ -41456,6 +41601,24 @@
       ]
     },
     {
+      "url": "https://www.dividaativa.pge.sp.gov.br/sc/pages/consultas/consultarDebito.jsf",
+      "nome": "PGE-SP: Site do Contribuinte, Consultar Débito",
+      "dominio": "www.dividaativa.pge.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/divida-ativa-sp",
+        "https://hathdata.com/api-pge-sp-divida-ativa",
+        "https://hathdata.com/api-pge-sp-debitos-renavam"
+      ]
+    },
+    {
+      "url": "https://www.dividaativa.pge.sp.gov.br/sc/pages/pagamento/gareLiquidacao.jsf",
+      "nome": "PGE-SP: Dívida Ativa, DARE de Liquidação",
+      "dominio": "www.dividaativa.pge.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-pge-sp-dare"
+      ]
+    },
+    {
       "url": "https://www.divinopolis.go.gov.br/",
       "nome": "Prefeitura de Divinópolis de Goiás (GO)",
       "dominio": "www.divinopolis.go.gov.br",
@@ -44015,6 +44178,14 @@
       ]
     },
     {
+      "url": "https://www.gov.br/conecta/catalogo/",
+      "nome": "Governo Digital: catálogo de APIs governamentais",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/plataforma-de-integracao-de-dados-publicos"
+      ]
+    },
+    {
       "url": "https://www.gov.br/conecta/catalogo/apis/api-cadin-consulta-contratante",
       "nome": "ConectaGov: API CADIN Consulta de Entidades Contratantes",
       "dominio": "www.gov.br",
@@ -45444,7 +45615,8 @@
       "citadaEm": [
         "https://hathdata.com/dados-publicos-cnpj",
         "https://hathdata.com/consulta-cnpj-em-lote",
-        "https://hathdata.com/consulta-empresarial-cnpj"
+        "https://hathdata.com/consulta-empresarial-cnpj",
+        "https://hathdata.com/dados-publicos-para-agentes-de-ia"
       ]
     },
     {
@@ -56375,6 +56547,8 @@
         "https://hathdata.com/rd-station-crm-previsao-de-vendas",
         "https://hathdata.com/rd-station-crm-risco-do-cliente",
         "https://hathdata.com/rd-station-crm-monitoramento",
+        "https://hathdata.com/api-tjms-certidao-de-falencia",
+        "https://hathdata.com/api-tjmt-certidao-de-falencia",
         "https://hathdata.com/risco-de-fornecedor-em-recuperacao-judicial",
         "https://hathdata.com/consulta-credito-pj",
         "https://hathdata.com/consulta-protesto",
@@ -56478,6 +56652,14 @@
       ]
     },
     {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+      "nome": "Lei nº 12.527/2011 (Lei de Acesso à Informação)",
+      "dominio": "www.planalto.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/plataforma-de-integracao-de-dados-publicos"
+      ]
+    },
+    {
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12529.htm",
       "nome": "Planalto: Lei de Defesa da Concorrência (Lei nº 12.529/2011)",
       "dominio": "www.planalto.gov.br",
@@ -56546,9 +56728,10 @@
     },
     {
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
-      "nome": "Código de Processo Civil (Lei nº 13.105/2015), art. 784",
+      "nome": "Planalto: Código de Processo Civil, arts. 133 a 137",
       "dominio": "www.planalto.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-tjap-incidente-de-personalidade-juridica",
         "https://hathdata.com/limite-de-credito-para-cliente",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
         "https://hathdata.com/pesquisa-patrimonial",
@@ -56666,6 +56849,8 @@
         "https://hathdata.com/cadastro-positivo",
         "https://hathdata.com/antecedentes-criminais-policia-civil",
         "https://hathdata.com/seguranca-e-lgpd",
+        "https://hathdata.com/dados-publicos-para-agentes-de-ia",
+        "https://hathdata.com/plataforma-de-integracao-de-dados-publicos",
         "https://hathdata.com/kit-de-homologacao",
         "https://hathdata.com/contrato-empresarial",
         "https://hathdata.com/api-cnpj"
@@ -56861,6 +57046,8 @@
         "https://hathdata.com/api-tjpi-certidao-de-falencia",
         "https://hathdata.com/api-tjap-certidao-de-falencia",
         "https://hathdata.com/api-tjrr-certidao-de-falencia",
+        "https://hathdata.com/api-tjmg-certidao-de-falencia",
+        "https://hathdata.com/api-tjto-certidao-de-falencia",
         "https://hathdata.com/api-tjpe-certidao-para-licitacao",
         "https://hathdata.com/consulta-empresarial-cnpj",
         "https://hathdata.com/cnae-pelo-cnpj",
@@ -66186,7 +66373,8 @@
         "https://hathdata.com/certidao-negativa-municipal-nossa-senhora-do-socorro",
         "https://hathdata.com/certidao-negativa-municipal-sao-cristovao",
         "https://hathdata.com/certidao-negativa-municipal-estancia",
-        "https://hathdata.com/api-sefaz-se-certidao"
+        "https://hathdata.com/api-sefaz-se-certidao",
+        "https://hathdata.com/api-sefaz-se-validar-certidao"
       ]
     },
     {
@@ -68944,7 +69132,9 @@
       "nome": "TSE: Autoatendimento Eleitoral",
       "dominio": "www.tse.jus.br",
       "citadaEm": [
-        "https://hathdata.com/api-tse-certidoes-eleitorais"
+        "https://hathdata.com/api-tse-certidoes-eleitorais",
+        "https://hathdata.com/api-tse-quitacao-eleitoral",
+        "https://hathdata.com/api-tse-crimes-eleitorais"
       ]
     },
     {
@@ -71963,7 +72153,8 @@
       "nome": "SICAF: restrição para contratar com a Administração",
       "dominio": "www3.comprasnet.gov.br",
       "citadaEm": [
-        "https://hathdata.com/api-sicaf"
+        "https://hathdata.com/api-sicaf",
+        "https://hathdata.com/api-sicaf-restricao-para-contratar"
       ]
     },
     {

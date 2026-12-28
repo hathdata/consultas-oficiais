@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção aberta do catálogo da Hath Data: consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa. O catálogo está em hathdata.com/consultas.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-27",
-  "total": 803,
+  "geradoEm": "2026-12-28",
+  "total": 812,
   "selecao": true,
   "plataforma": {
-    "consultas": 19999,
+    "consultas": 20012,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
@@ -5984,6 +5984,128 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-trt4-validar-certidao"
+    },
+    {
+      "nome": "PGE / SP / IPVA Inscrito em Dívida Ativa por Renavam",
+      "orgao": "Procuradoria Geral do Estado",
+      "esfera": "estadual",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Renavam"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-pge-sp-debitos-renavam"
+    },
+    {
+      "nome": "ONR / RI Digital / Visualização de Matrícula (Belo Horizonte, Contagem e Betim)",
+      "orgao": "ONR",
+      "esfera": "federal",
+      "ufs": [
+        "MG"
+      ],
+      "entrada": [
+        "Matrícula",
+        "Cartório"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-ri-digital-visualizacao-de-matricula"
+    },
+    {
+      "nome": "SEFAZ / MG / Validação da CDT",
+      "orgao": "SEFAZ",
+      "esfera": "estadual",
+      "ufs": [
+        "MG"
+      ],
+      "entrada": [
+        "Código",
+        "Certificado"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-mg-validar-certidao"
+    },
+    {
+      "nome": "SEFAZ / SE / Validação de Certidão",
+      "orgao": "SEFAZ",
+      "esfera": "estadual",
+      "ufs": [
+        "SE"
+      ],
+      "entrada": [
+        "Número",
+        "Autenticação"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-se-validar-certidao"
+    },
+    {
+      "nome": "SEFAZ / DF / Certidão de Imóvel e de Veículo",
+      "orgao": "SEFAZ",
+      "esfera": "estadual",
+      "ufs": [
+        "DF"
+      ],
+      "entrada": [
+        "Inscrição do imóvel",
+        "Renavam"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-sefaz-df-certidao-de-imovel-e-veiculo"
+    },
+    {
+      "nome": "TRT2 / Verificar Certidão Trabalhista e de Advogado",
+      "orgao": "Justiça do Trabalho",
+      "esfera": "judiciario",
+      "ufs": [
+        "SP"
+      ],
+      "entrada": [
+        "Código de verificação"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-trt2-validar-certidao"
+    },
+    {
+      "nome": "TRT12 / Verificar Certidão Trabalhista e de Advogado",
+      "orgao": "Justiça do Trabalho",
+      "esfera": "judiciario",
+      "ufs": [
+        "SC"
+      ],
+      "entrada": [
+        "Código de verificação"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-trt12-validar-certidao"
+    },
+    {
+      "nome": "TRT23 / Verificar Certidão Trabalhista e de Advogado",
+      "orgao": "Justiça do Trabalho",
+      "esfera": "judiciario",
+      "ufs": [
+        "MT"
+      ],
+      "entrada": [
+        "Código de verificação"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-trt23-validar-certidao"
+    },
+    {
+      "nome": "TRT23 / Certidão de Regularidade de Precatórios",
+      "orgao": "Justiça do Trabalho",
+      "esfera": "judiciario",
+      "ufs": [
+        "MT"
+      ],
+      "entrada": [
+        "CNPJ do ente",
+        "Código"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-trt23-certidao-de-precatorios"
     },
     {
       "nome": "TRT5 / Verificar Certidão Trabalhista e de Advogado",

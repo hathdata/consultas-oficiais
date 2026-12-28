@@ -1,9 +1,9 @@
 # Seleção aberta do catálogo de consultas
 
-A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura nos 27 estados. Este arquivo é uma seleção, com 803 consultas a órgãos oficiais pelo documento da empresa, por esfera e órgão. Atualizado em 27/12/2026. Catálogo da plataforma: [hathdata.com/consultas](https://hathdata.com/consultas). Com busca e filtro: [página da seleção](https://hathdata.github.io/consultas-oficiais/consultas.html).
+A plataforma da Hath Data tem 20.013+ consultas, 2.446 prefeituras e cobertura nos 27 estados. Este arquivo é uma seleção, com 812 consultas a órgãos oficiais pelo documento da empresa, por esfera e órgão. Atualizado em 28/12/2026. Catálogo da plataforma: [hathdata.com/consultas](https://hathdata.com/consultas). Com busca e filtro: [página da seleção](https://hathdata.github.io/consultas-oficiais/consultas.html).
 
 
-## Federal (134)
+## Federal (135)
 
 
 ### ANP
@@ -198,6 +198,12 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | [MTE / Relatório de Transparência Salarial](https://hathdata.com/api-mte-relatorio-de-transparencia-salarial) | BR | CNPJ | em produção |
 | [MTE / Validação da Certidão de Débitos Trabalhistas](https://hathdata.com/api-mte-validacao-da-certidao-de-debitos) | BR | Código da certidão | em produção |
 
+### ONR
+
+| Consulta | UF | Entrada | Situação |
+| --- | --- | --- | --- |
+| [ONR / RI Digital / Visualização de Matrícula (Belo Horizonte, Contagem e Betim)](https://hathdata.com/api-ri-digital-visualizacao-de-matricula) | MG | Matrícula, Cartório | em produção |
+
 ### PRF
 
 | Consulta | UF | Entrada | Situação |
@@ -295,7 +301,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | [TCU / Consulta Consolidada de Pessoa Jurídica (APF)](https://hathdata.com/api-tcu-certidao-consolidada) | BR | CNPJ, Aceita resultado parcial | em produção |
 | [TCU / Lista de Licitantes Inidôneos](https://hathdata.com/api-tcu-licitantes-inidoneos) | BR | CNPJ | em produção |
 
-## Estadual (98)
+## Estadual (102)
 
 
 ### DER
@@ -330,6 +336,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 
 | Consulta | UF | Entrada | Situação |
 | --- | --- | --- | --- |
+| [PGE / SP / IPVA Inscrito em Dívida Ativa por Renavam](https://hathdata.com/api-pge-sp-debitos-renavam) | SP | Renavam | em produção |
 | Procuradoria Geral do Estado / CE / Dívida Ativa | CE | CNPJ base | sob demanda |
 | Procuradoria Geral do Estado / MT / Dívida Ativa | MT | CDA, CNPJ | sob demanda |
 | Procuradoria Geral do Estado / SP / Certidão Negativa de Débitos Tributários | SP | CNPJ | sob demanda |
@@ -350,6 +357,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | SEFAZ / Certidão Negativa de Débitos Estaduais | BR | CNPJ | sob demanda |
 | [SEFAZ / DF / Certidão Negativa de Débitos](https://hathdata.com/api-sefaz-df-certidao) | DF | CNPJ | em produção |
 | [SEFAZ / DF / Certidão de Dívida Ativa](https://hathdata.com/api-sefaz-df-certidao) | DF | CNPJ | em produção |
+| [SEFAZ / DF / Certidão de Imóvel e de Veículo](https://hathdata.com/api-sefaz-df-certidao-de-imovel-e-veiculo) | DF | Inscrição do imóvel, Renavam | em produção |
 | [SEFAZ / DF / Validação de Certidão](https://hathdata.com/api-sefaz-df-validar-certidao) | DF | Número, Documento | em produção |
 | [SEFAZ / ES / Certidão Negativa de Débitos](https://hathdata.com/api-sefaz-es-certidao) | ES | CNPJ | em produção |
 | [SEFAZ / ES / Validação de Certidão Negativa](https://hathdata.com/api-sefaz-es-validar-certidao) | ES | Documento, Número | em produção |
@@ -364,6 +372,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | SEFAZ / MG / Dívida Ativa | MG | CNPJ | sob demanda |
 | SEFAZ / MG / Protesto Inscrito em Dívida Ativa | MG | CNPJ | sob demanda |
 | SEFAZ / MG / Simulação de Parcelamento IPVA | MG | CNPJ | sob demanda |
+| [SEFAZ / MG / Validação da CDT](https://hathdata.com/api-sefaz-mg-validar-certidao) | MG | Código, Certificado | em produção |
 | [SEFAZ / MS / Autenticação de Certidão Tributária](https://hathdata.com/api-sefaz-ms-validar-certidao) | MS | Documento, Número, Data e hora | em produção |
 | [SEFAZ / MS / Certidão Negativa de Débitos](https://hathdata.com/api-sefaz-ms-certidao) | MS | CNPJ | em produção |
 | [SEFAZ / MT / Autenticidade de Certidão](https://hathdata.com/api-sefaz-mt-validar-certidao) | MT | Número, Emissão, Código | em produção |
@@ -402,6 +411,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | [SEFAZ / RS / Consulta Pública ao CGCTE](https://hathdata.com/api-sefaz-rs-cgcte) | RS | CNPJ, IE | em produção |
 | [SEFAZ / SC / Certidão Negativa de Débitos](https://hathdata.com/api-sefaz-sc-certidao) | SC | CNPJ | em produção |
 | [SEFAZ / SE / Certidão Negativa de Débitos](https://hathdata.com/api-sefaz-se-certidao) | SE | CNPJ | em produção |
+| [SEFAZ / SE / Validação de Certidão](https://hathdata.com/api-sefaz-se-validar-certidao) | SE | Número, Autenticação | em produção |
 | SEFAZ / SP / Cadin | SP | CNPJ | sob demanda |
 | [SEFAZ / SP / Certidão Negativa de Débitos](https://hathdata.com/api-sefaz-sp-certidao) | SP | CNPJ | em produção |
 | SEFAZ / SP / Certidão de Débitos Tributários Estaduais | SP | CNPJ | em produção |
@@ -750,7 +760,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | Prefeitura / SP / São Paulo / Recursos de Multas | SP | CNPJ do login | em produção |
 | [Prefeitura / TO / Palmas / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-palmas) | TO | CNPJ | em produção |
 
-## Judiciário (268)
+## Judiciário (272)
 
 
 ### Conselho Nacional de Justiça
@@ -862,6 +872,7 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | [TRT1 / Verificar Certidão Trabalhista e de Advogado](https://hathdata.com/api-trt1-validar-certidao) | RJ | Código de verificação | em produção |
 | [TRT10 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | DF, TO | CNPJ | em produção |
 | [TRT11 / Certidão Eletrônica de Ações Trabalhistas (CEAT)](https://hathdata.com/consultas/certidao-trabalhista) | AM, RR | CNPJ | em produção |
+| [TRT12 / Verificar Certidão Trabalhista e de Advogado](https://hathdata.com/api-trt12-validar-certidao) | SC | Código de verificação | em produção |
 | [TRT13 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | PB | CNPJ | em produção |
 | [TRT14 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | RO, AC | CNPJ | em produção |
 | [TRT15 / Certidão Eletrônica de Ações Trabalhistas (CEAT)](https://hathdata.com/consultas/certidao-trabalhista) | SP | CNPJ | em produção |
@@ -871,9 +882,12 @@ A plataforma da Hath Data tem 19.999+ consultas, 2.446 prefeituras e cobertura n
 | [TRT19 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | AL | CNPJ | em produção |
 | [TRT2 / Certidão Trabalhista Eletrônica](https://hathdata.com/api-trt2-certidao) | SP | CNPJ | em produção |
 | [TRT2 / Certidão Trabalhista de Processos Físicos](https://hathdata.com/api-trt2-certidao) | SP | CNPJ | em produção |
+| [TRT2 / Verificar Certidão Trabalhista e de Advogado](https://hathdata.com/api-trt2-validar-certidao) | SP | Código de verificação | em produção |
 | [TRT20 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | SE | CNPJ | em produção |
 | [TRT21 / Certidão Eletrônica de Ações Trabalhistas (CEAT)](https://hathdata.com/consultas/certidao-trabalhista) | RN | CNPJ | em produção |
 | [TRT22 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | PI | CNPJ | em produção |
+| [TRT23 / Certidão de Regularidade de Precatórios](https://hathdata.com/api-trt23-certidao-de-precatorios) | MT | CNPJ do ente, Código | em produção |
+| [TRT23 / Verificar Certidão Trabalhista e de Advogado](https://hathdata.com/api-trt23-validar-certidao) | MT | Código de verificação | em produção |
 | [TRT24 / Certidão Trabalhista](https://hathdata.com/consultas/certidao-trabalhista) | MS | CNPJ | em produção |
 | [TRT3 / Autenticar Certidão (PJe, CEAT e Objeto e Pé)](https://hathdata.com/api-trt3-validar-certidao) | MG | Código de verificação | em produção |
 | [TRT3 / Certidão de Objeto e Pé](https://hathdata.com/api-trt3-certidao-objeto-e-pe) | MG | Número do processo | em produção |
