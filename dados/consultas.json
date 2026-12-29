@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção aberta do catálogo da Hath Data: consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa. O catálogo está em hathdata.com/consultas.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-28",
+  "geradoEm": "2026-12-29",
   "total": 812,
   "selecao": true,
   "plataforma": {
-    "consultas": 20012,
+    "consultas": 20047,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"

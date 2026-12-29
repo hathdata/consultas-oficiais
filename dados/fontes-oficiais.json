@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-28",
-  "total": 8334,
+  "geradoEm": "2026-12-29",
+  "total": 8349,
   "selecao": true,
   "plataforma": {
-    "consultas": 20012,
+    "consultas": 20047,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
@@ -2411,6 +2411,14 @@
       ]
     },
     {
+      "url": "https://atos.cnj.jus.br/atos/detalhar/5455",
+      "nome": "CNJ: Resolução nº 547/2024, texto compilado",
+      "dominio": "atos.cnj.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/divida-ativa-municipal"
+      ]
+    },
+    {
       "url": "https://atos.cnj.jus.br/atos/detalhar/5730",
       "nome": "CNJ: Resolução 577/2024 (altera a Resolução 417/2021)",
       "dominio": "atos.cnj.jus.br",
@@ -3269,6 +3277,22 @@
       "dominio": "buscadome.parnaiba.pi.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-parnaiba"
+      ]
+    },
+    {
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2017/rdc0153_26_04_2017.pdf",
+      "nome": "Anvisa: RDC nº 153/2017 (licenciamento sanitário e grau de risco)",
+      "dominio": "bvsms.saude.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/licenca-sanitaria"
+      ]
+    },
+    {
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2020/in066_1%C2%B0_09_2020.pdf",
+      "nome": "Anvisa: Instrução Normativa nº 66/2020 (lista de CNAEs por risco)",
+      "dominio": "bvsms.saude.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/licenca-sanitaria"
       ]
     },
     {
@@ -6527,6 +6551,14 @@
       "dominio": "colatina.es.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-colatina"
+      ]
+    },
+    {
+      "url": "https://coleta.prefeitura.sp.gov.br/web/fazenda/w/servicos/itbi/2513",
+      "nome": "Prefeitura de São Paulo: ITBI, cálculo do imposto",
+      "dominio": "coleta.prefeitura.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/itbi"
       ]
     },
     {
@@ -10045,11 +10077,27 @@
       ]
     },
     {
+      "url": "https://fazenda.sorocaba.sp.gov.br/empresas/baixa-via-vre/",
+      "nome": "Prefeitura de Sorocaba: baixa de empresas",
+      "dominio": "fazenda.sorocaba.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/baixa-de-inscricao-municipal"
+      ]
+    },
+    {
       "url": "https://fazenda.sorocaba.sp.gov.br/iptu/emissao-de-certidoes/",
       "nome": "Prefeitura de Sorocaba, Sefaz: emissão de certidões do IPTU",
       "dominio": "fazenda.sorocaba.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-sorocaba"
+      ]
+    },
+    {
+      "url": "https://fazenda.sorocaba.sp.gov.br/iptu/solicitacao-de-certidao-de-valor-venal-e-de-valor-de-metro-quadrado-areas-nao-cadastradas-iptu/",
+      "nome": "Prefeitura de Sorocaba: certidão de valor venal, áreas não cadastradas",
+      "dominio": "fazenda.sorocaba.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-de-valor-venal"
       ]
     },
     {
@@ -13810,6 +13858,14 @@
       ]
     },
     {
+      "url": "https://joinville.sc.gov.br/servicos/obter-certidao-de-nao-inscricao-mobiliaria",
+      "nome": "Prefeitura de Joinville: certidão de não cadastro econômico",
+      "dominio": "joinville.sc.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-de-nao-inscricao-municipal"
+      ]
+    },
+    {
       "url": "https://jom.mossoro.rn.gov.br/2013/12/13/jom-n-231/",
       "nome": "Jornal Oficial de Mossoró: página da edição nº 231",
       "dominio": "jom.mossoro.rn.gov.br",
@@ -15929,6 +15985,14 @@
       "dominio": "notafiscal.linhares.es.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-linhares"
+      ]
+    },
+    {
+      "url": "https://noticias.stf.jus.br/postsnoticias/incidencia-de-itbi-sobre-cessao-de-direitos-sera-reexaminada-pelo-supremo/",
+      "nome": "STF: incidência de ITBI sobre cessão de direitos será reexaminada (Tema 1124)",
+      "dominio": "noticias.stf.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/itbi"
       ]
     },
     {
@@ -18260,6 +18324,14 @@
       "dominio": "portais.niteroi.rj.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-niteroi"
+      ]
+    },
+    {
+      "url": "https://portal-adm.campinas.sp.gov.br/servico/itbi-certidao-de-valor-venal",
+      "nome": "Prefeitura de Campinas: ITBI, certidão de valor venal",
+      "dominio": "portal-adm.campinas.sp.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/certidao-de-valor-venal"
       ]
     },
     {
@@ -25241,6 +25313,14 @@
       "dominio": "saudadedoiguacu.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-saudade-do-iguacu"
+      ]
+    },
+    {
+      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo&acao=pesquisar&livre=%40CNOT%3D%27018919%27",
+      "nome": "STJ: Informativo nº 730, Tema 1113",
+      "dominio": "scon.stj.jus.br",
+      "citadaEm": [
+        "https://hathdata.com/itbi"
       ]
     },
     {
@@ -42731,7 +42811,8 @@
       "dominio": "www.fazenda.niteroi.rj.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-niteroi",
-        "https://hathdata.com/api-cnd-niteroi"
+        "https://hathdata.com/api-cnd-niteroi",
+        "https://hathdata.com/certidao-de-nao-inscricao-municipal"
       ]
     },
     {
@@ -44935,6 +45016,14 @@
       ]
     },
     {
+      "url": "https://www.gov.br/pt-br/noticias/financas-impostos-e-gestao-publica/2020/01/cai-exigencia-de-licencas-e-alvaras-para-atividades-de-baixo-risco-no-pais",
+      "nome": "Governo Federal: dispensa de licenças e alvarás para atividades de baixo risco",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/alvara-de-funcionamento"
+      ]
+    },
+    {
       "url": "https://www.gov.br/pt-br/servicos-estaduais/servico_estadual?id=14275",
       "nome": "gov.br: Consultar Veículo por placa (Detran-PE)",
       "dominio": "www.gov.br",
@@ -45228,7 +45317,8 @@
       "nome": "gov.br: Emitir certidão de regularidade fiscal de obra",
       "dominio": "www.gov.br",
       "citadaEm": [
-        "https://hathdata.com/cnd-federal"
+        "https://hathdata.com/cnd-federal",
+        "https://hathdata.com/habite-se"
       ]
     },
     {
@@ -45503,6 +45593,14 @@
       ]
     },
     {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/construcao-civil/terminada",
+      "nome": "Receita Federal: já terminei minha obra",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/habite-se"
+      ]
+    },
+    {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/restituicao",
       "nome": "Receita Federal: Como obter a restituição",
       "dominio": "www.gov.br",
@@ -45598,6 +45696,14 @@
       "dominio": "www.gov.br",
       "citadaEm": [
         "https://hathdata.com/cartao-cnpj"
+      ]
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj/solicitacao-de-atos-perante-o-cnpj-por-meio-da-internet/baixa-de-inscricao-de-estabelecimento-matriz",
+      "nome": "Receita Federal: baixa de inscrição de estabelecimento matriz",
+      "dominio": "www.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/baixa-de-inscricao-municipal"
       ]
     },
     {
@@ -48844,7 +48950,8 @@
       "nome": "Prefeitura de Jacareí: Certidão de não cadastro mobiliário",
       "dominio": "www.jacarei.sp.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-jacarei"
+        "https://hathdata.com/certidao-negativa-municipal-jacarei",
+        "https://hathdata.com/certidao-de-nao-inscricao-municipal"
       ]
     },
     {
@@ -71488,7 +71595,18 @@
         "https://hathdata.com/certidao-negativa-municipal-chapadinha",
         "https://hathdata.com/certidao-negativa-municipal-olimpia",
         "https://hathdata.com/certidao-negativa-municipal-uniao-da-vitoria",
-        "https://hathdata.com/certidao-negativa-municipal-tramandai"
+        "https://hathdata.com/certidao-negativa-municipal-tramandai",
+        "https://hathdata.com/divida-ativa-municipal",
+        "https://hathdata.com/itbi",
+        "https://hathdata.com/certidao-de-valor-venal"
+      ]
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html",
+      "nome": "Câmara dos Deputados: Lei nº 6.015/1973 atualizada, arts. 246 e 247-A",
+      "dominio": "www2.camara.leg.br",
+      "citadaEm": [
+        "https://hathdata.com/habite-se"
       ]
     },
     {
@@ -71552,6 +71670,14 @@
       "citadaEm": [
         "https://hathdata.com/risco-de-fornecedor-em-recuperacao-judicial",
         "https://hathdata.com/recuperacao-judicial-empresa"
+      ]
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2007/lei-11598-3-dezembro-2007-565460-normaatualizada-pl.html",
+      "nome": "Câmara dos Deputados: Lei nº 11.598/2007 atualizada (Redesim), art. 6º-A",
+      "dominio": "www2.camara.leg.br",
+      "citadaEm": [
+        "https://hathdata.com/alvara-de-funcionamento"
       ]
     },
     {
@@ -71679,7 +71805,10 @@
         "https://hathdata.com/certidao-negativa-municipal-rolandia",
         "https://hathdata.com/certidao-negativa-municipal-palmeira-dos-indios",
         "https://hathdata.com/consulta-mei-pelo-cnpj",
-        "https://hathdata.com/simples-nacional-do-fornecedor"
+        "https://hathdata.com/simples-nacional-do-fornecedor",
+        "https://hathdata.com/baixa-de-inscricao-municipal",
+        "https://hathdata.com/alvara-de-funcionamento",
+        "https://hathdata.com/habite-se"
       ]
     },
     {

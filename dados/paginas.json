@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção das páginas públicas do hathdata.com, com título, tipo, data e as consultas que cada uma atende.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-28",
-  "total": 2958,
+  "geradoEm": "2026-12-29",
+  "total": 2966,
   "selecao": true,
   "plataforma": {
-    "consultas": 20012,
+    "consultas": 20047,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
@@ -20,7 +20,7 @@
     "consulta por órgão": 647,
     "consulta: comarca do TJMG": 1,
     "guia de cidade": 579,
-    "guia e página de produto": 174,
+    "guia e página de produto": 182,
     "home": 1,
     "integração Omie": 7,
     "integração RD Station CRM": 22,
@@ -13319,9 +13319,9 @@
     {
       "url": "https://hathdata.com/consultas",
       "tipo": "catálogo de consultas",
-      "titulo": "Catálogo de coletas: 20012+ consultas oficiais por CNPJ",
+      "titulo": "Catálogo de coletas: 20047+ consultas oficiais por CNPJ",
       "h1": "Consultas por órgão, renovadas antes de vencer",
-      "descricao": "20012+ consultas oficiais coletadas por automação em órgãos públicos, 19862+ com documento em PDF emitido na própria fonte e 168.249+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
+      "descricao": "20047+ consultas oficiais coletadas por automação em órgãos públicos, 19876+ com documento em PDF emitido na própria fonte e 168.418+ atributos retornados, nos 27 estados. Busque por órgão, categoria, estado e abrangência.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -25837,6 +25837,15 @@
       ]
     },
     {
+      "url": "https://hathdata.com/alvara-de-funcionamento",
+      "tipo": "guia e página de produto",
+      "titulo": "Alvará de funcionamento: consulta, dispensa e validade",
+      "h1": "Alvará de funcionamento: quem precisa e como consultar",
+      "descricao": "Quem precisa de alvará de funcionamento, quando a atividade é dispensada, como consultar o alvará de uma empresa pelo CNPJ e o que conferir no documento.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/analise-de-concorrente-em-licitacao",
       "tipo": "guia e página de produto",
       "titulo": "Análise de concorrentes em licitação pelo CNPJ",
@@ -25906,6 +25915,15 @@
       "h1": "Averbação premonitória: a execução escrita na matrícula",
       "descricao": "Averbação premonitória é a anotação da execução na matrícula do imóvel ou no registro do veículo (CPC, art. 828). Como pedir, prazos de 10 dias, efeito contra a venda e como achar a matrícula do devedor.",
       "atualizadoEm": "2026-12-16",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/baixa-de-inscricao-municipal",
+      "tipo": "guia e página de produto",
+      "titulo": "Baixa de inscrição municipal: como pedir a certidão",
+      "h1": "Baixa de inscrição municipal: fechar o CNPJ não basta",
+      "descricao": "Fechou a empresa ou mudou de cidade? Veja como dar baixa na inscrição municipal, por que o CNPJ baixado não basta e como emitir a certidão de baixa.",
+      "atualizadoEm": "2026-12-28",
       "consultas": []
     },
     {
@@ -26023,6 +26041,24 @@
       "h1": "Certidão de falência: onde tirar e quando ela é exigida",
       "descricao": "A certidão negativa de falência é emitida pelo Tribunal de Justiça da sede da empresa e mostra pedidos de falência e recuperação judicial. Onde tirar em cada estado, quando a licitação exige e como automatizar.",
       "atualizadoEm": "2026-12-14",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-de-nao-inscricao-municipal",
+      "tipo": "guia e página de produto",
+      "titulo": "Certidão de não inscrição municipal: quando pedir",
+      "h1": "Certidão de não inscrição municipal: a prova de quem não tem cadastro",
+      "descricao": "",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/certidao-de-valor-venal",
+      "tipo": "guia e página de produto",
+      "titulo": "Certidão de valor venal: para que serve e como emitir",
+      "h1": "Certidão de valor venal: quanto a prefeitura diz que o imóvel vale",
+      "descricao": "A certidão de valor venal mostra quanto a prefeitura atribui ao imóvel. Veja como emitir, onde ela é pedida e por que esse valor difere do preço de mercado.",
+      "atualizadoEm": "2026-12-28",
       "consultas": []
     },
     {
@@ -26728,6 +26764,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/divida-ativa-municipal",
+      "tipo": "guia e página de produto",
+      "titulo": "Dívida ativa municipal: como consultar na prefeitura",
+      "h1": "Dívida ativa municipal: onde consultar e o que fazer",
+      "descricao": "",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/duc-prefeitura-sp",
       "tipo": "guia e página de produto",
       "titulo": "DUC prefeitura SP: débitos e certidões automáticas",
@@ -26890,6 +26935,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/habite-se",
+      "tipo": "guia e página de produto",
+      "titulo": "Habite-se: o que é, como pedir e como averbar",
+      "h1": "Habite-se: da vistoria à matrícula do imóvel",
+      "descricao": "O habite-se atesta que a obra foi concluída conforme o projeto. Veja como pedir na prefeitura, regularizar a obra na Receita e averbar no cartório.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/homologacao-de-fornecedores-passo-a-passo",
       "tipo": "guia e página de produto",
       "titulo": "Homologação de fornecedores: passo a passo e checklist",
@@ -26926,6 +26980,15 @@
       "consultas": []
     },
     {
+      "url": "https://hathdata.com/itbi",
+      "tipo": "guia e página de produto",
+      "titulo": "ITBI: quem paga, como calcular e provar a quitação",
+      "h1": "ITBI: quem paga, como se calcula e como provar",
+      "descricao": "O que é o ITBI, qual valor entra na conta depois da LC 227/2026, como contestar o valor da prefeitura e como emitir a certidão de quitação para o cartório.",
+      "atualizadoEm": "2026-12-28",
+      "consultas": []
+    },
+    {
       "url": "https://hathdata.com/kit-de-homologacao",
       "tipo": "guia e página de produto",
       "titulo": "Kit de homologação da Hath Data: segurança e LGPD",
@@ -26959,6 +27022,15 @@
       "h1": "Lei Anticorrupção e fornecedores: quando o ato do terceiro vira problema seu",
       "descricao": "Lei 12.846/2013 e fornecedores: responsabilidade objetiva por ato de terceiro, Decreto 11.129/2022 art. 57, CEIS, CNEP e acordos de leniência pelo CNPJ.",
       "atualizadoEm": "2026-11-22",
+      "consultas": []
+    },
+    {
+      "url": "https://hathdata.com/licenca-sanitaria",
+      "tipo": "guia e página de produto",
+      "titulo": "Licença sanitária: quem precisa e como consultar",
+      "h1": "Licença sanitária: quem precisa e como conferir",
+      "descricao": "O que é a licença sanitária, quem precisa dela, como o grau de risco decide se há inspeção antes de abrir e como conferir a licença de um fornecedor.",
+      "atualizadoEm": "2026-12-28",
       "consultas": []
     },
     {
@@ -27407,7 +27479,7 @@
       "tipo": "home",
       "titulo": "Hath Data | Coleta de dados ao vivo em órgãos públicos, sob demanda",
       "h1": "A inteligência do tempo real direto na sua operação.",
-      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 20.012+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
+      "descricao": "Certidões, cadastros e processos públicos coletados na fonte, sem ninguém abrir portal. A Hath Data não armazena cópias paradas: os robôs vão ao órgão oficial, coletam na fonte em 20.047+ consultas, emitem o documento em PDF na própria fonte e entregam estruturado no seu ERP, CRM ou por API.",
       "atualizadoEm": null,
       "consultas": []
     },
@@ -27479,7 +27551,7 @@
       "tipo": "integração RD Station CRM",
       "titulo": "Integração RD Station CRM: dados do cliente em 1 clique",
       "h1": "Integração RD Station CRM: a ficha completa do cliente em 1 clique",
-      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 20.012+ consultas.",
+      "descricao": "Integração do RD Station CRM com a Hath Data: conecte em um clique e cada negociação ganha a ficha completa do cliente, com cadastro, certidões, processos e sanções de fontes oficiais. Preenchimento automático, funil organizado e 20.047+ consultas.",
       "atualizadoEm": "2026-10-15",
       "consultas": []
     },

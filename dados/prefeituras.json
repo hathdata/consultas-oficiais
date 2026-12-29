@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção de prefeituras atendidas, com a guia da cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-28",
+  "geradoEm": "2026-12-29",
   "total": 429,
   "selecao": true,
   "plataforma": {
-    "consultas": 20012,
+    "consultas": 20047,
     "prefeituras": 2446,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
