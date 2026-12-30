@@ -1,6 +1,6 @@
 # Seleção aberta do catálogo de consultas
 
-A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura nos 27 estados. Este arquivo é uma seleção, com 812 consultas a órgãos oficiais pelo documento da empresa, por esfera e órgão. Atualizado em 29/12/2026. Catálogo da plataforma: [hathdata.com/consultas](https://hathdata.com/consultas). Com busca e filtro: [página da seleção](https://hathdata.github.io/consultas-oficiais/consultas.html).
+A plataforma da Hath Data tem 21.694+ consultas, 2.580 prefeituras e cobertura nos 27 estados. Este arquivo é uma seleção, com 809 consultas a órgãos oficiais pelo documento da empresa, por esfera e órgão. Atualizado em 30/12/2026. Catálogo da plataforma: [hathdata.com/consultas](https://hathdata.com/consultas). Com busca e filtro: [página da seleção](https://hathdata.github.io/consultas-oficiais/consultas.html).
 
 
 ## Federal (135)
@@ -456,7 +456,7 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | --- | --- | --- | --- |
 | TCE / SP / Certidão de Apenados | SP | CNPJ | sob demanda |
 
-## Municipal (296)
+## Municipal (293)
 
 
 ### Prefeitura
@@ -498,7 +498,6 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | Prefeitura / GO / Anápolis / Certidão Negativa de Débitos | GO | CNPJ | sob demanda |
 | Prefeitura / GO / Aparecida de Goiânia / Certidão Negativa de Débitos | GO | CNPJ | sob demanda |
 | [Prefeitura / GO / Campos Verdes / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-campos-verdes) | GO | CNPJ | em produção |
-| Prefeitura / GO / Catalão / Certidão Negativa de Débitos | GO | CNPJ | sob demanda |
 | [Prefeitura / GO / Firminópolis / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-firminopolis) | GO | CNPJ | sob demanda |
 | [Prefeitura / GO / Goiânia / Certidão Conjunta de Débitos Mobiliários (CAE)](https://hathdata.com/api-goiania-certidao-de-debitos-do-cae) | GO | Inscrição CAE | em produção |
 | [Prefeitura / GO / Goiânia / Certidão Negativa de Débitos](https://hathdata.com/api-goiania-regularidade-fiscal) | GO | CNPJ | em produção |
@@ -518,7 +517,6 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | [Prefeitura / GO / Goiânia / Validação de Certidão](https://hathdata.com/api-goiania-validar-certidao) | GO | CNPJ | em produção |
 | [Prefeitura / GO / Itumbiara / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-itumbiara) | GO | CNPJ | em produção |
 | [Prefeitura / GO / Jataí / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-jatai) | GO | CNPJ | em produção |
-| [Prefeitura / GO / Morrinhos / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-morrinhos-go) | GO | CNPJ | sob demanda |
 | [Prefeitura / GO / Rio Verde / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-rio-verde) | GO | CNPJ | em produção |
 | [Prefeitura / GO / Uruaçu / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-uruacu) | GO | CNPJ | sob demanda |
 | [Prefeitura / MA / Balsas / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-balsas) | MA | CNPJ | em produção |
@@ -526,22 +524,22 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | [Prefeitura / MA / São Luís / Certidão do Imóvel (inscrição imobiliária)](https://hathdata.com/api-sao-luis-certidao-de-imovel) | MA | Inscrição imobiliária | em produção |
 | [Prefeitura / MA / São Luís / Validação de Certidão](https://hathdata.com/api-sao-luis-validar-certidao) | MA | CNPJ | em produção |
 | [Prefeitura / MG / Araújos / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-araujos) | MG | CNPJ | sob demanda |
-| [Prefeitura / MG / Belo Horizonte / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-belo-horizonte) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Belo Horizonte / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-belo-horizonte) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Belo Horizonte / Certidão de Quitação de IPTU e Taxas](https://hathdata.com/api-iptu-belo-horizonte) | MG | Índice cadastral | em produção |
-| [Prefeitura / MG / Betim / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-betim) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Betim / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-betim) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Contagem / Autenticidade da Certidão Negativa](https://hathdata.com/api-contagem-validar-certidao) | MG | Ano, Número, Código | em produção |
-| [Prefeitura / MG / Contagem / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-contagem) | MG | CNPJ | em produção |
-| [Prefeitura / MG / Divinópolis / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-divinopolis) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Contagem / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-contagem) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Divinópolis / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-divinopolis) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Itaguara / Certidão Negativa de Econômico](https://hathdata.com/api-cnd-itaguara) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Itaúna / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-itauna) | MG | CNPJ | em produção |
 | Prefeitura / MG / Janaúba / Certidão Negativa de Débitos | MG | CNPJ | sob demanda |
 | [Prefeitura / MG / Juatuba / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-juatuba) | MG | CNPJ | sob demanda |
 | [Prefeitura / MG / Luz / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-luz) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Montes Claros / Autenticidade da CND](https://hathdata.com/api-montes-claros-validar-certidao) | MG | Ano, Número, Código de autenticidade | em produção |
-| [Prefeitura / MG / Montes Claros / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-montes-claros) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Montes Claros / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-montes-claros) | MG | CNPJ | em produção |
 | Prefeitura / MG / Nova Serrana / Certidão Negativa de Débitos | MG | CNPJ | sob demanda |
 | [Prefeitura / MG / Pará de Minas / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-para-de-minas) | MG | CNPJ | em produção |
-| [Prefeitura / MG / Ribeirão das Neves / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-ribeirao-das-neves) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Ribeirão das Neves / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-ribeirao-das-neves) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Santa Vitória / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-santa-vitoria) | MG | CNPJ | sob demanda |
 | [Prefeitura / MG / Santana do Paraíso / Alvará de Localização e Funcionamento](https://hathdata.com/api-santana-do-paraiso-alvara) | MG | CNPJ | em produção |
 | [Prefeitura / MG / Santana do Paraíso / Autenticidade de Documento](https://hathdata.com/api-santana-do-paraiso-validar-certidao) | MG | Chave de autenticidade | em produção |
@@ -550,8 +548,8 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | [Prefeitura / MG / Três Pontas / Autenticidade da CND](https://hathdata.com/api-tres-pontas-validar-certidao) | MG | Número/ano | em produção |
 | [Prefeitura / MG / Três Pontas / Certidão de Débitos do Cadastro Econômico](https://hathdata.com/api-tres-pontas-certidao-economica) | MG | Cadastro econômico | em produção |
 | [Prefeitura / MG / Três Pontas / Certidão de Débitos do Imóvel](https://hathdata.com/api-tres-pontas-certidao-de-imovel) | MG | Cadastro imobiliário, Inscrição imobiliária | em produção |
-| [Prefeitura / MG / Uberaba / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-uberaba) | MG | CNPJ | em produção |
-| [Prefeitura / MG / Uberlândia / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-uberlandia) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Uberaba / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-uberaba) | MG | CNPJ | em produção |
+| [Prefeitura / MG / Uberlândia / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-uberlandia) | MG | CNPJ | em produção |
 | [Prefeitura / MS / Campo Grande / NFS-e (Nota Fiscal Eletrônica de Serviços)](https://hathdata.com/api-cnd-campo-grande-ms) | MS | CNPJ prestador, Número nota | em produção |
 | [Prefeitura / MS / Chapadão do Sul / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-chapadao-do-sul) | MS | CNPJ | em produção |
 | [Prefeitura / MS / Mundo Novo / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-mundo-novo-ms) | MS | CNPJ | em produção |
@@ -608,29 +606,29 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | [Prefeitura / PE / Recife / Informações Cadastrais (mercantil)](https://hathdata.com/api-recife-informacoes-cadastrais) | PE | Inscrição mercantil | em produção |
 | Prefeitura / PE / Recife / NFS-e (Nota Fiscal Eletrônica de Serviços) | PE | CNPJ | em produção |
 | [Prefeitura / PR / Cascavel / Autenticidade da CND](https://hathdata.com/api-cascavel-validar-certidao) | PR | Número/ano | em produção |
-| [Prefeitura / PR / Cascavel / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-cascavel) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Cascavel / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-cascavel) | PR | CNPJ | em produção |
 | [Prefeitura / PR / Cascavel / Certidão Negativa de Débitos do Cadastro Econômico](https://hathdata.com/api-cascavel-certidao-economica) | PR | Cadastro econômico | em produção |
 | [Prefeitura / PR / Colombo / Autenticidade da CND](https://hathdata.com/api-colombo-validar-certidao) | PR | Número/ano | em produção |
-| [Prefeitura / PR / Colombo / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-colombo) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Colombo / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-colombo) | PR | CNPJ | em produção |
 | [Prefeitura / PR / Colombo / Certidão Negativa de Débitos do Cadastro Econômico](https://hathdata.com/api-colombo-certidao-economica) | PR | Cadastro econômico | em produção |
 | [Prefeitura / PR / Colombo / Certidão Negativa de Débitos do Imóvel](https://hathdata.com/api-colombo-certidao-de-imovel) | PR | Cadastro imobiliário, Inscrição imobiliária | em produção |
-| [Prefeitura / PR / Curitiba / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-curitiba) | PR | CNPJ | em produção |
-| [Prefeitura / PR / Foz do Iguaçu / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-foz-do-iguacu) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Curitiba / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-curitiba) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Foz do Iguaçu / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-foz-do-iguacu) | PR | CNPJ | em produção |
 | [Prefeitura / PR / Foz do Iguaçu / Validação de Certidão](https://hathdata.com/api-foz-do-iguacu-validar-certidao) | PR | Código autenticador | em produção |
 | Prefeitura / PR / Francisco Beltrão / Certidão Negativa de Débitos | PR | CNPJ, Preferencia emissão | sob demanda |
 | [Prefeitura / PR / Guarapuava / Autenticidade da CND](https://hathdata.com/api-guarapuava-validar-certidao) | PR | Número/ano | em produção |
 | [Prefeitura / PR / Guarapuava / Certidão Imobiliária](https://hathdata.com/api-guarapuava-certidao-de-imovel) | PR | Cadastro imobiliário, Inscrição imobiliária | em produção |
-| [Prefeitura / PR / Guarapuava / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-guarapuava) | PR | CNPJ | em produção |
-| [Prefeitura / PR / Londrina / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-londrina) | PR | CNPJ | em produção |
-| [Prefeitura / PR / Maringá / Certidão Negativa de Débitos (Contribuinte)](https://hathdata.com/certidao-negativa-municipal-maringa) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Guarapuava / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-guarapuava) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Londrina / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-londrina) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Maringá / Certidão Negativa de Débitos (Contribuinte)](https://hathdata.com/api-cnd-maringa) | PR | CNPJ | em produção |
 | [Prefeitura / PR / Maringá / Validação de Certidão](https://hathdata.com/api-maringa-validar-certidao) | PR | Código de autenticação | em produção |
-| [Prefeitura / PR / Paranaguá / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-paranagua) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Paranaguá / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-paranagua) | PR | CNPJ | em produção |
 | [Prefeitura / PR / Paranaguá / Validação de Certidão](https://hathdata.com/api-paranagua-validar-certidao) | PR | Código autenticador | em produção |
-| [Prefeitura / PR / Ponta Grossa / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-ponta-grossa) | PR | CNPJ | em produção |
+| [Prefeitura / PR / Ponta Grossa / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-ponta-grossa) | PR | CNPJ | em produção |
 | [Prefeitura / PR / Ponta Grossa / Validação de Certidão](https://hathdata.com/api-ponta-grossa-validar-certidao) | PR | Código de autenticidade | em produção |
 | [Prefeitura / PR / São José dos Pinhais / Autenticidade de Certidão](https://hathdata.com/api-sao-jose-dos-pinhais-validar-certidao) | PR | Chave de autenticação (HASH) | em produção |
 | [Prefeitura / PR / São José dos Pinhais / Certidão Imobiliária](https://hathdata.com/api-sao-jose-dos-pinhais-certidao-de-imovel) | PR | Inscrição do imóvel, Exercício | em produção |
-| [Prefeitura / PR / São José dos Pinhais / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-sao-jose-dos-pinhais) | PR | CNPJ | em produção |
+| [Prefeitura / PR / São José dos Pinhais / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-sao-jose-dos-pinhais) | PR | CNPJ | em produção |
 | [Prefeitura / PR / São José dos Pinhais / Certidão Socioeconômica](https://hathdata.com/api-sao-jose-dos-pinhais-certidao-socioeconomica) | PR | CNPJ, Inscrição municipal | em produção |
 | [Prefeitura / PR / Telêmaco Borba / Autenticidade de Certidão Negativa de Débitos](https://hathdata.com/api-telemaco-borba-validar-certidao) | PR | Número/ano | em produção |
 | [Prefeitura / PR / Telêmaco Borba / Certidão de Débito do Imóvel](https://hathdata.com/api-telemaco-borba-certidao-de-imovel) | PR | Cadastro imobiliário, Inscrição imobiliária | em produção |
@@ -641,13 +639,12 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | [Prefeitura / RJ / Itaguaí / Verificação de Autenticidade](https://hathdata.com/api-itaguai-validar-certidao) | RJ | CNPJ | em produção |
 | [Prefeitura / RJ / Niterói / Autenticidade da Certidão](https://hathdata.com/api-niteroi-validar-certidao) | RJ | Número, Código de autenticidade | em produção |
 | [Prefeitura / RJ / Rio de Janeiro / Autenticidade da Certidão de Dívida Ativa (PGM)](https://hathdata.com/api-rio-de-janeiro-validar-certidao-divida-ativa) | RJ | Código de controle | em produção |
+| [Prefeitura / RJ / Rio de Janeiro / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-rio-de-janeiro) | RJ | CNPJ | em produção |
 | [Prefeitura / RJ / Rio de Janeiro / Certidão de Situação Fiscal do ISS](https://hathdata.com/api-cnd-rio-de-janeiro-iss) | RJ | CNPJ, E-mail | em produção |
 | Prefeitura / RJ / Rio de Janeiro / NFS-e (Nota Fiscal Eletrônica de Serviços) | RJ | CNPJ | em produção |
 | [Prefeitura / RN / Natal / Validar Certidão (Fazenda, Imóvel, Baixa e CADIN)](https://hathdata.com/api-natal-validar-certidao) | RN | Número, Código de validação | em produção |
 | [Prefeitura / RN / Touros / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-touros) | RN | CNPJ | em produção |
-| [Prefeitura / RS / Canela / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-canela) | RS | CNPJ | sob demanda |
 | [Prefeitura / RS / Caxias do Sul / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-caxias-do-sul) | RS | CNPJ | em produção |
-| Prefeitura / RS / Montenegro / Certidão Negativa de Débitos | RS | CNPJ | sob demanda |
 | [Prefeitura / RS / Porto Alegre / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-porto-alegre) | RS | CNPJ | em produção |
 | [Prefeitura / RS / Porto Alegre / Comprovante de Inscrição do ISSQN](https://hathdata.com/api-cnd-porto-alegre) | RS | CNPJ | em produção |
 | Prefeitura / RS / Santa Cruz do Sul / Certidão Negativa de Débitos | RS | CNPJ | sob demanda |
@@ -674,7 +671,7 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | [Prefeitura / SC / Imbituba / Autenticidade de Certidão](https://hathdata.com/api-imbituba-validar-certidao) | SC | Número/ano | em produção |
 | [Prefeitura / SC / Itajaí / Consulta Validade CND](https://hathdata.com/api-itajai-validar-certidao) | SC | Número/ano, Chave de controle | em produção |
 | [Prefeitura / SC / Jaraguá do Sul / Validação de Certidão](https://hathdata.com/api-jaragua-do-sul-validar-certidao) | SC | Código de controle | em produção |
-| [Prefeitura / SC / Joinville / Certidão Negativa de Débitos](https://hathdata.com/certidao-negativa-municipal-joinville) | SC | CNPJ | em produção |
+| [Prefeitura / SC / Joinville / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-joinville) | SC | CNPJ | em produção |
 | [Prefeitura / SC / Lages / Certidão Negativa de Débitos](https://hathdata.com/api-cnd-lages) | SC | CNPJ | em produção |
 | [Prefeitura / SC / Lages / Validação de Certidão](https://hathdata.com/api-lages-validar-certidao) | SC | Código de controle | em produção |
 | [Prefeitura / SC / Laguna / Validação de Documentos](https://hathdata.com/api-laguna-validar-certidao) | SC | Código de controle | em produção |
@@ -750,7 +747,7 @@ A plataforma da Hath Data tem 20.047+ consultas, 2.446 prefeituras e cobertura n
 | Prefeitura / SP / São Paulo / CADIN | SP | CNPJ | em produção |
 | Prefeitura / SP / São Paulo / CCM | SP | CNPJ | em produção |
 | Prefeitura / SP / São Paulo / CPOM | SP | CNPJ | em produção |
-| Prefeitura / SP / São Paulo / Certidão Tributária Mobiliária | SP | CNPJ | em produção |
+| [Prefeitura / SP / São Paulo / Certidão Tributária Mobiliária](https://hathdata.com/api-cnd-sao-paulo) | SP | CNPJ | em produção |
 | Prefeitura / SP / São Paulo / Certidão de Dados Cadastrais do Imóvel | SP | CNPJ do login | em produção |
 | [Prefeitura / SP / São Paulo / Dívida Ativa (CCM)](https://hathdata.com/api-sao-paulo-divida-ativa) | SP | CCM | em produção |
 | Prefeitura / SP / São Paulo / Emissão Parcela Simples Nacional | SP | CNPJ, Número parcela | em produção |

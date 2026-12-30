@@ -2,12 +2,12 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-29",
-  "total": 8349,
+  "geradoEm": "2026-12-30",
+  "total": 8471,
   "selecao": true,
   "plataforma": {
-    "consultas": 20047,
-    "prefeituras": 2446,
+    "consultas": 21634,
+    "prefeituras": 2580,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
   },
@@ -639,6 +639,14 @@
       ]
     },
     {
+      "url": "https://almirantetamandaredosul.rs.gov.br/",
+      "nome": "Prefeitura de Almirante Tamandaré do Sul (RS)",
+      "dominio": "almirantetamandaredosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-almirante-tamandare-do-sul"
+      ]
+    },
+    {
       "url": "https://altamira.pa.gov.br/",
       "nome": "Prefeitura de Altamira (PA)",
       "dominio": "altamira.pa.gov.br",
@@ -980,6 +988,22 @@
       "dominio": "antecedentes.pc.pa.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-pc-pa-antecedentes"
+      ]
+    },
+    {
+      "url": "https://antecedentes.pc.pb.gov.br/EmitirAAC",
+      "nome": "Polícia Civil da Paraíba: emitir atestado",
+      "dominio": "antecedentes.pc.pb.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-pc-pb-antecedentes"
+      ]
+    },
+    {
+      "url": "https://antecedentes.sejusp.ms.gov.br/pages/MasterPages/IUPrincipal.aspx",
+      "nome": "Governo de MS: Antecedente Criminal",
+      "dominio": "antecedentes.sejusp.ms.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-pc-ms-antecedentes"
       ]
     },
     {
@@ -29144,6 +29168,14 @@
       ]
     },
     {
+      "url": "https://sistemas.sspds.ce.gov.br/AtestadoAntecedentes/",
+      "nome": "SSPDS CE: Atestado de Antecedentes Criminais",
+      "dominio": "sistemas.sspds.ce.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-pc-ce-antecedentes"
+      ]
+    },
+    {
       "url": "https://sistemas.tjam.jus.br/certidaounica/",
       "nome": "TJAM: Certidão Unificada",
       "dominio": "sistemas.tjam.jus.br",
@@ -33141,6 +33173,14 @@
       ]
     },
     {
+      "url": "https://www.alpestre.rs.gov.br/",
+      "nome": "Prefeitura de Alpestre (RS)",
+      "dominio": "www.alpestre.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-alpestre"
+      ]
+    },
+    {
       "url": "https://www.altafloresta.mt.gov.br/",
       "nome": "Prefeitura de Alta Floresta: site oficial",
       "dominio": "www.altafloresta.mt.gov.br",
@@ -33203,6 +33243,14 @@
       "dominio": "www.altoalegre.rr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-alto-alegre-rr"
+      ]
+    },
+    {
+      "url": "https://www.altoalegre.rs.gov.br/",
+      "nome": "Prefeitura de Alto Alegre (RS)",
+      "dominio": "www.altoalegre.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-alto-alegre"
       ]
     },
     {
@@ -33683,6 +33731,14 @@
       "dominio": "www.andradina.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-andradina"
+      ]
+    },
+    {
+      "url": "https://www.andredarocha.rs.gov.br/",
+      "nome": "Prefeitura de André da Rocha (RS)",
+      "dominio": "www.andredarocha.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-andre-da-rocha"
       ]
     },
     {
@@ -34711,6 +34767,14 @@
       ]
     },
     {
+      "url": "https://www.aurea.rs.gov.br/",
+      "nome": "Prefeitura de Áurea (RS)",
+      "dominio": "www.aurea.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-aurea"
+      ]
+    },
+    {
       "url": "https://www.aurelinoleal.ba.gov.br/",
       "nome": "Prefeitura de Aurelino Leal (BA)",
       "dominio": "www.aurelinoleal.ba.gov.br",
@@ -34724,6 +34788,14 @@
       "dominio": "www.auriflama.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-auriflama"
+      ]
+    },
+    {
+      "url": "https://www.aurilandia.go.gov.br/",
+      "nome": "Prefeitura de Aurilândia (GO)",
+      "dominio": "www.aurilandia.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-aurilandia"
       ]
     },
     {
@@ -35057,6 +35129,14 @@
       ]
     },
     {
+      "url": "https://www.baraodecotegipe.rs.gov.br/",
+      "nome": "Prefeitura de Barão de Cotegipe (RS)",
+      "dominio": "www.baraodecotegipe.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-barao-de-cotegipe"
+      ]
+    },
+    {
       "url": "https://www.baraodotriunfo.rs.gov.br/",
       "nome": "Prefeitura de Barão do Triunfo (RS)",
       "dominio": "www.baraodotriunfo.rs.gov.br",
@@ -35288,6 +35368,14 @@
       "dominio": "www.barradoribeiro.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-barra-do-ribeiro"
+      ]
+    },
+    {
+      "url": "https://www.barradorioazul.rs.gov.br/",
+      "nome": "Prefeitura de Barra do Rio Azul (RS)",
+      "dominio": "www.barradorioazul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-barra-do-rio-azul"
       ]
     },
     {
@@ -35880,6 +35968,14 @@
       ]
     },
     {
+      "url": "https://www.boavistadoburica.rs.gov.br/",
+      "nome": "Prefeitura de Boa Vista do Buricá (RS)",
+      "dominio": "www.boavistadoburica.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-boa-vista-do-burica"
+      ]
+    },
+    {
       "url": "https://www.boavistadotupim.ba.gov.br/",
       "nome": "Prefeitura de Boa Vista do Tupim (BA)",
       "dominio": "www.boavistadotupim.ba.gov.br",
@@ -36160,6 +36256,14 @@
       ]
     },
     {
+      "url": "https://www.bossoroca.rs.gov.br/",
+      "nome": "Prefeitura de Bossoroca (RS)",
+      "dominio": "www.bossoroca.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-bossoroca"
+      ]
+    },
+    {
       "url": "https://www.botelhos.mg.gov.br/",
       "nome": "Prefeitura de Botelhos (MG)",
       "dominio": "www.botelhos.mg.gov.br",
@@ -36230,6 +36334,14 @@
       "dominio": "www.bracodotrombudo.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-braco-do-trombudo"
+      ]
+    },
+    {
+      "url": "https://www.braga.rs.gov.br/",
+      "nome": "Prefeitura de Braga (RS)",
+      "dominio": "www.braga.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-braga"
       ]
     },
     {
@@ -36866,6 +36978,14 @@
       "dominio": "www.caiaponia.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-caiaponia"
+      ]
+    },
+    {
+      "url": "https://www.caibate.rs.gov.br/",
+      "nome": "Prefeitura de Caibaté (RS)",
+      "dominio": "www.caibate.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-caibate"
       ]
     },
     {
@@ -38289,6 +38409,14 @@
       ]
     },
     {
+      "url": "https://www.campinasdosul.rs.gov.br/",
+      "nome": "Prefeitura de Campinas do Sul (RS)",
+      "dominio": "www.campinasdosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-campinas-do-sul"
+      ]
+    },
+    {
       "url": "https://www.campinorte.go.gov.br/",
       "nome": "Prefeitura de Campinorte (GO)",
       "dominio": "www.campinorte.go.gov.br",
@@ -38620,6 +38748,14 @@
       ]
     },
     {
+      "url": "https://www.camposborges.rs.gov.br/",
+      "nome": "Prefeitura de Campos Borges (RS)",
+      "dominio": "www.camposborges.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-campos-borges"
+      ]
+    },
+    {
       "url": "https://www.camposlindos.to.gov.br/",
       "nome": "Prefeitura de Campos Lindos (TO)",
       "dominio": "www.camposlindos.to.gov.br",
@@ -38813,6 +38949,14 @@
       ]
     },
     {
+      "url": "https://www.candelaria.rs.gov.br/",
+      "nome": "Prefeitura de Candelária (RS)",
+      "dominio": "www.candelaria.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-candelaria"
+      ]
+    },
+    {
       "url": "https://www.candidomota.sp.gov.br/",
       "nome": "Prefeitura de Cândido Mota (SP)",
       "dominio": "www.candidomota.sp.gov.br",
@@ -39002,6 +39146,14 @@
       "dominio": "www.capaodacanoa.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-capao-da-canoa"
+      ]
+    },
+    {
+      "url": "https://www.capaodocipo.rs.gov.br/",
+      "nome": "Prefeitura de Capão do Cipó (RS)",
+      "dominio": "www.capaodocipo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-capao-do-cipo"
       ]
     },
     {
@@ -39397,6 +39549,22 @@
       ]
     },
     {
+      "url": "https://www.carlosbarbosa.rs.gov.br/",
+      "nome": "Prefeitura de Carlos Barbosa (RS)",
+      "dominio": "www.carlosbarbosa.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-carlos-barbosa"
+      ]
+    },
+    {
+      "url": "https://www.carlosgomes.rs.gov.br/",
+      "nome": "Prefeitura de Carlos Gomes (RS)",
+      "dominio": "www.carlosgomes.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-carlos-gomes"
+      ]
+    },
+    {
       "url": "https://www.carmo.rj.gov.br/",
       "nome": "Prefeitura de Carmo (RJ)",
       "dominio": "www.carmo.rj.gov.br",
@@ -39502,11 +39670,27 @@
       ]
     },
     {
+      "url": "https://www.casca.rs.gov.br/",
+      "nome": "Prefeitura de Casca (RS)",
+      "dominio": "www.casca.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-casca"
+      ]
+    },
+    {
       "url": "https://www.caseara.to.gov.br/",
       "nome": "Prefeitura de Caseara (TO)",
       "dominio": "www.caseara.to.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-caseara"
+      ]
+    },
+    {
+      "url": "https://www.caseiros.rs.gov.br/",
+      "nome": "Prefeitura de Caseiros (RS)",
+      "dominio": "www.caseiros.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-caseiros"
       ]
     },
     {
@@ -39523,6 +39707,14 @@
       "dominio": "www.cassiadoscoqueiros.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-cassia-dos-coqueiros"
+      ]
+    },
+    {
+      "url": "https://www.castelandia.go.gov.br/",
+      "nome": "Prefeitura de Castelândia (GO)",
+      "dominio": "www.castelandia.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-castelandia"
       ]
     },
     {
@@ -39571,6 +39763,14 @@
       "dominio": "www.cataguases.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-cataguases"
+      ]
+    },
+    {
+      "url": "https://www.catalao.go.gov.br/",
+      "nome": "Prefeitura de Catalão (GO)",
+      "dominio": "www.catalao.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-catalao"
       ]
     },
     {
@@ -39710,11 +39910,27 @@
       ]
     },
     {
+      "url": "https://www.cerrogrande.rs.gov.br/",
+      "nome": "Prefeitura de Cerro Grande (RS)",
+      "dominio": "www.cerrogrande.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-cerro-grande"
+      ]
+    },
+    {
       "url": "https://www.cerrograndedosul.rs.gov.br/",
       "nome": "Prefeitura de Cerro Grande do Sul (RS)",
       "dominio": "www.cerrograndedosul.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-cerro-grande-do-sul"
+      ]
+    },
+    {
+      "url": "https://www.cerrolargo.rs.gov.br/",
+      "nome": "Prefeitura de Cerro Largo (RS)",
+      "dominio": "www.cerrolargo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-cerro-largo"
       ]
     },
     {
@@ -39875,6 +40091,14 @@
       "dominio": "www.chorrocho.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-chorrocho"
+      ]
+    },
+    {
+      "url": "https://www.chuvisca.rs.gov.br/",
+      "nome": "Prefeitura de Chuvisca (RS)",
+      "dominio": "www.chuvisca.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-chuvisca"
       ]
     },
     {
@@ -40298,6 +40522,14 @@
       ]
     },
     {
+      "url": "https://www.colorado.rs.gov.br/",
+      "nome": "Prefeitura de Colorado (RS)",
+      "dominio": "www.colorado.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-colorado"
+      ]
+    },
+    {
       "url": "https://www.coloradodooeste.ro.gov.br/",
       "nome": "Prefeitura de Colorado do Oeste (RO)",
       "dominio": "www.coloradodooeste.ro.gov.br",
@@ -40495,6 +40727,14 @@
       "dominio": "www.conde.pb.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-conde-pb"
+      ]
+    },
+    {
+      "url": "https://www.condeuba.ba.gov.br/",
+      "nome": "Prefeitura de Condeúba (BA)",
+      "dominio": "www.condeuba.ba.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-condeuba"
       ]
     },
     {
@@ -40992,6 +41232,14 @@
       ]
     },
     {
+      "url": "https://www.cruzaltense.rs.gov.br/",
+      "nome": "Prefeitura de Cruzaltense (RS)",
+      "dominio": "www.cruzaltense.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-cruzaltense"
+      ]
+    },
+    {
       "url": "https://www.cruzdasalmas.ba.gov.br/",
       "nome": "Prefeitura de Cruz das Almas: site oficial",
       "dominio": "www.cruzdasalmas.ba.gov.br",
@@ -41372,6 +41620,14 @@
       ]
     },
     {
+      "url": "https://www.davidcanabarro.rs.gov.br/",
+      "nome": "Prefeitura de David Canabarro (RS)",
+      "dominio": "www.davidcanabarro.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-david-canabarro"
+      ]
+    },
+    {
       "url": "https://www.davinopolis.ma.gov.br/",
       "nome": "Prefeitura de Davinópolis (MA)",
       "dominio": "www.davinopolis.ma.gov.br",
@@ -41563,6 +41819,14 @@
       "dominio": "www.detran.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/multas-de-veiculos-da-empresa"
+      ]
+    },
+    {
+      "url": "https://www.dezesseisdenovembro.rs.gov.br/",
+      "nome": "Prefeitura de Dezesseis de Novembro (RS)",
+      "dominio": "www.dezesseisdenovembro.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-dezesseis-de-novembro"
       ]
     },
     {
@@ -41846,6 +42110,14 @@
       ]
     },
     {
+      "url": "https://www.domfeliciano.rs.gov.br/",
+      "nome": "Prefeitura de Dom Feliciano (RS)",
+      "dominio": "www.domfeliciano.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-dom-feliciano"
+      ]
+    },
+    {
       "url": "https://www.domingosmartins.es.gov.br/",
       "nome": "Prefeitura de Domingos Martins (ES)",
       "dominio": "www.domingosmartins.es.gov.br",
@@ -41923,6 +42195,14 @@
       "dominio": "www.doutorpedrinho.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-doutor-pedrinho"
+      ]
+    },
+    {
+      "url": "https://www.doutorricardo.rs.gov.br/",
+      "nome": "Prefeitura de Doutor Ricardo (RS)",
+      "dominio": "www.doutorricardo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-doutor-ricardo"
       ]
     },
     {
@@ -42160,6 +42440,14 @@
       ]
     },
     {
+      "url": "https://www.erebango.rs.gov.br/",
+      "nome": "Prefeitura de Erebango (RS)",
+      "dominio": "www.erebango.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-erebango"
+      ]
+    },
+    {
       "url": "https://www.erechim.rs.gov.br:8181/sys530/publico/certidoes/negativa-debitos.xhtml",
       "nome": "Prefeitura de Erechim: Serviços Online, Negativa de Débitos",
       "dominio": "www.erechim.rs.gov.br",
@@ -42184,6 +42472,14 @@
       ]
     },
     {
+      "url": "https://www.erechim.rs.gov.br/",
+      "nome": "Prefeitura de Erechim (RS)",
+      "dominio": "www.erechim.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-erechim"
+      ]
+    },
+    {
       "url": "https://www.ericocardoso.ba.gov.br/",
       "nome": "Prefeitura de Érico Cardoso (BA)",
       "dominio": "www.ericocardoso.ba.gov.br",
@@ -42197,6 +42493,14 @@
       "dominio": "www.ermo.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-ermo"
+      ]
+    },
+    {
+      "url": "https://www.ernestina.rs.gov.br/",
+      "nome": "Prefeitura de Ernestina (RS)",
+      "dominio": "www.ernestina.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ernestina"
       ]
     },
     {
@@ -42296,6 +42600,14 @@
       ]
     },
     {
+      "url": "https://www.espumoso.rs.gov.br/",
+      "nome": "Prefeitura de Espumoso (RS)",
+      "dominio": "www.espumoso.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-espumoso"
+      ]
+    },
+    {
       "url": "https://www.estancia.se.gov.br/",
       "nome": "Prefeitura Municipal de Estância",
       "dominio": "www.estancia.se.gov.br",
@@ -42366,6 +42678,14 @@
       "dominio": "www.esteio.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-esteio"
+      ]
+    },
+    {
+      "url": "https://www.esteio.rs.gov.br/",
+      "nome": "Prefeitura de Esteio (RS)",
+      "dominio": "www.esteio.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-esteio"
       ]
     },
     {
@@ -43232,6 +43552,14 @@
       ]
     },
     {
+      "url": "https://www.formosa.go.gov.br/",
+      "nome": "Prefeitura de Formosa (GO)",
+      "dominio": "www.formosa.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-formosa"
+      ]
+    },
+    {
       "url": "https://www.formosadaserranegra.ma.gov.br/",
       "nome": "Prefeitura de Formosa da Serra Negra (MA)",
       "dominio": "www.formosadaserranegra.ma.gov.br",
@@ -43448,6 +43776,14 @@
       ]
     },
     {
+      "url": "https://www.fredericowestphalen.rs.gov.br/",
+      "nome": "Prefeitura de Frederico Westphalen (RS)",
+      "dominio": "www.fredericowestphalen.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-frederico-westphalen"
+      ]
+    },
+    {
       "url": "https://www.freimiguelinho.pe.gov.br/",
       "nome": "Prefeitura de Frei Miguelinho (PE)",
       "dominio": "www.freimiguelinho.pe.gov.br",
@@ -43584,6 +43920,14 @@
       ]
     },
     {
+      "url": "https://www.gentil.rs.gov.br/",
+      "nome": "Prefeitura de Gentil (RS)",
+      "dominio": "www.gentil.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-gentil"
+      ]
+    },
+    {
       "url": "https://www.gentiodoouro.ba.gov.br/",
       "nome": "Prefeitura de Gentio do Ouro (BA)",
       "dominio": "www.gentiodoouro.ba.gov.br",
@@ -43613,6 +43957,14 @@
       "dominio": "www.giraudoponciano.al.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-girau-do-ponciano"
+      ]
+    },
+    {
+      "url": "https://www.girua.rs.gov.br/",
+      "nome": "Prefeitura de Giruá (RS)",
+      "dominio": "www.girua.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-girua"
       ]
     },
     {
@@ -43828,6 +44180,14 @@
       "dominio": "www.goias.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-goias-go"
+      ]
+    },
+    {
+      "url": "https://www.goiatuba.go.gov.br/",
+      "nome": "Prefeitura de Goiatuba (GO)",
+      "dominio": "www.goiatuba.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-goiatuba"
       ]
     },
     {
@@ -46147,6 +46507,14 @@
       ]
     },
     {
+      "url": "https://www.guabiju.rs.gov.br/",
+      "nome": "Prefeitura de Guabiju (RS)",
+      "dominio": "www.guabiju.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-guabiju"
+      ]
+    },
+    {
       "url": "https://www.guaicara.sp.gov.br/",
       "nome": "Prefeitura de Guaiçara (SP)",
       "dominio": "www.guaicara.sp.gov.br",
@@ -46824,6 +47192,14 @@
       ]
     },
     {
+      "url": "https://www.ibiruba.rs.gov.br/",
+      "nome": "Prefeitura de Ibirubá (RS)",
+      "dominio": "www.ibiruba.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ibiruba"
+      ]
+    },
+    {
       "url": "https://www.ibitiara.ba.gov.br/",
       "nome": "Prefeitura de Ibitiara (BA)",
       "dominio": "www.ibitiara.ba.gov.br",
@@ -46939,9 +47315,10 @@
     },
     {
       "url": "https://www.idnetbrasil.rr.gov.br/AtestadoWeb/pages/MasterPages/IUPrincipal.aspx",
-      "nome": "Polícia Civil de Roraima: Antecedentes Criminais",
+      "nome": "Governo de Roraima: Antecedente Criminal",
       "dominio": "www.idnetbrasil.rr.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-pc-rr-antecedentes",
         "https://hathdata.com/antecedentes-criminais-policia-civil"
       ]
     },
@@ -47132,6 +47509,14 @@
       ]
     },
     {
+      "url": "https://www.imbe.rs.gov.br/",
+      "nome": "Prefeitura de Imbé (RS)",
+      "dominio": "www.imbe.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-imbe"
+      ]
+    },
+    {
       "url": "https://www.imbuia.sc.gov.br/",
       "nome": "Prefeitura de Imbuia (SC)",
       "dominio": "www.imbuia.sc.gov.br",
@@ -47303,6 +47688,14 @@
       ]
     },
     {
+      "url": "https://www.independencia.rs.gov.br/",
+      "nome": "Prefeitura de Independência (RS)",
+      "dominio": "www.independencia.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-independencia"
+      ]
+    },
+    {
       "url": "https://www.indiana.sp.gov.br/",
       "nome": "Prefeitura de Indiana (SP)",
       "dominio": "www.indiana.sp.gov.br",
@@ -47348,6 +47741,22 @@
       "dominio": "www.iomere.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-iomere"
+      ]
+    },
+    {
+      "url": "https://www.ipameri.go.gov.br/",
+      "nome": "Prefeitura de Ipameri (GO)",
+      "dominio": "www.ipameri.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ipameri"
+      ]
+    },
+    {
+      "url": "https://www.ipatinga.mg.gov.br/",
+      "nome": "Prefeitura de Ipatinga (MG)",
+      "dominio": "www.ipatinga.mg.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ipatinga"
       ]
     },
     {
@@ -47456,6 +47865,14 @@
       ]
     },
     {
+      "url": "https://www.ipirangadosul.rs.gov.br/",
+      "nome": "Prefeitura de Ipiranga do Sul (RS)",
+      "dominio": "www.ipirangadosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ipiranga-do-sul"
+      ]
+    },
+    {
       "url": "https://www.ipixunadopara.pa.gov.br/",
       "nome": "Prefeitura de Ipixuna do Pará (PA)",
       "dominio": "www.ipixunadopara.pa.gov.br",
@@ -47517,6 +47934,14 @@
       "dominio": "www.iraceminha.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-iraceminha"
+      ]
+    },
+    {
+      "url": "https://www.irai.rs.gov.br/",
+      "nome": "Prefeitura de Iraí (RS)",
+      "dominio": "www.irai.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-irai"
       ]
     },
     {
@@ -47774,6 +48199,14 @@
       "dominio": "www.itacare.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-itacare"
+      ]
+    },
+    {
+      "url": "https://www.itacurubi.rs.gov.br/",
+      "nome": "Prefeitura de Itacurubi (RS)",
+      "dominio": "www.itacurubi.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-itacurubi"
       ]
     },
     {
@@ -48434,6 +48867,14 @@
       ]
     },
     {
+      "url": "https://www.itapuca.rs.gov.br/",
+      "nome": "Prefeitura de Itapuca (RS)",
+      "dominio": "www.itapuca.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-itapuca"
+      ]
+    },
+    {
       "url": "https://www.itapui.sp.gov.br/",
       "nome": "Prefeitura de Itapuí (SP)",
       "dominio": "www.itapui.sp.gov.br",
@@ -49048,6 +49489,14 @@
       "dominio": "www.jacutinga.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-jacutinga-mg"
+      ]
+    },
+    {
+      "url": "https://www.jacutinga.rs.gov.br/",
+      "nome": "Prefeitura de Jacutinga (RS)",
+      "dominio": "www.jacutinga.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-jacutinga"
       ]
     },
     {
@@ -50444,6 +50893,14 @@
       ]
     },
     {
+      "url": "https://www.lajeado.rs.gov.br/",
+      "nome": "Prefeitura de Lajeado (RS)",
+      "dominio": "www.lajeado.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-lajeado"
+      ]
+    },
+    {
       "url": "https://www.lajeado.rs.gov.br/conteudo/3429/964?titulo=Certid%C3%B5es",
       "nome": "Prefeitura de Lajeado, menu Certidões",
       "dominio": "www.lajeado.rs.gov.br",
@@ -51021,6 +51478,14 @@
       ]
     },
     {
+      "url": "https://www.linhanova.rs.gov.br/",
+      "nome": "Prefeitura de Linha Nova (RS)",
+      "dominio": "www.linhanova.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-linha-nova"
+      ]
+    },
+    {
       "url": "https://www.lins.sp.gov.br/portal/servicos_online",
       "nome": "Prefeitura de Lins: Serviços Online",
       "dominio": "www.lins.sp.gov.br",
@@ -51147,7 +51612,8 @@
       "nome": "Prefeitura de Luziânia: página inicial com os atalhos de serviços",
       "dominio": "www.luziania.go.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-luziania"
+        "https://hathdata.com/certidao-negativa-municipal-luziania",
+        "https://hathdata.com/api-cnd-luziania"
       ]
     },
     {
@@ -51682,6 +52148,14 @@
       ]
     },
     {
+      "url": "https://www.marcelinoramos.rs.gov.br/",
+      "nome": "Prefeitura de Marcelino Ramos (RS)",
+      "dominio": "www.marcelinoramos.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-marcelino-ramos"
+      ]
+    },
+    {
       "url": "https://www.marcioniliosouza.ba.gov.br/",
       "nome": "Prefeitura de Marcionílio Souza (BA)",
       "dominio": "www.marcioniliosouza.ba.gov.br",
@@ -52019,6 +52493,14 @@
       ]
     },
     {
+      "url": "https://www.matocastelhano.rs.gov.br/",
+      "nome": "Prefeitura de Mato Castelhano (RS)",
+      "dominio": "www.matocastelhano.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-mato-castelhano"
+      ]
+    },
+    {
       "url": "https://www.matoesdonorte.ma.gov.br/",
       "nome": "Prefeitura de Matões do Norte (MA)",
       "dominio": "www.matoesdonorte.ma.gov.br",
@@ -52175,6 +52657,14 @@
       "dominio": "www.maurilandia.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-maurilandia"
+      ]
+    },
+    {
+      "url": "https://www.maximilianodealmeida.rs.gov.br/",
+      "nome": "Prefeitura de Maximiliano de Almeida (RS)",
+      "dominio": "www.maximilianodealmeida.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-maximiliano-de-almeida"
       ]
     },
     {
@@ -52768,6 +53258,14 @@
       ]
     },
     {
+      "url": "https://www.montauri.rs.gov.br/",
+      "nome": "Prefeitura de Montauri (RS)",
+      "dominio": "www.montauri.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-montauri"
+      ]
+    },
+    {
       "url": "https://www.montealegre.pa.gov.br/",
       "nome": "Prefeitura de Monte Alegre: site oficial",
       "dominio": "www.montealegre.pa.gov.br",
@@ -52965,6 +53463,14 @@
       "dominio": "www.montenegro.ro.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-monte-negro"
+      ]
+    },
+    {
+      "url": "https://www.montenegro.rs.gov.br/",
+      "nome": "Prefeitura de Montenegro (RS)",
+      "dominio": "www.montenegro.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-montenegro"
       ]
     },
     {
@@ -53203,6 +53709,14 @@
       ]
     },
     {
+      "url": "https://www.mormaco.rs.gov.br/",
+      "nome": "Prefeitura de Mormaço (RS)",
+      "dominio": "www.mormaco.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-mormaco"
+      ]
+    },
+    {
       "url": "https://www.morretes.pr.gov.br/",
       "nome": "Prefeitura de Morretes (PR)",
       "dominio": "www.morretes.pr.gov.br",
@@ -53356,9 +53870,10 @@
     },
     {
       "url": "https://www.ms.gov.br/seguranca/expedicao-de-certidao-de-antecedentes-criminais35",
-      "nome": "Governo de MS: Expedição de Certidão de Antecedentes Criminais",
+      "nome": "MS.gov.br: expedição de certidão de antecedentes criminais",
       "dominio": "www.ms.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-pc-ms-antecedentes",
         "https://hathdata.com/antecedentes-criminais-policia-civil"
       ]
     },
@@ -53416,6 +53931,14 @@
       "dominio": "www.mutuipe.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-mutuipe"
+      ]
+    },
+    {
+      "url": "https://www.naometoque.rs.gov.br/",
+      "nome": "Prefeitura de Não-Me-Toque (RS)",
+      "dominio": "www.naometoque.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-nao-me-toque"
       ]
     },
     {
@@ -53646,11 +54169,27 @@
       ]
     },
     {
+      "url": "https://www.nicolauvergueiro.rs.gov.br/",
+      "nome": "Prefeitura de Nicolau Vergueiro (RS)",
+      "dominio": "www.nicolauvergueiro.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-nicolau-vergueiro"
+      ]
+    },
+    {
       "url": "https://www.nilopecanha.ba.gov.br/",
       "nome": "Prefeitura de Nilo Peçanha (BA)",
       "dominio": "www.nilopecanha.ba.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-nilo-pecanha"
+      ]
+    },
+    {
+      "url": "https://www.niquelandia.go.gov.br/",
+      "nome": "Prefeitura de Niquelândia (GO)",
+      "dominio": "www.niquelandia.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-niquelandia"
       ]
     },
     {
@@ -53678,6 +54217,14 @@
       ]
     },
     {
+      "url": "https://www.novaalvorada.rs.gov.br/",
+      "nome": "Prefeitura de Nova Alvorada (RS)",
+      "dominio": "www.novaalvorada.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-nova-alvorada"
+      ]
+    },
+    {
       "url": "https://www.novaamericadacolina.pr.gov.br/",
       "nome": "Prefeitura de Nova América da Colina (PR)",
       "dominio": "www.novaamericadacolina.pr.gov.br",
@@ -53686,11 +54233,27 @@
       ]
     },
     {
+      "url": "https://www.novaaraca.rs.gov.br/",
+      "nome": "Prefeitura de Nova Araçá (RS)",
+      "dominio": "www.novaaraca.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-nova-araca"
+      ]
+    },
+    {
       "url": "https://www.novaaurora.pr.gov.br/",
       "nome": "Prefeitura de Nova Aurora (PR)",
       "dominio": "www.novaaurora.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-nova-aurora-pr"
+      ]
+    },
+    {
+      "url": "https://www.novacandelaria.rs.gov.br/",
+      "nome": "Prefeitura de Nova Candelária (RS)",
+      "dominio": "www.novacandelaria.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-nova-candelaria"
       ]
     },
     {
@@ -53723,6 +54286,14 @@
       "dominio": "www.novaesperancadosudoeste.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-nova-esperanca-do-sudoeste"
+      ]
+    },
+    {
+      "url": "https://www.novaesperancadosul.rs.gov.br/",
+      "nome": "Prefeitura de Nova Esperança do Sul (RS)",
+      "dominio": "www.novaesperancadosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-nova-esperanca-do-sul"
       ]
     },
     {
@@ -54975,6 +55546,14 @@
       ]
     },
     {
+      "url": "https://www.parai.rs.gov.br/",
+      "nome": "Prefeitura de Paraí (RS)",
+      "dominio": "www.parai.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-parai"
+      ]
+    },
+    {
       "url": "https://www.paraibadosul.rj.gov.br/",
       "nome": "Prefeitura de Paraíba do Sul (RJ)",
       "dominio": "www.paraibadosul.rj.gov.br",
@@ -55270,6 +55849,22 @@
       "dominio": "www.passodetorres.sc.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-passo-de-torres"
+      ]
+    },
+    {
+      "url": "https://www.passodosobrado.rs.gov.br/",
+      "nome": "Prefeitura de Passo do Sobrado (RS)",
+      "dominio": "www.passodosobrado.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-passo-do-sobrado"
+      ]
+    },
+    {
+      "url": "https://www.passofundo.rs.gov.br/",
+      "nome": "Prefeitura de Passo Fundo (RS)",
+      "dominio": "www.passofundo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-passo-fundo"
       ]
     },
     {
@@ -55617,6 +56212,14 @@
       ]
     },
     {
+      "url": "https://www.paulobento.rs.gov.br/",
+      "nome": "Prefeitura de Paulo Bento (RS)",
+      "dominio": "www.paulobento.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-paulo-bento"
+      ]
+    },
+    {
       "url": "https://www.paulodefaria.sp.gov.br/",
       "nome": "Prefeitura de Paulo de Faria (SP)",
       "dominio": "www.paulodefaria.sp.gov.br",
@@ -55823,6 +56426,14 @@
       "dominio": "www.pejucara.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-pejucara"
+      ]
+    },
+    {
+      "url": "https://www.pelotas.rs.gov.br/",
+      "nome": "Prefeitura de Pelotas (RS)",
+      "dominio": "www.pelotas.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-pelotas"
       ]
     },
     {
@@ -56290,6 +56901,14 @@
       "dominio": "www.piranguinho.mg.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-piranguinho"
+      ]
+    },
+    {
+      "url": "https://www.pirapo.rs.gov.br/",
+      "nome": "Prefeitura de Pirapó (RS)",
+      "dominio": "www.pirapo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-pirapo"
       ]
     },
     {
@@ -59322,7 +59941,6 @@
         "https://hathdata.com/api-cnd-canarana-ba",
         "https://hathdata.com/api-cnd-canavieiras",
         "https://hathdata.com/api-cnd-candido-sales",
-        "https://hathdata.com/api-cnd-canela",
         "https://hathdata.com/api-cnd-cansancao",
         "https://hathdata.com/api-cnd-canta",
         "https://hathdata.com/api-cnd-caracarai",
@@ -59440,7 +60058,6 @@
         "https://hathdata.com/api-cnd-miraima",
         "https://hathdata.com/api-cnd-mirante",
         "https://hathdata.com/api-cnd-monte-alegre-do-sul",
-        "https://hathdata.com/api-cnd-morrinhos-go",
         "https://hathdata.com/api-cnd-morro-do-chapeu",
         "https://hathdata.com/api-cnd-mucajai",
         "https://hathdata.com/api-cnd-mucuge",
@@ -59977,6 +60594,136 @@
         "https://hathdata.com/api-cnd-monte-alto",
         "https://hathdata.com/api-cnd-monte-castelo",
         "https://hathdata.com/api-cnd-suzanapolis",
+        "https://hathdata.com/api-cnd-pelotas",
+        "https://hathdata.com/api-cnd-santa-maria",
+        "https://hathdata.com/api-cnd-ipatinga",
+        "https://hathdata.com/api-cnd-luziania",
+        "https://hathdata.com/api-cnd-passo-fundo",
+        "https://hathdata.com/api-cnd-catalao",
+        "https://hathdata.com/api-cnd-formosa",
+        "https://hathdata.com/api-cnd-erechim",
+        "https://hathdata.com/api-cnd-lajeado",
+        "https://hathdata.com/api-cnd-santo-angelo",
+        "https://hathdata.com/api-cnd-esteio",
+        "https://hathdata.com/api-cnd-venancio-aires",
+        "https://hathdata.com/api-cnd-montenegro",
+        "https://hathdata.com/api-cnd-morrinhos-go",
+        "https://hathdata.com/api-cnd-taquara",
+        "https://hathdata.com/api-cnd-canela",
+        "https://hathdata.com/api-cnd-goiatuba",
+        "https://hathdata.com/api-cnd-sao-luiz-gonzaga",
+        "https://hathdata.com/api-cnd-frederico-westphalen",
+        "https://hathdata.com/api-cnd-niquelandia",
+        "https://hathdata.com/api-cnd-carlos-barbosa",
+        "https://hathdata.com/api-cnd-candelaria",
+        "https://hathdata.com/api-cnd-imbe",
+        "https://hathdata.com/api-cnd-ipameri",
+        "https://hathdata.com/api-cnd-tres-de-maio",
+        "https://hathdata.com/api-cnd-bom-jesus-de-goias",
+        "https://hathdata.com/api-cnd-sao-francisco-de-paula",
+        "https://hathdata.com/api-cnd-ibiruba",
+        "https://hathdata.com/api-cnd-rolante",
+        "https://hathdata.com/api-cnd-nao-me-toque",
+        "https://hathdata.com/api-cnd-condeuba",
+        "https://hathdata.com/api-cnd-girua",
+        "https://hathdata.com/api-cnd-santo-cristo",
+        "https://hathdata.com/api-cnd-espumoso",
+        "https://hathdata.com/api-cnd-cerro-largo",
+        "https://hathdata.com/api-cnd-dom-feliciano",
+        "https://hathdata.com/api-cnd-planalto-rs",
+        "https://hathdata.com/api-cnd-santo-antonio-das-missoes",
+        "https://hathdata.com/api-cnd-salto-do-jacui",
+        "https://hathdata.com/api-cnd-porto-xavier",
+        "https://hathdata.com/api-cnd-ronda-alta",
+        "https://hathdata.com/api-cnd-redentora",
+        "https://hathdata.com/api-cnd-casca",
+        "https://hathdata.com/api-cnd-tuparendi",
+        "https://hathdata.com/api-cnd-santa-barbara-do-sul",
+        "https://hathdata.com/api-cnd-sao-vicente-do-sul",
+        "https://hathdata.com/api-cnd-irai",
+        "https://hathdata.com/api-cnd-parai",
+        "https://hathdata.com/api-cnd-barao-de-cotegipe",
+        "https://hathdata.com/api-cnd-alpestre",
+        "https://hathdata.com/api-cnd-boa-vista-do-burica",
+        "https://hathdata.com/api-cnd-rodeio-bonito",
+        "https://hathdata.com/api-cnd-roque-gonzales",
+        "https://hathdata.com/api-cnd-independencia",
+        "https://hathdata.com/api-cnd-passo-do-sobrado",
+        "https://hathdata.com/api-cnd-bossoroca",
+        "https://hathdata.com/api-cnd-sao-paulo-das-missoes",
+        "https://hathdata.com/api-cnd-estacao",
+        "https://hathdata.com/api-cnd-tucunduva",
+        "https://hathdata.com/api-cnd-sertao",
+        "https://hathdata.com/api-cnd-sao-martinho",
+        "https://hathdata.com/api-cnd-campinas-do-sul",
+        "https://hathdata.com/api-cnd-tiradentes-do-sul",
+        "https://hathdata.com/api-cnd-nova-araca",
+        "https://hathdata.com/api-cnd-nova-esperanca-do-sul",
+        "https://hathdata.com/api-cnd-caibate",
+        "https://hathdata.com/api-cnd-chuvisca",
+        "https://hathdata.com/api-cnd-fortaleza-dos-valos",
+        "https://hathdata.com/api-cnd-sao-joao-da-urtiga",
+        "https://hathdata.com/api-cnd-vila-maria",
+        "https://hathdata.com/api-cnd-porto-lucena",
+        "https://hathdata.com/api-cnd-david-canabarro",
+        "https://hathdata.com/api-cnd-marcelino-ramos",
+        "https://hathdata.com/api-cnd-porteirao",
+        "https://hathdata.com/api-cnd-maximiliano-de-almeida",
+        "https://hathdata.com/api-cnd-alegria",
+        "https://hathdata.com/api-cnd-campos-borges",
+        "https://hathdata.com/api-cnd-aurea",
+        "https://hathdata.com/api-cnd-jacutinga",
+        "https://hathdata.com/api-cnd-tio-hugo",
+        "https://hathdata.com/api-cnd-braga",
+        "https://hathdata.com/api-cnd-colorado",
+        "https://hathdata.com/api-cnd-nova-alvorada",
+        "https://hathdata.com/api-cnd-vale-verde",
+        "https://hathdata.com/api-cnd-aurilandia",
+        "https://hathdata.com/api-cnd-capao-do-cipo",
+        "https://hathdata.com/api-cnd-sao-pedro-do-butia",
+        "https://hathdata.com/api-cnd-nova-candelaria",
+        "https://hathdata.com/api-cnd-erebango",
+        "https://hathdata.com/api-cnd-ernestina",
+        "https://hathdata.com/api-cnd-caseiros",
+        "https://hathdata.com/api-cnd-camargo",
+        "https://hathdata.com/api-cnd-itacurubi",
+        "https://hathdata.com/api-cnd-sao-jorge",
+        "https://hathdata.com/api-cnd-vista-gaucha",
+        "https://hathdata.com/api-cnd-castelandia",
+        "https://hathdata.com/api-cnd-sao-domingos-do-sul",
+        "https://hathdata.com/api-cnd-mormaco",
+        "https://hathdata.com/api-cnd-coxilha",
+        "https://hathdata.com/api-cnd-saldanha-marinho",
+        "https://hathdata.com/api-cnd-mato-castelhano",
+        "https://hathdata.com/api-cnd-sao-valerio-do-sul",
+        "https://hathdata.com/api-cnd-dezesseis-de-novembro",
+        "https://hathdata.com/api-cnd-sagrada-familia",
+        "https://hathdata.com/api-cnd-cerro-grande",
+        "https://hathdata.com/api-cnd-rolador",
+        "https://hathdata.com/api-cnd-sao-valentim-do-sul",
+        "https://hathdata.com/api-cnd-pirapo",
+        "https://hathdata.com/api-cnd-paulo-bento",
+        "https://hathdata.com/api-cnd-porto-maua",
+        "https://hathdata.com/api-cnd-santo-antonio-do-palma",
+        "https://hathdata.com/api-cnd-protasio-alves",
+        "https://hathdata.com/api-cnd-vanini",
+        "https://hathdata.com/api-cnd-almirante-tamandare-do-sul",
+        "https://hathdata.com/api-cnd-nicolau-vergueiro",
+        "https://hathdata.com/api-cnd-itapuca",
+        "https://hathdata.com/api-cnd-doutor-ricardo",
+        "https://hathdata.com/api-cnd-alto-alegre",
+        "https://hathdata.com/api-cnd-gentil",
+        "https://hathdata.com/api-cnd-ipiranga-do-sul",
+        "https://hathdata.com/api-cnd-barra-do-rio-azul",
+        "https://hathdata.com/api-cnd-linha-nova",
+        "https://hathdata.com/api-cnd-cruzaltense",
+        "https://hathdata.com/api-cnd-ponte-preta",
+        "https://hathdata.com/api-cnd-porto-vera-cruz",
+        "https://hathdata.com/api-cnd-montauri",
+        "https://hathdata.com/api-cnd-guabiju",
+        "https://hathdata.com/api-cnd-carlos-gomes",
+        "https://hathdata.com/api-cnd-uniao-da-serra",
+        "https://hathdata.com/api-cnd-andre-da-rocha",
         "https://hathdata.com/inscricao-municipal-pelo-cnpj",
         "https://hathdata.com/ipva-de-frota",
         "https://hathdata.com/monitoramento-de-carteira-de-clientes",
@@ -60424,6 +61171,14 @@
       ]
     },
     {
+      "url": "https://www.planalto.rs.gov.br/",
+      "nome": "Prefeitura de Planalto (RS)",
+      "dominio": "www.planalto.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-planalto-rs"
+      ]
+    },
+    {
       "url": "https://www.planaltodaserra.mt.gov.br/",
       "nome": "Prefeitura de Planalto da Serra (MT)",
       "dominio": "www.planaltodaserra.mt.gov.br",
@@ -60859,6 +61614,14 @@
       ]
     },
     {
+      "url": "https://www.pontepreta.rs.gov.br/",
+      "nome": "Prefeitura de Ponte Preta (RS)",
+      "dominio": "www.pontepreta.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ponte-preta"
+      ]
+    },
+    {
       "url": "https://www.ponteselacerda.mt.gov.br/",
       "nome": "Prefeitura de Pontes e Lacerda (MT)",
       "dominio": "www.ponteselacerda.mt.gov.br",
@@ -60904,6 +61667,14 @@
       "dominio": "www.portalegre.rn.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-portalegre"
+      ]
+    },
+    {
+      "url": "https://www.porteirao.go.gov.br/",
+      "nome": "Prefeitura de Porteirão (GO)",
+      "dominio": "www.porteirao.go.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-porteirao"
       ]
     },
     {
@@ -61011,6 +61782,22 @@
       ]
     },
     {
+      "url": "https://www.portolucena.rs.gov.br/",
+      "nome": "Prefeitura de Porto Lucena (RS)",
+      "dominio": "www.portolucena.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-porto-lucena"
+      ]
+    },
+    {
+      "url": "https://www.portomaua.rs.gov.br/",
+      "nome": "Prefeitura de Porto Mauá (RS)",
+      "dominio": "www.portomaua.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-porto-maua"
+      ]
+    },
+    {
       "url": "https://www.portomurtinho.ms.gov.br/",
       "nome": "Prefeitura de Porto Murtinho (MS)",
       "dominio": "www.portomurtinho.ms.gov.br",
@@ -61067,11 +61854,27 @@
       ]
     },
     {
+      "url": "https://www.portoveracruz.rs.gov.br/",
+      "nome": "Prefeitura de Porto Vera Cruz (RS)",
+      "dominio": "www.portoveracruz.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-porto-vera-cruz"
+      ]
+    },
+    {
       "url": "https://www.portovitoria.pr.gov.br/",
       "nome": "Prefeitura de Porto Vitória (PR)",
       "dominio": "www.portovitoria.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-porto-vitoria"
+      ]
+    },
+    {
+      "url": "https://www.portoxavier.rs.gov.br/",
+      "nome": "Prefeitura de Porto Xavier (RS)",
+      "dominio": "www.portoxavier.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-porto-xavier"
       ]
     },
     {
@@ -61580,6 +62383,14 @@
       ]
     },
     {
+      "url": "https://www.protasioalves.rs.gov.br/",
+      "nome": "Prefeitura de Protásio Alves (RS)",
+      "dominio": "www.protasioalves.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-protasio-alves"
+      ]
+    },
+    {
       "url": "https://www.prt1.mpt.mp.br/mpt-rj/unidades",
       "nome": "MPT no Rio de Janeiro: unidades",
       "dominio": "www.prt1.mpt.mp.br",
@@ -61945,6 +62756,14 @@
       "dominio": "www.redencaodaserra.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-redencao-da-serra"
+      ]
+    },
+    {
+      "url": "https://www.redentora.rs.gov.br/",
+      "nome": "Prefeitura de Redentora (RS)",
+      "dominio": "www.redentora.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-redentora"
       ]
     },
     {
@@ -62783,11 +63602,27 @@
       ]
     },
     {
+      "url": "https://www.rodeiobonito.rs.gov.br/",
+      "nome": "Prefeitura de Rodeio Bonito (RS)",
+      "dominio": "www.rodeiobonito.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-rodeio-bonito"
+      ]
+    },
+    {
       "url": "https://www.rodriguesalves.ac.gov.br/",
       "nome": "Prefeitura de Rodrigues Alves (AC)",
       "dominio": "www.rodriguesalves.ac.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-rodrigues-alves"
+      ]
+    },
+    {
+      "url": "https://www.rolador.rs.gov.br/",
+      "nome": "Prefeitura de Rolador (RS)",
+      "dominio": "www.rolador.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-rolador"
       ]
     },
     {
@@ -62815,6 +63650,14 @@
       ]
     },
     {
+      "url": "https://www.rolante.rs.gov.br/",
+      "nome": "Prefeitura de Rolante (RS)",
+      "dominio": "www.rolante.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-rolante"
+      ]
+    },
+    {
       "url": "https://www.rolimdemoura.ro.gov.br/",
       "nome": "Prefeitura de Rolim de Moura (RO)",
       "dominio": "www.rolimdemoura.ro.gov.br",
@@ -62828,6 +63671,14 @@
       "dominio": "www.rolimdemoura.ro.leg.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-rolim-de-moura"
+      ]
+    },
+    {
+      "url": "https://www.rondaalta.rs.gov.br/",
+      "nome": "Prefeitura de Ronda Alta (RS)",
+      "dominio": "www.rondaalta.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-ronda-alta"
       ]
     },
     {
@@ -62964,6 +63815,14 @@
       "dominio": "www.rondonopolis.mt.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-rondonopolis"
+      ]
+    },
+    {
+      "url": "https://www.roquegonzales.rs.gov.br/",
+      "nome": "Prefeitura de Roque Gonzales (RS)",
+      "dominio": "www.roquegonzales.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-roque-gonzales"
       ]
     },
     {
@@ -63175,6 +64034,22 @@
       ]
     },
     {
+      "url": "https://www.sagradafamilia.rs.gov.br/",
+      "nome": "Prefeitura de Sagrada Família (RS)",
+      "dominio": "www.sagradafamilia.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sagrada-familia"
+      ]
+    },
+    {
+      "url": "https://www.saldanhamarinho.rs.gov.br/",
+      "nome": "Prefeitura de Saldanha Marinho (RS)",
+      "dominio": "www.saldanhamarinho.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-saldanha-marinho"
+      ]
+    },
+    {
       "url": "https://www.sales.sp.gov.br/",
       "nome": "Prefeitura de Sales (SP)",
       "dominio": "www.sales.sp.gov.br",
@@ -63301,6 +64176,14 @@
       "dominio": "www.saltodoitarare.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-salto-do-itarare"
+      ]
+    },
+    {
+      "url": "https://www.saltodojacui.rs.gov.br/",
+      "nome": "Prefeitura de Salto do Jacuí (RS)",
+      "dominio": "www.saltodojacui.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-salto-do-jacui"
       ]
     },
     {
@@ -63477,6 +64360,14 @@
       "dominio": "www.santabarbaradegoias.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-santa-barbara-de-goias"
+      ]
+    },
+    {
+      "url": "https://www.santabarbaradosul.rs.gov.br/",
+      "nome": "Prefeitura de Santa Bárbara do Sul (RS)",
+      "dominio": "www.santabarbaradosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-santa-barbara-do-sul"
       ]
     },
     {
@@ -63798,6 +64689,14 @@
       "dominio": "www.santaluziadoparua.ma.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-santa-luzia-do-parua"
+      ]
+    },
+    {
+      "url": "https://www.santamaria.rs.gov.br/",
+      "nome": "Prefeitura de Santa Maria (RS)",
+      "dominio": "www.santamaria.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-santa-maria"
       ]
     },
     {
@@ -64281,7 +65180,8 @@
       "nome": "Prefeitura de Santo Ângelo: site oficial",
       "dominio": "www.santoangelo.rs.gov.br",
       "citadaEm": [
-        "https://hathdata.com/certidao-negativa-municipal-santo-angelo"
+        "https://hathdata.com/certidao-negativa-municipal-santo-angelo",
+        "https://hathdata.com/api-cnd-santo-angelo"
       ]
     },
     {
@@ -64290,6 +65190,14 @@
       "dominio": "www.santoantoniodaplatina.pr.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-santo-antonio-da-platina"
+      ]
+    },
+    {
+      "url": "https://www.santoantoniodasmissoes.rs.gov.br/",
+      "nome": "Prefeitura de Santo Antônio das Missões (RS)",
+      "dominio": "www.santoantoniodasmissoes.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-santo-antonio-das-missoes"
       ]
     },
     {
@@ -64346,6 +65254,14 @@
       "dominio": "www.santoaugusto.rs.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-santo-augusto"
+      ]
+    },
+    {
+      "url": "https://www.santocristo.rs.gov.br/",
+      "nome": "Prefeitura de Santo Cristo (RS)",
+      "dominio": "www.santocristo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-santo-cristo"
       ]
     },
     {
@@ -64619,6 +65535,14 @@
       ]
     },
     {
+      "url": "https://www.saodomingosdosul.rs.gov.br/",
+      "nome": "Prefeitura de São Domingos do Sul (RS)",
+      "dominio": "www.saodomingosdosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-domingos-do-sul"
+      ]
+    },
+    {
       "url": "https://www.saofelipe.ba.gov.br/",
       "nome": "Prefeitura de São Felipe (BA)",
       "dominio": "www.saofelipe.ba.gov.br",
@@ -64680,6 +65604,14 @@
       "dominio": "www.saofranciscodegoias.go.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-sao-francisco-de-goias"
+      ]
+    },
+    {
+      "url": "https://www.saofranciscodepaula.rs.gov.br/",
+      "nome": "Prefeitura de São Francisco de Paula (RS)",
+      "dominio": "www.saofranciscodepaula.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-francisco-de-paula"
       ]
     },
     {
@@ -64915,6 +65847,14 @@
       ]
     },
     {
+      "url": "https://www.saojoaodaurtiga.rs.gov.br/",
+      "nome": "Prefeitura de São João da Urtiga (RS)",
+      "dominio": "www.saojoaodaurtiga.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-joao-da-urtiga"
+      ]
+    },
+    {
       "url": "https://www.saojoaodavarjota.pi.gov.br/",
       "nome": "Prefeitura de São João da Varjota (PI)",
       "dominio": "www.saojoaodavarjota.pi.gov.br",
@@ -65000,6 +65940,14 @@
       "dominio": "www.saojoaquimdomonte.pe.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-sao-joaquim-do-monte"
+      ]
+    },
+    {
+      "url": "https://www.saojorge.rs.gov.br/",
+      "nome": "Prefeitura de São Jorge (RS)",
+      "dominio": "www.saojorge.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-jorge"
       ]
     },
     {
@@ -65185,6 +66133,22 @@
       ]
     },
     {
+      "url": "https://www.saoluizgonzaga.rs.gov.br/",
+      "nome": "Prefeitura de São Luiz Gonzaga (RS)",
+      "dominio": "www.saoluizgonzaga.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-luiz-gonzaga"
+      ]
+    },
+    {
+      "url": "https://www.saomartinho.rs.gov.br/",
+      "nome": "Prefeitura de São Martinho (RS)",
+      "dominio": "www.saomartinho.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-martinho"
+      ]
+    },
+    {
       "url": "https://www.saomartinho.sc.gov.br/",
       "nome": "Prefeitura de São Martinho (SC)",
       "dominio": "www.saomartinho.sc.gov.br",
@@ -65337,11 +66301,27 @@
       ]
     },
     {
+      "url": "https://www.saopaulodasmissoes.rs.gov.br/",
+      "nome": "Prefeitura de São Paulo das Missões (RS)",
+      "dominio": "www.saopaulodasmissoes.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-paulo-das-missoes"
+      ]
+    },
+    {
       "url": "https://www.saopedrodacipa.mt.gov.br/",
       "nome": "Prefeitura de São Pedro da Cipa (MT)",
       "dominio": "www.saopedrodacipa.mt.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-sao-pedro-da-cipa"
+      ]
+    },
+    {
+      "url": "https://www.saopedrodobutia.rs.gov.br/",
+      "nome": "Prefeitura de São Pedro do Butiá (RS)",
+      "dominio": "www.saopedrodobutia.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-pedro-do-butia"
       ]
     },
     {
@@ -65618,11 +66598,27 @@
       ]
     },
     {
+      "url": "https://www.saovalentimdosul.rs.gov.br/",
+      "nome": "Prefeitura de São Valentim do Sul (RS)",
+      "dominio": "www.saovalentimdosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-valentim-do-sul"
+      ]
+    },
+    {
       "url": "https://www.saovalerio.to.gov.br/",
       "nome": "Prefeitura de São Valério (TO)",
       "dominio": "www.saovalerio.to.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-sao-valerio"
+      ]
+    },
+    {
+      "url": "https://www.saovaleriodosul.rs.gov.br/",
+      "nome": "Prefeitura de São Valério do Sul (RS)",
+      "dominio": "www.saovaleriodosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-valerio-do-sul"
       ]
     },
     {
@@ -65655,6 +66651,14 @@
       "dominio": "www.saovicente.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-sao-vicente"
+      ]
+    },
+    {
+      "url": "https://www.saovicentedosul.rs.gov.br/",
+      "nome": "Prefeitura de São Vicente do Sul (RS)",
+      "dominio": "www.saovicentedosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sao-vicente-do-sul"
       ]
     },
     {
@@ -67023,6 +68027,14 @@
       ]
     },
     {
+      "url": "https://www.sertao.rs.gov.br/",
+      "nome": "Prefeitura de Sertão (RS)",
+      "dominio": "www.sertao.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-sertao"
+      ]
+    },
+    {
       "url": "https://www.sertaosantana.rs.gov.br/",
       "nome": "Prefeitura de Sertão Santana (RS)",
       "dominio": "www.sertaosantana.rs.gov.br",
@@ -67140,6 +68152,14 @@
       "dominio": "www.servicos.sds.pe.gov.br",
       "citadaEm": [
         "https://hathdata.com/antecedentes-criminais-policia-civil"
+      ]
+    },
+    {
+      "url": "https://www.servicos.sds.pe.gov.br/antecedentes/public/pages/index.jsf",
+      "nome": "IITB, SDS-PE: Certidão de Antecedentes Criminais",
+      "dominio": "www.servicos.sds.pe.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-pc-pe-antecedentes"
       ]
     },
     {
@@ -67632,9 +68652,10 @@
     },
     {
       "url": "https://www.ssp.am.gov.br/novo-metodo-implantado-pela-ssp-am-torna-emissao-de-certidao-de-antecedentes-criminais-mais-agil-no-estado/",
-      "nome": "SSP-AM: emissão de certidão de antecedentes criminais",
+      "nome": "SSP-AM: certidão de antecedentes criminais",
       "dominio": "www.ssp.am.gov.br",
       "citadaEm": [
+        "https://hathdata.com/api-pc-am-antecedentes",
         "https://hathdata.com/antecedentes-criminais-policia-civil"
       ]
     },
@@ -67973,6 +68994,14 @@
       "dominio": "www.tapurah.mt.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-tapurah"
+      ]
+    },
+    {
+      "url": "https://www.taquara.rs.gov.br/",
+      "nome": "Prefeitura de Taquara (RS)",
+      "dominio": "www.taquara.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-taquara"
       ]
     },
     {
@@ -68536,6 +69565,22 @@
       ]
     },
     {
+      "url": "https://www.tiohugo.rs.gov.br/",
+      "nome": "Prefeitura de Tio Hugo (RS)",
+      "dominio": "www.tiohugo.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-tio-hugo"
+      ]
+    },
+    {
+      "url": "https://www.tiradentesdosul.rs.gov.br/",
+      "nome": "Prefeitura de Tiradentes do Sul (RS)",
+      "dominio": "www.tiradentesdosul.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-tiradentes-do-sul"
+      ]
+    },
+    {
       "url": "https://www.tjac.jus.br/2026/07/tjac-regulamenta-emissao-eletronica-de-certidoes-judiciais-civeis-e-criminais/",
       "nome": "TJAC: emissão eletrônica de certidões (Provimento Conjunto 2/2026)",
       "dominio": "www.tjac.jus.br",
@@ -69082,6 +70127,14 @@
       ]
     },
     {
+      "url": "https://www.tresdemaio.rs.gov.br/",
+      "nome": "Prefeitura de Três de Maio (RS)",
+      "dominio": "www.tresdemaio.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-tres-de-maio"
+      ]
+    },
+    {
       "url": "https://www.treslagoas.ms.gov.br/",
       "nome": "Prefeitura de Três Lagoas (MS)",
       "dominio": "www.treslagoas.ms.gov.br",
@@ -69407,6 +70460,14 @@
       ]
     },
     {
+      "url": "https://www.tucunduva.rs.gov.br/",
+      "nome": "Prefeitura de Tucunduva (RS)",
+      "dominio": "www.tucunduva.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-tucunduva"
+      ]
+    },
+    {
       "url": "https://www.tunapolis.sc.gov.br/",
       "nome": "Prefeitura de Tunápolis (SC)",
       "dominio": "www.tunapolis.sc.gov.br",
@@ -69420,6 +70481,14 @@
       "dominio": "www.tupa.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/certidao-negativa-municipal-tupa"
+      ]
+    },
+    {
+      "url": "https://www.tuparendi.rs.gov.br/",
+      "nome": "Prefeitura de Tuparendi (RS)",
+      "dominio": "www.tuparendi.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-tuparendi"
       ]
     },
     {
@@ -69783,6 +70852,14 @@
       ]
     },
     {
+      "url": "https://www.uniaodaserra.rs.gov.br/",
+      "nome": "Prefeitura de União da Serra (RS)",
+      "dominio": "www.uniaodaserra.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-uniao-da-serra"
+      ]
+    },
+    {
       "url": "https://www.uniaodavitoria.pr.leg.br/",
       "nome": "Câmara Municipal de União da Vitória",
       "dominio": "www.uniaodavitoria.pr.leg.br",
@@ -70079,6 +71156,14 @@
       ]
     },
     {
+      "url": "https://www.valeverde.rs.gov.br/",
+      "nome": "Prefeitura de Vale Verde (RS)",
+      "dominio": "www.valeverde.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-vale-verde"
+      ]
+    },
+    {
       "url": "https://www.valinhos.sp.gov.br/iptu-benficios-informacoes",
       "nome": "Prefeitura de Valinhos: IPTU, Benefícios e Informações",
       "dominio": "www.valinhos.sp.gov.br",
@@ -70285,6 +71370,14 @@
       "dominio": "www.vassouras.rj.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-vassouras"
+      ]
+    },
+    {
+      "url": "https://www.venancioaires.rs.gov.br/",
+      "nome": "Prefeitura de Venâncio Aires (RS)",
+      "dominio": "www.venancioaires.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-venancio-aires"
       ]
     },
     {
@@ -70849,6 +71942,14 @@
       ]
     },
     {
+      "url": "https://www.vilamaria.rs.gov.br/",
+      "nome": "Prefeitura de Vila Maria (RS)",
+      "dominio": "www.vilamaria.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-vila-maria"
+      ]
+    },
+    {
       "url": "https://www.vilanovadosul.rs.gov.br/",
       "nome": "Prefeitura de Vila Nova do Sul (RS)",
       "dominio": "www.vilanovadosul.rs.gov.br",
@@ -70982,6 +72083,14 @@
       "dominio": "www.vistaalegredoalto.sp.gov.br",
       "citadaEm": [
         "https://hathdata.com/api-cnd-vista-alegre-do-alto"
+      ]
+    },
+    {
+      "url": "https://www.vistagaucha.rs.gov.br/",
+      "nome": "Prefeitura de Vista Gaúcha (RS)",
+      "dominio": "www.vistagaucha.rs.gov.br",
+      "citadaEm": [
+        "https://hathdata.com/api-cnd-vista-gaucha"
       ]
     },
     {

@@ -6,9 +6,9 @@ A plataforma da [Hath Data](https://hathdata.com) hoje:
 
 | Consultas | Prefeituras | Estados |
 | --- | --- | --- |
-| **20.047+** | **2.446** | **27** |
+| **21.694+** | **2.580** | **27** |
 
-Até 29/12/2026, a plataforma respondeu 1.101.550 consultas e emitiu 362.270 documentos.
+Até 30/12/2026, a plataforma respondeu 1.118.275 consultas e emitiu 369.440 documentos.
 
 **Este repositório é uma seleção aberta do catálogo, não a cobertura inteira.** Ele reúne parte das consultas feitas em
 órgãos oficiais pelo documento da empresa: certidões, situação cadastral, processos e listas oficiais. As cidades com
@@ -19,21 +19,21 @@ guia trazem as páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada reg
 
 | Arquivo | O que tem | Registros nesta seleção |
 | --- | --- | --- |
-| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 812 |
-| [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 429 (401 em produção, 26 estados) |
-| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 8.349 |
-| [`dados/paginas.json`](dados/paginas.json) | seleção das páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 2.966 |
+| [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 809 |
+| [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 439 (415 em produção, 26 estados) |
+| [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 8.471 |
+| [`dados/paginas.json`](dados/paginas.json) | seleção das páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 3.100 |
 
 **Seleção aberta do catálogo**, por esfera e órgão: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Páginas do site** nesta seleção: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 29/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 30/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas desta seleção, por esfera
 
 | Esfera | Consultas |
 | --- | --- |
-| Municipal | 296 |
+| Municipal | 293 |
 | Judiciário | 272 |
 | Federal | 135 |
 | Estadual | 102 |
@@ -43,10 +43,10 @@ Atualizado em 29/12/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 
 | Tipo | Páginas |
 | --- | --- |
-| API de CND por cidade | 1.442 |
-| Consulta por órgão | 647 |
+| API de CND por cidade | 1.570 |
+| Consulta por órgão | 652 |
 | Guia de cidade | 579 |
-| Guia e página de produto | 182 |
+| Guia e página de produto | 183 |
 | CND estadual | 27 |
 | Artigo | 25 |
 | Integração RD Station CRM | 22 |
@@ -134,14 +134,18 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Vila Velha | ES | CND, certidão imobiliária, cadastro mobiliário e mais 5 | [guia](https://hathdata.com/certidao-negativa-municipal-vila-velha) |
 | Vitória | ES | CND, certidão imobiliária, cadastro mobiliário e mais 3 | [guia](https://hathdata.com/certidao-negativa-municipal-vitoria) |
 | Caldas Novas | GO | ISS e nota fiscal e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-caldas-novas) |
+| Catalão | GO | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-catalao) |
 | Cristalina | GO | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-cristalina) |
+| Formosa | GO | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-formosa) |
 | Goiânia | GO | Certidão Negativa de Débitos; Comprovante de Pagamento; Certidão Conjunta de Débitos Mobiliários (CAE) | [guia](https://hathdata.com/certidoes-prefeitura-de-goiania) |
 | Itumbiara | GO | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-itumbiara) |
 | Jataí | GO | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-jatai) |
+| Luziânia | GO | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-luziania) |
 | Planaltina | GO | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-planaltina) |
 | Rio Verde | GO | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-rio-verde) |
 | Santo Antônio do Descoberto | GO | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-santo-antonio-do-descoberto) |
 | Senador Canedo | GO | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-senador-canedo) |
+| Águas Lindas de Goiás | GO | Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-aguas-lindas-de-goias) |
 | Açailândia | MA | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-acailandia) |
 | Bacabal | MA | CND e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-bacabal) |
 | Balsas | MA | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-balsas) |
@@ -170,6 +174,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Extrema | MG | ISS e nota fiscal e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-extrema) |
 | Formiga | MG | CND, certidão imobiliária, ISS e nota fiscal e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-formiga) |
 | Ibirité | MG | CND, certidão imobiliária, validação de certidão e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-ibirite) |
+| Ipatinga | MG | CND, certidão imobiliária, cadastro mobiliário e mais 3 | [guia](https://hathdata.com/certidao-negativa-municipal-ipatinga) |
 | Itabirito | MG | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-itabirito) |
 | Itaúna | MG | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-itauna) |
 | Manhuaçu | MG | CND e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-manhuacu) |
@@ -298,7 +303,7 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Queimados | RJ | ISS e nota fiscal e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-queimados) |
 | Resende | RJ | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-resende) |
 | Rio Claro | RJ | CND | [guia](https://hathdata.com/certidao-negativa-municipal-rio-claro) |
-| Rio de Janeiro | RJ | NFS-e (Nota Fiscal Eletrônica de Serviços); Certidão de Situação Fiscal do ISS; Certidão de Dívida Ativa (PGM) | [guia](https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro) |
+| Rio de Janeiro | RJ | Certidão Negativa de Débitos; NFS-e (Nota Fiscal Eletrônica de Serviços); Certidão de Situação Fiscal do ISS | [guia](https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro) |
 | Seropédica | RJ | Certidão Negativa de Débitos; Certidão Negativa de Quitação Fiscal Imobiliária | [guia](https://hathdata.com/certidao-negativa-municipal-seropedica) |
 | São Gonçalo | RJ | Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-sao-goncalo) |
 | Teresópolis | RJ | CND, certidão imobiliária e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-teresopolis) |
@@ -325,14 +330,23 @@ cada cidade traz o passo a passo e a norma, com link para a fonte oficial.
 | Capão da Canoa | RS | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-capao-da-canoa) |
 | Carazinho | RS | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-carazinho) |
 | Cruz Alta | RS | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-cruz-alta) |
+| Erechim | RS | CND, cadastro mobiliário, ISS e nota fiscal e mais 3 | [guia](https://hathdata.com/certidao-negativa-municipal-erechim) |
+| Esteio | RS | CND, certidão imobiliária, cadastro mobiliário e mais 4 | [guia](https://hathdata.com/certidao-negativa-municipal-esteio) |
 | Farroupilha | RS | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-farroupilha) |
 | Gravataí | RS | CND, certidão imobiliária, ITBI e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-gravatai) |
 | Guaíba | RS | CND, certidão imobiliária, ITBI e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-guaiba) |
 | Ijuí | RS | CND, cadastro mobiliário e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-ijui) |
+| Montenegro | RS | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-montenegro) |
 | Novo Hamburgo | RS | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-novo-hamburgo) |
+| Passo Fundo | RS | CND, certidão imobiliária, cadastro mobiliário e mais 3 | [guia](https://hathdata.com/certidao-negativa-municipal-passo-fundo) |
+| Pelotas | RS | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-pelotas) |
 | Porto Alegre | RS | Certidão Negativa de Débitos; Autenticidade da Certidão Geral de Débitos; Comprovante de Inscrição do ISSQN | [guia](https://hathdata.com/certidao-negativa-municipal-porto-alegre) |
+| Rio Grande | RS | Certidão imobiliária e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-rio-grande) |
+| Santa Maria | RS | CND, certidão imobiliária, extrato de débitos e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-santa-maria) |
 | Santa Rosa | RS | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-santa-rosa) |
+| Santo Ângelo | RS | CND, certidão imobiliária, cadastro mobiliário e mais 1 | [guia](https://hathdata.com/certidao-negativa-municipal-santo-angelo) |
 | Uruguaiana | RS | CND, cadastro mobiliário e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-uruguaiana) |
+| Venâncio Aires | RS | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-venancio-aires) |
 | Viamão | RS | CND, cadastro mobiliário e validação de certidão | [guia](https://hathdata.com/certidao-negativa-municipal-viamao) |
 | Araranguá | SC | CND, certidão imobiliária, cadastro mobiliário e mais 2 | [guia](https://hathdata.com/certidao-negativa-municipal-ararangua) |
 | Balneário Camboriú | SC | Certidão Negativa de Débitos | [guia](https://hathdata.com/certidao-negativa-municipal-balneario-camboriu) |

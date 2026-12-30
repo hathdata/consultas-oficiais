@@ -2,17 +2,17 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção de prefeituras atendidas, com a guia da cidade e as fontes oficiais citadas nela.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-29",
-  "total": 429,
+  "geradoEm": "2026-12-30",
+  "total": 439,
   "selecao": true,
   "plataforma": {
-    "consultas": 20047,
-    "prefeituras": 2446,
+    "consultas": 21634,
+    "prefeituras": 2580,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
   },
   "slogan": "A inteligência do tempo real direto na sua operação. Toda consulta online, automatizada.",
-  "producao": 401,
+  "producao": 415,
   "estados": 26,
   "prefeituras": [
     {
@@ -264,6 +264,83 @@
         {
           "nome": "Sefaz Ceará: certidão negativa",
           "url": "https://consultapublica.sefaz.ce.gov.br/certidaonegativa/preparar-consultar"
+        }
+      ]
+    },
+    {
+      "cidade": "Águas Lindas de Goiás",
+      "uf": "GO",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão imobiliária, cadastro mobiliário, extrato de débitos e mais 1"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-aguas-lindas-de-goias",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: página inicial (atalhos de serviços)",
+          "url": "https://aguaslindasdegoias.go.gov.br/"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: serviço Certidão de Imóvel",
+          "url": "https://aguaslindasdegoias.go.gov.br/servico/certidao-de-imovel/"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: Secretaria de Economia",
+          "url": "https://aguaslindasdegoias.go.gov.br/economia/"
+        },
+        {
+          "nome": "Portaria nº 01/2024 da Secretaria de Desenvolvimento Econômico (licenciamento e alvará)",
+          "url": "https://aguaslindasdegoias.go.gov.br/wp-content/uploads/2024/04/PORTARIA_N_01_2024_GAB_SEC._2024_-_PROCEDIMENTOS_DE_LICENCIAMENTO.pdf"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: sistema on-line (notícia oficial)",
+          "url": "https://aguaslindasdegoias.go.gov.br/prefeitura-investe-em-sistema-online-e-obtem-grande-resultados/"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: Refis 2021 (notícia oficial)",
+          "url": "https://aguaslindasdegoias.go.gov.br/prefeitura-lanca-programa-de-recuperacao-fiscal-refis-2021-com-ate-100-de-desconto-nos-juros-e-multas/"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: Lei Municipal nº 1.264/2016 (Refis)",
+          "url": "https://aguaslindasdegoias.go.gov.br/lei-municipal-1-264-2016-constitui-o-programa-de-recuperacao-fiscal-de-aguas-lindas-de-goias-refis-municipal/"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: NFS-e padrão nacional para MEI",
+          "url": "https://aguaslindasdegoias.go.gov.br/obrigatoriedade-de-emissao-de-nota-fiscal-padrao-nacional-para-os-meis/"
+        },
+        {
+          "nome": "Prefeitura de Águas Lindas de Goiás: Totem Expresso na Secretaria de Economia",
+          "url": "https://aguaslindasdegoias.go.gov.br/inauguracao-do-toten-expresso-na-sede-da-prefeitura-de-aguas-lindas-de-goias/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966), Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Secretaria da Economia de Goiás: emissão de certidão",
+          "url": "https://www.sefaz.go.gov.br/Certidao/Emissao/default.asp"
+        },
+        {
+          "nome": "Secretaria da Economia de Goiás: validação de certidão",
+          "url": "https://www.sefaz.go.gov.br/Certidao/Validacao/default.asp"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: consulta de regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: certidão negativa de débitos trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        },
+        {
+          "nome": "Emissor Nacional da NFS-e",
+          "url": "https://www.nfse.gov.br/EmissorNacional"
         }
       ]
     },
@@ -4940,18 +5017,6 @@
       ]
     },
     {
-      "cidade": "Canela",
-      "uf": "RS",
-      "situacao": "sob demanda",
-      "documentos": [
-        "Certidão Negativa de Débitos"
-      ],
-      "guia": null,
-      "api": null,
-      "atualizadoEm": null,
-      "fontesOficiais": []
-    },
-    {
       "cidade": "Canindé",
       "uf": "CE",
       "situacao": "em produção",
@@ -5674,9 +5739,9 @@
     {
       "cidade": "Catalão",
       "uf": "GO",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-catalao",
       "api": null,
@@ -7418,6 +7483,71 @@
       ]
     },
     {
+      "cidade": "Erechim",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, cadastro mobiliário, ISS e nota fiscal e mais 3"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-erechim",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Erechim: Serviços Online, Negativa de Débitos",
+          "url": "https://www.erechim.rs.gov.br:8181/sys530/publico/certidoes/negativa-debitos.xhtml"
+        },
+        {
+          "nome": "Serviços Online: Negativa de ISSQN",
+          "url": "https://www.erechim.rs.gov.br:8181/sys530/publico/certidoes/negativa-issqn.xhtml"
+        },
+        {
+          "nome": "Serviços Online: Verifica Autenticidade",
+          "url": "https://www.erechim.rs.gov.br:8181/sys530/publico/utilitarios/autenticidade.xhtml"
+        },
+        {
+          "nome": "Lei nº 4.856/2010, Código Tributário Municipal (SAPL da Câmara de Erechim)",
+          "url": "https://sapl.erechim.rs.leg.br/media/sapl/public/normajuridica/2010/4814/4814_texto_integral.pdf"
+        },
+        {
+          "nome": "Decreto nº 3.086/2006, certidões tributárias (consolidado, Prefeitura de Erechim)",
+          "url": "https://pmerechim.rs.gov.br/uploads/legislacao/3086_regulamenta_emissao_de_certidoes_tributarias_consolidado.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 034/2021, parcelamento (art. 131)",
+          "url": "https://sapl.erechim.rs.leg.br/media/sapl/public/normajuridica/2021/19276/lei_complementar_034.pdf"
+        },
+        {
+          "nome": "Lei Complementar nº 016/2019, inscrição em dívida ativa (art. 127)",
+          "url": "https://sapl.erechim.rs.leg.br/media/sapl/public/normajuridica/2019/18464/lei_complementar_16.pdf"
+        },
+        {
+          "nome": "Lei nº 6.357/2017, protesto de CDA",
+          "url": "https://sapl.erechim.rs.leg.br/media/sapl/public/normajuridica/2017/16302/16302_texto_integral.pdf"
+        },
+        {
+          "nome": "Secretaria da Fazenda: REFAZ VI, adesão até 30/11/2026",
+          "url": "https://www.pmerechim.rs.gov.br/noticia/23641/contribuintes-tem-at-30-de-novembro-para-aderir-ao-programa-de-recuperao-de-crditos---refaz"
+        },
+        {
+          "nome": "Diretoria de Dívida Ativa e Execução Fiscal",
+          "url": "https://www.pmerechim.rs.gov.br/pagina/1128/dvida-ativa-e-cobranas"
+        },
+        {
+          "nome": "Câmara de Mediação da Fazenda",
+          "url": "https://www.pmerechim.rs.gov.br/pagina/1807/cmara-de-mediao"
+        },
+        {
+          "nome": "Secretaria Municipal da Fazenda de Erechim",
+          "url": "https://www.pmerechim.rs.gov.br/secretaria/9/sec-fazenda"
+        },
+        {
+          "nome": "Código Tributário Nacional, arts. 205 e 206 (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
       "cidade": "Escada",
       "uf": "PE",
       "situacao": "em produção",
@@ -7565,6 +7695,55 @@
         {
           "nome": "Certidão negativa estadual, Sefaz Sergipe",
           "url": "https://www.sefaz.se.gov.br/SitePages/emissao_certidao_negativa.aspx"
+        }
+      ]
+    },
+    {
+      "cidade": "Esteio",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 4"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-esteio",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Esteio: Certidões ISS",
+          "url": "http://www.esteio.rs.gov.br/conteudo/20916/1181?titulo=Certid%C3%B5es+ISS"
+        },
+        {
+          "nome": "Prefeitura de Esteio: IPTU/ITBI",
+          "url": "http://www.esteio.rs.gov.br/conteudo/3701/1181?titulo=IPTU%2FITBI"
+        },
+        {
+          "nome": "GRP Esteio: Certidão Negativa de Débito Geral",
+          "url": "https://grp.esteio.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=684497"
+        },
+        {
+          "nome": "GRP Esteio: Valida Chancela",
+          "url": "https://grp.esteio.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=670270"
+        },
+        {
+          "nome": "Prefeitura de Esteio: Dívida Ativa",
+          "url": "http://www.esteio.rs.gov.br/conteudo/3673/1181?titulo=Divida+Ativa"
+        },
+        {
+          "nome": "Prefeitura de Esteio: Domicílio Tributário Eletrônico",
+          "url": "http://www.esteio.rs.gov.br/conteudo/3675/1181?titulo=Dom%C3%ADcilio+Tribut%C3%A1rio+Elet.+%28DTE%29"
+        },
+        {
+          "nome": "Câmara de Esteio: Lei nº 3.227/2001",
+          "url": "https://sapl.esteio.rs.leg.br/norma/5028"
+        },
+        {
+          "nome": "Câmara de Esteio: Lei nº 6.239/2015",
+          "url": "https://sapl.esteio.rs.leg.br/norma/6262"
+        },
+        {
+          "nome": "Código Tributário Nacional (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
         }
       ]
     },
@@ -8256,6 +8435,79 @@
         {
           "nome": "Código Tributário Nacional (Câmara dos Deputados)",
           "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
+      "cidade": "Formosa",
+      "uf": "GO",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-formosa",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Câmara de Formosa: Lei Complementar nº 3/2009 (Código Tributário)",
+          "url": "https://sapl.formosa.go.leg.br/norma/783"
+        },
+        {
+          "nome": "Câmara de Formosa: Código Tributário atualizado até a LC nº 46/2023",
+          "url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2009/783/lc_003-2009_codigo_tributario_atualizado_ate_a_lc_46-2023.pdf"
+        },
+        {
+          "nome": "Câmara de Formosa: Lei Complementar nº 51/2025",
+          "url": "https://sapl.formosa.go.leg.br/norma/5717"
+        },
+        {
+          "nome": "Câmara de Formosa: Lei nº 1.033/2025 (REFIS 2025/2026)",
+          "url": "https://sapl.formosa.go.leg.br/norma/5689"
+        },
+        {
+          "nome": "Câmara de Formosa: Lei nº 1.213/2026 (transação)",
+          "url": "https://sapl.formosa.go.leg.br/norma/6143"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Edital de Transação nº 03/2026",
+          "url": "https://formosa.go.gov.br/edital-de-transacao-no-03-2026/"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Edital nº 03/2026 em PDF",
+          "url": "https://formosa.go.gov.br/wp-content/uploads/2026/11/Edital-no-03.2026-Transacao-de-Creditos-Tributarios-2026.pdf"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Emissão de Certidão",
+          "url": "https://formosa.go.gov.br/servico/emissao-de-certidao/"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Débitos com a prefeitura",
+          "url": "https://formosa.go.gov.br/servico/debitos-com-a-prefeitura/"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Emissão de IPTU/ITU",
+          "url": "https://formosa.go.gov.br/servico/emissao-de-iptu-itu/"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Carta de Serviços ao Cidadão",
+          "url": "https://formosa.go.gov.br/carta-de-servicos-ao-cidadao/"
+        },
+        {
+          "nome": "Portal do Cidadão de Formosa: Carta de Serviços aos Usuários",
+          "url": "https://acessoainformacao.formosa.go.gov.br/outras_informacoes/mp_viewer/row=20"
+        },
+        {
+          "nome": "Prefeitura de Formosa: Receita Tributária",
+          "url": "https://formosa.go.gov.br/estrutura/secretaria-municipal-da-economia/receita-tributaria/"
+        },
+        {
+          "nome": "Prefeitura de Formosa: novo sistema de NFS-e",
+          "url": "https://formosa.go.gov.br/novo-sistema-de-emissao-de-nfs-e-da-prefeitura-municipal-de-formosa/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
         }
       ]
     },
@@ -10054,6 +10306,83 @@
         {
           "nome": "Junta Comercial do Estado de São Paulo",
           "url": "https://www.jucesp.sp.gov.br/"
+        },
+        {
+          "nome": "REDESIM",
+          "url": "https://www.gov.br/empresas-e-negocios/pt-br/redesim"
+        }
+      ]
+    },
+    {
+      "cidade": "Ipatinga",
+      "uf": "MG",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-ipatinga",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Ipatinga: Certidão Negativa de Débitos - Contribuinte",
+          "url": "https://www.ipatinga.mg.gov.br/servicos/info/certidao-negativa-de-debitos---contribuinte/5013"
+        },
+        {
+          "nome": "Lei nº 819/1983 (Código Tributário Municipal de Ipatinga)",
+          "url": "https://www.ipatinga.mg.gov.br/detalhe-da-legislacao/info/codigo-tributario-819-1983/849"
+        },
+        {
+          "nome": "Lei nº 4.209/2021 (parcelamento ordinário)",
+          "url": "https://www.ipatinga.mg.gov.br/detalhe-da-legislacao/info/lei-4209-2021/34061"
+        },
+        {
+          "nome": "Lei nº 5.265/2025 (altera o Código e a Lei nº 4.209/2021)",
+          "url": "https://www.ipatinga.mg.gov.br/detalhe-da-legislacao/info/lei-5265-2025/47378"
+        },
+        {
+          "nome": "Decreto nº 9.780/2021 (pagamento à vista e parcelamento)",
+          "url": "https://www.ipatinga.mg.gov.br/detalhe-da-legislacao/info/decreto-9780-2021/44109"
+        },
+        {
+          "nome": "Lei nº 4.572/2023 (ITBI)",
+          "url": "https://www.ipatinga.mg.gov.br/detalhe-da-legislacao/info/lei-4572-2023/45549"
+        },
+        {
+          "nome": "Prefeitura de Ipatinga: Secretaria Municipal de Fazenda",
+          "url": "https://www.ipatinga.mg.gov.br/detalhe-da-unidade/nome/secretaria-municipal-de-fazenda---smf/3410"
+        },
+        {
+          "nome": "Prefeitura de Ipatinga: serviços para empresas",
+          "url": "https://www.ipatinga.mg.gov.br/servicos-por-publico-alvo/publico/servicos-para-empresas/2"
+        },
+        {
+          "nome": "Prefeitura de Ipatinga: serviços de Tributos",
+          "url": "https://www.ipatinga.mg.gov.br/servicos/categoria/tributos/68"
+        },
+        {
+          "nome": "Prefeitura de Ipatinga: Legislação",
+          "url": "https://www.ipatinga.mg.gov.br/legislacao"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: regularidade do empregador (FGTS)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        },
+        {
+          "nome": "Junta Comercial do Estado de Minas Gerais",
+          "url": "https://www.jucemg.mg.gov.br/"
         },
         {
           "nome": "REDESIM",
@@ -12678,6 +13007,99 @@
       "fontesOficiais": []
     },
     {
+      "cidade": "Luziânia",
+      "uf": "GO",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-luziania",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Luziânia: página inicial com os atalhos de serviços",
+          "url": "https://www.luziania.go.gov.br/"
+        },
+        {
+          "nome": "Lei nº 966/1979 (Código Tributário Municipal de Luziânia)",
+          "url": "https://www.luziania.go.gov.br/lei-966-de-1979/"
+        },
+        {
+          "nome": "Lei nº 966/1979, arquivo digitalizado",
+          "url": "https://www.luziania.go.gov.br/wp-content/uploads/2025/12/LEI-966-DE-1979-CODIGO-TRIBUTARIO-de-Luziania.pdf"
+        },
+        {
+          "nome": "Lei nº 4.713/2025 (Processo Administrativo Tributário)",
+          "url": "https://www.luziania.go.gov.br/lei-no4-713-de-14-de-marco-de-2025/"
+        },
+        {
+          "nome": "Lei nº 4.712/2025 (REFIS 2025)",
+          "url": "https://www.luziania.go.gov.br/wp-content/uploads/2025/03/LEI-No4.712-DE-14-DE-MARCO-DE-2025.pdf"
+        },
+        {
+          "nome": "Prefeitura de Luziânia: página do REFIS 2025",
+          "url": "https://www.luziania.go.gov.br/refis2025/"
+        },
+        {
+          "nome": "Lei nº 4.353/2021 (execuções fiscais, protesto e prescrição)",
+          "url": "https://www.luziania.go.gov.br/lei-4353/"
+        },
+        {
+          "nome": "Lei nº 4.838/2026 (calendário do IPTU 2026)",
+          "url": "https://www.luziania.go.gov.br/lei-no-4-838-de-19-de-marco-de-2026/"
+        },
+        {
+          "nome": "Lei nº 4.321/2021 (altera o Código Tributário)",
+          "url": "https://www.luziania.go.gov.br/lei-4321/"
+        },
+        {
+          "nome": "Portaria nº 09-SEF (cadastro imobiliário)",
+          "url": "https://www.luziania.go.gov.br/portaria-09-sef/"
+        },
+        {
+          "nome": "Prefeitura de Luziânia: Secretaria Municipal de Finanças",
+          "url": "https://www.luziania.go.gov.br/financaspml/"
+        },
+        {
+          "nome": "Prefeitura de Luziânia: Carta de Serviços ao Cidadão",
+          "url": "https://www.luziania.go.gov.br/carta-de-servicos-ao-cidadao/"
+        },
+        {
+          "nome": "Prefeitura de Luziânia: adesão à NFS-e de padrão nacional",
+          "url": "https://www.luziania.go.gov.br/termo-de-adesao-a-nota-fiscal-de-servico-eletronica-de-padrao-nacional/"
+        },
+        {
+          "nome": "Prefeitura de Luziânia: Leis Municipais",
+          "url": "https://www.luziania.go.gov.br/leismunicipais/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: regularidade do empregador (FGTS)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        },
+        {
+          "nome": "Junta Comercial do Estado de Goiás",
+          "url": "https://www.juceg.go.gov.br/"
+        },
+        {
+          "nome": "REDESIM",
+          "url": "https://www.gov.br/empresas-e-negocios/pt-br/redesim"
+        }
+      ]
+    },
+    {
       "cidade": "Macaíba",
       "uf": "RN",
       "situacao": "em produção",
@@ -13906,9 +14328,9 @@
     {
       "cidade": "Montenegro",
       "uf": "RS",
-      "situacao": "sob demanda",
+      "situacao": "em produção",
       "documentos": [
-        "Certidão Negativa de Débitos"
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-montenegro",
       "api": null,
@@ -14144,18 +14566,6 @@
           "url": "https://www.nfse.gov.br/EmissorNacional/Login"
         }
       ]
-    },
-    {
-      "cidade": "Morrinhos",
-      "uf": "GO",
-      "situacao": "sob demanda",
-      "documentos": [
-        "Certidão Negativa de Débitos"
-      ],
-      "guia": null,
-      "api": null,
-      "atualizadoEm": null,
-      "fontesOficiais": []
     },
     {
       "cidade": "Mossoró",
@@ -15850,6 +16260,71 @@
       ]
     },
     {
+      "cidade": "Passo Fundo",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 3"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-passo-fundo",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Passo Fundo: Certidão Negativa de Débito (Geral)",
+          "url": "https://www.pmpf.rs.gov.br/financas/servicos/certidao-negativa-de-debito-geral/"
+        },
+        {
+          "nome": "Prefeitura de Passo Fundo: Certidão Positiva com Efeito de Negativa (Geral)",
+          "url": "https://www.pmpf.rs.gov.br/financas/servicos/certidao-positiva-com-efeito-de-negativa-geral/"
+        },
+        {
+          "nome": "Prefeitura de Passo Fundo: Certidão Negativa do Imóvel",
+          "url": "https://www.pmpf.rs.gov.br/financas/servicos/certidao-negativa-de-debito-do-imovel/"
+        },
+        {
+          "nome": "Prefeitura de Passo Fundo: Verificar motivo da não emissão de certidões",
+          "url": "https://www.pmpf.rs.gov.br/financas/servicos/verificar-motivo-da-nao-emissao-das-certidoes/"
+        },
+        {
+          "nome": "Prefeitura de Passo Fundo: Validação de Documento",
+          "url": "https://grp.pmpf.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=670270"
+        },
+        {
+          "nome": "Prefeitura de Passo Fundo: Parcelamento de Débitos de Anos Anteriores",
+          "url": "https://www.pmpf.rs.gov.br/financas/servicos/parcelamento/"
+        },
+        {
+          "nome": "Prefeitura de Passo Fundo: ITBI Online",
+          "url": "https://www.pmpf.rs.gov.br/financas/servicos/pedido-guia-itbi-web/"
+        },
+        {
+          "nome": "Câmara Municipal de Passo Fundo",
+          "url": "https://www.camarapf.rs.gov.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional, Lei nº 5.172/1966 (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Receita Estadual do RS: certidão de situação fiscal",
+          "url": "https://atendimento.receita.rs.gov.br/pessoa-juridica/servicos?servico=390"
+        }
+      ]
+    },
+    {
       "cidade": "Passos",
       "uf": "MG",
       "situacao": "em produção",
@@ -16254,6 +16729,18 @@
           "url": "https://servicos.sefaz.ba.gov.br/sistemas/DSCRE/Modulos/Publico/EmissaoCertidao.aspx"
         }
       ]
+    },
+    {
+      "cidade": "Pelotas",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-pelotas",
+      "api": null,
+      "atualizadoEm": "2026-11-18",
+      "fontesOficiais": []
     },
     {
       "cidade": "Penedo",
@@ -18089,9 +18576,9 @@
       "uf": "RJ",
       "situacao": "em produção",
       "documentos": [
+        "Certidão Negativa de Débitos",
         "NFS-e (Nota Fiscal Eletrônica de Serviços)",
-        "Certidão de Situação Fiscal do ISS",
-        "Certidão de Dívida Ativa (PGM)"
+        "Certidão de Situação Fiscal do ISS"
       ],
       "guia": "https://hathdata.com/certidao-negativa-municipal-rio-de-janeiro",
       "api": "https://hathdata.com/api-cnd-rio-de-janeiro",
@@ -18181,6 +18668,95 @@
         {
           "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
           "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        }
+      ]
+    },
+    {
+      "cidade": "Rio Grande",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "Certidão imobiliária e validação de certidão"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-rio-grande",
+      "api": null,
+      "atualizadoEm": "2026-11-22",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura do Rio Grande: Certidões Tributárias",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100002/4/100000?titulo=CERTID%C3%95ES+TRIBUT%C3%81RIAS"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Certidão de Regularidade Fiscal (sistema de gestão)",
+          "url": "https://grp.riogrande.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=684513"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Validação de Documentos",
+          "url": "https://grp.riogrande.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=670270"
+        },
+        {
+          "nome": "Lei nº 4.573/1990 (altera tabelas da Lei nº 1.799-A/1966)",
+          "url": "https://grp.riogrande.rs.gov.br/grp/portal/servlet/download?hash=A9126B71ECACF084E46441A9375330"
+        },
+        {
+          "nome": "SMF: nota explicativa URPM, UFIR e URM",
+          "url": "https://grp.riogrande.rs.gov.br/grp/portal/servlet/download?hash=DD256DE413A617638BE3568CB6F8C8"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Secretaria de Município da Fazenda",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/1929/1922?titulo=SMF+-+FAZENDA"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Dívida Ativa",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100013/4/100000?titulo=D%C3%8DVIDA+ATIVA"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Consulta Dívida Contribuinte",
+          "url": "https://grp.riogrande.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=697123"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Simples Nacional, opção 2027",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100221/6/100215?titulo=INFORMA%C3%87%C3%95ES+GERAIS+OP%C3%87%C3%83O+2027"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: Simples Nacional, pendências fiscais",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100219/6/100215?titulo=INDEFERIMENTO+-+PEND%C3%8ANCIAS+FISCAIS"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: ITBI",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100178/4/100000?titulo=ITBI"
+        },
+        {
+          "nome": "SMF: Instrução Normativa ITBI nº 002/2025",
+          "url": "https://grp.riogrande.rs.gov.br/grp/portal/servlet/download?hash=02F938B2F165870262B0D16324F0FD"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: IPTU",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100001/4/100000?titulo=IPTU"
+        },
+        {
+          "nome": "Prefeitura do Rio Grande: ISS/Alvará",
+          "url": "https://www2.riogrande.rs.gov.br/conteudo/100004/4/100000?titulo=ISS%2FALVAR%C3%81"
+        },
+        {
+          "nome": "Código Tributário Nacional, Lei nº 5.172/1966 (Câmara dos Deputados)",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Caixa: Certificado de Regularidade do FGTS",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
+        },
+        {
+          "nome": "Receita Estadual do RS: certidão de situação fiscal",
+          "url": "https://atendimento.receita.rs.gov.br/pessoa-juridica/servicos?servico=390"
         }
       ]
     },
@@ -19211,6 +19787,131 @@
       ]
     },
     {
+      "cidade": "Santa Maria",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, extrato de débitos e mais 2"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-santa-maria",
+      "api": null,
+      "atualizadoEm": "2026-11-20",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Santa Maria: Serviços Online",
+          "url": "https://www.santamaria.rs.gov.br/servicos-online"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Certidões",
+          "url": "https://www.santamaria.rs.gov.br/certidao"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Solicitar Certidão Negativa de Tributos Gerais",
+          "url": "https://www.santamaria.rs.gov.br/certidao/tributos-gerais"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Certidão Negativa Específica do Imóvel",
+          "url": "https://www.santamaria.rs.gov.br/certidao/imovel"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Verificar autenticidade",
+          "url": "https://www.santamaria.rs.gov.br/certidao/verificar"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Emissão de 2ª via da certidão",
+          "url": "https://www.santamaria.rs.gov.br/certidao/2via"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Certidão positiva para averbação",
+          "url": "https://www.santamaria.rs.gov.br/certidao/positiva-averbacao"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Certidão narratória do valor venal",
+          "url": "https://www.santamaria.rs.gov.br/certidao/narratoria-valor-venal"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Certidão negativa de propriedade",
+          "url": "https://www.santamaria.rs.gov.br/certidao/negativa-propriedade"
+        },
+        {
+          "nome": "Lei Complementar nº 2/2001, Código Tributário de Santa Maria (compilação da Prefeitura)",
+          "url": "https://www.santamaria.rs.gov.br/arquivos/baixar-arquivo/documentos/doc_202111210827-4539.pdf"
+        },
+        {
+          "nome": "Câmara de Vereadores de Santa Maria: Lei Complementar nº 2/2001 (texto original)",
+          "url": "https://camara-sm.rs.gov.br/atividades-legislativas/legislacao/lei-complementar/9190/lei-complementar-n-ordm---2-2001"
+        },
+        {
+          "nome": "Secretaria de Município da Fazenda: leis complementares tributárias",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/documentos/44"
+        },
+        {
+          "nome": "Secretaria de Município da Fazenda: dúvidas frequentes da Dívida Ativa",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/145-duvidas-frequentes"
+        },
+        {
+          "nome": "Secretaria de Município da Fazenda: serviços da Dívida Ativa",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/146-servicos"
+        },
+        {
+          "nome": "Secretaria de Município da Fazenda: Dívida Ativa e Corrente",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/142-divida-ativa-e-corrente"
+        },
+        {
+          "nome": "Secretaria de Município da Fazenda: atribuições (Lei nº 6.972/2024)",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/1617-atribuicao-da-secretaria"
+        },
+        {
+          "nome": "Secretaria de Município da Fazenda: tabela de UFM",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/1460-ufm"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Parcelamento",
+          "url": "https://www.santamaria.rs.gov.br/parcelamento"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: Refis 2026",
+          "url": "https://www.santamaria.rs.gov.br/refis"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: pedido on-line da CND (10/10/2016)",
+          "url": "https://www.santamaria.rs.gov.br/noticias/13979-contribuinte-pode-solicitar-e-imprimir-a-certidao-negativa-de-debitos-cnd-no-servico-online"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: certidões de IPTU automatizadas (05/05/2026)",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/noticias/30639-prefeitura-de-santa-maria-automatiza-emissao-certidoes-iptu-via-portal-online"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: parcelamento da dívida ativa (13/06/2025)",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/noticias/29609-prefeitura-oferece-parcelamento-de-divida-ativa-para-regularizacao-debitos"
+        },
+        {
+          "nome": "Prefeitura de Santa Maria: NFS-e do Simples Nacional no Emissor Nacional (26/10/2026)",
+          "url": "https://www.santamaria.rs.gov.br/fazenda/noticias/31318-emissao-de-notas-fiscais-para-empresas-do-simples-nacional-ocorrera-no-emissor-a-partir-novembro"
+        },
+        {
+          "nome": "Emissor Nacional da NFS-e",
+          "url": "https://www.nfse.gov.br/EmissorNacional"
+        },
+        {
+          "nome": "Receita Estadual do RS: certidão de situação fiscal",
+          "url": "https://atendimento.receita.rs.gov.br/pessoa-juridica/servicos?servico=390"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "TST: Certidão Negativa de Débitos Trabalhistas",
+          "url": "https://www.tst.jus.br/certidao1"
+        },
+        {
+          "nome": "Caixa: consulta de regularidade do empregador (CRF)",
+          "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+        }
+      ]
+    },
+    {
       "cidade": "Santa Rosa",
       "uf": "RS",
       "situacao": "em produção",
@@ -19477,6 +20178,27 @@
         {
           "nome": "Lei 9.773/2015: aviso da certidão negativa nos cartórios",
           "url": "http://www4.cmsandre.sp.gov.br:9000/normas/24736"
+        }
+      ]
+    },
+    {
+      "cidade": "Santo Ângelo",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 1"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-santo-angelo",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Santo Ângelo: site oficial",
+          "url": "https://www.santoangelo.rs.gov.br/"
+        },
+        {
+          "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
         }
       ]
     },
@@ -22697,6 +23419,87 @@
         {
           "nome": "TJMG: portal",
           "url": "https://www.tjmg.jus.br/portal-tjmg/"
+        }
+      ]
+    },
+    {
+      "cidade": "Venâncio Aires",
+      "uf": "RS",
+      "situacao": "em produção",
+      "documentos": [
+        "CND, certidão imobiliária, cadastro mobiliário e mais 2"
+      ],
+      "guia": "https://hathdata.com/certidao-negativa-municipal-venancio-aires",
+      "api": null,
+      "atualizadoEm": "2026-11-28",
+      "fontesOficiais": [
+        {
+          "nome": "Prefeitura de Venâncio Aires: Portal do Cidadão",
+          "url": "https://www.venancioaires.rs.gov.br/?pag=1"
+        },
+        {
+          "nome": "Prefeitura de Venâncio Aires: Portal do Empreendedor",
+          "url": "https://www.venancioaires.rs.gov.br/?pag=3"
+        },
+        {
+          "nome": "Carta de Serviços: Certidão de Situação Fiscal",
+          "url": "https://www.venancioaires.rs.gov.br/carta_de_servicos_detalhe.xhtml?servico=152"
+        },
+        {
+          "nome": "Carta de Serviços: certidão relativa aos imóveis",
+          "url": "https://www.venancioaires.rs.gov.br/carta_de_servicos_detalhe.xhtml?servico=240"
+        },
+        {
+          "nome": "Carta de Serviços: positiva do Simples Nacional",
+          "url": "https://www.venancioaires.rs.gov.br/carta_de_servicos_detalhe.xhtml?servico=144"
+        },
+        {
+          "nome": "Carta de Serviços: acesso ao Portal (chave)",
+          "url": "https://www.venancioaires.rs.gov.br/carta_de_servicos_detalhe.xhtml?servico=151"
+        },
+        {
+          "nome": "Carta de Serviços: consulta de débitos",
+          "url": "https://www.venancioaires.rs.gov.br/carta_de_servicos_detalhe.xhtml?servico=154"
+        },
+        {
+          "nome": "Carta de Serviços: parcelamento",
+          "url": "https://www.venancioaires.rs.gov.br/carta_de_servicos_detalhe.xhtml?servico=239"
+        },
+        {
+          "nome": "Carta de Serviços da Fazenda (lista)",
+          "url": "https://www.venancioaires.rs.gov.br/?pag=161&categoria_servico=2"
+        },
+        {
+          "nome": "GRP: Certidão Negativa de Débito Geral",
+          "url": "https://grp.venancioaires.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=684682"
+        },
+        {
+          "nome": "GRP: Validar Chancela",
+          "url": "https://grp.venancioaires.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=670270"
+        },
+        {
+          "nome": "Orientação Fiscal nº 02/2025 (NFS-e nacional)",
+          "url": "https://www.venancioaires.rs.gov.br/arquivo?id=67953"
+        },
+        {
+          "nome": "Downloads de formulários da Fazenda",
+          "url": "https://www.venancioaires.rs.gov.br/?pag=270"
+        },
+        {
+          "nome": "Código Tributário Nacional (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Receita Federal: certidões",
+          "url": "https://servicos.receitafederal.gov.br/servico/certidoes/"
+        },
+        {
+          "nome": "Receita Estadual RS: certidão de situação fiscal",
+          "url": "https://www.sefaz.rs.gov.br/sat/CertidaoSitFiscalSolic.aspx"
+        },
+        {
+          "nome": "TST: CNDT",
+          "url": "https://cndt-certidao.tst.jus.br/inicio.faces"
         }
       ]
     },

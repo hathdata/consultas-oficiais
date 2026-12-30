@@ -2,12 +2,12 @@
   "fonte": "https://hathdata.com",
   "descricao": "Seleção aberta do catálogo da Hath Data: consultas a órgãos oficiais feitas pelo CNPJ ou pela inscrição da empresa. O catálogo está em hathdata.com/consultas.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2026-12-29",
-  "total": 812,
+  "geradoEm": "2026-12-30",
+  "total": 809,
   "selecao": true,
   "plataforma": {
-    "consultas": 20047,
-    "prefeituras": 2446,
+    "consultas": 21634,
+    "prefeituras": 2580,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"
   },
@@ -1280,19 +1280,6 @@
       "pagina": "https://hathdata.com/api-cnd-campos-verdes"
     },
     {
-      "nome": "Prefeitura / GO / Catalão / Certidão Negativa de Débitos",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "GO"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
-    },
-    {
       "nome": "Prefeitura / GO / Firminópolis / Certidão Negativa de Débitos",
       "orgao": "Prefeitura",
       "esfera": "municipal",
@@ -1343,19 +1330,6 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/api-cnd-jatai"
-    },
-    {
-      "nome": "Prefeitura / GO / Morrinhos / Certidão Negativa de Débitos",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "GO"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": "https://hathdata.com/api-cnd-morrinhos-go"
     },
     {
       "nome": "Prefeitura / GO / Rio Verde / Certidão Negativa de Débitos",
@@ -1446,7 +1420,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-belo-horizonte"
+      "pagina": "https://hathdata.com/api-cnd-belo-horizonte"
     },
     {
       "nome": "Prefeitura / MG / Betim / Certidão Negativa de Débitos",
@@ -1459,7 +1433,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-betim"
+      "pagina": "https://hathdata.com/api-cnd-betim"
     },
     {
       "nome": "Prefeitura / MG / Contagem / Certidão Negativa de Débitos",
@@ -1472,7 +1446,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-contagem"
+      "pagina": "https://hathdata.com/api-cnd-contagem"
     },
     {
       "nome": "Prefeitura / MG / Contagem / Autenticidade da Certidão Negativa",
@@ -1500,7 +1474,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-divinopolis"
+      "pagina": "https://hathdata.com/api-cnd-divinopolis"
     },
     {
       "nome": "Prefeitura / MG / Itaguara / Certidão Negativa de Econômico",
@@ -1578,7 +1552,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-montes-claros"
+      "pagina": "https://hathdata.com/api-cnd-montes-claros"
     },
     {
       "nome": "Prefeitura / MG / Montes Claros / Autenticidade da CND",
@@ -1632,7 +1606,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-ribeirao-das-neves"
+      "pagina": "https://hathdata.com/api-cnd-ribeirao-das-neves"
     },
     {
       "nome": "Prefeitura / MG / Santa Vitória / Certidão Negativa de Débitos",
@@ -1658,7 +1632,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-uberaba"
+      "pagina": "https://hathdata.com/api-cnd-uberaba"
     },
     {
       "nome": "Prefeitura / MG / Uberlândia / Certidão Negativa de Débitos",
@@ -1671,7 +1645,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-uberlandia"
+      "pagina": "https://hathdata.com/api-cnd-uberlandia"
     },
     {
       "nome": "Prefeitura / MS / Campo Grande / NFS-e (Nota Fiscal Eletrônica de Serviços)",
@@ -2028,7 +2002,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-curitiba"
+      "pagina": "https://hathdata.com/api-cnd-curitiba"
     },
     {
       "nome": "Prefeitura / PR / Francisco Beltrão / Certidão Negativa de Débitos",
@@ -2055,7 +2029,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-maringa"
+      "pagina": "https://hathdata.com/api-cnd-maringa"
     },
     {
       "nome": "Prefeitura / PR / Maringá / Validação de Certidão",
@@ -2081,7 +2055,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-cascavel"
+      "pagina": "https://hathdata.com/api-cnd-cascavel"
     },
     {
       "nome": "Prefeitura / PR / Cascavel / Certidão Negativa de Débitos do Cadastro Econômico",
@@ -2120,7 +2094,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-colombo"
+      "pagina": "https://hathdata.com/api-cnd-colombo"
     },
     {
       "nome": "Prefeitura / PR / Colombo / Certidão Negativa de Débitos do Imóvel",
@@ -2173,7 +2147,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-foz-do-iguacu"
+      "pagina": "https://hathdata.com/api-cnd-foz-do-iguacu"
     },
     {
       "nome": "Prefeitura / PR / Foz do Iguaçu / Validação de Certidão",
@@ -2199,7 +2173,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-guarapuava"
+      "pagina": "https://hathdata.com/api-cnd-guarapuava"
     },
     {
       "nome": "Prefeitura / PR / Guarapuava / Certidão Imobiliária",
@@ -2239,7 +2213,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-londrina"
+      "pagina": "https://hathdata.com/api-cnd-londrina"
     },
     {
       "nome": "Prefeitura / PR / Paranaguá / Certidão Negativa de Débitos",
@@ -2252,7 +2226,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-paranagua"
+      "pagina": "https://hathdata.com/api-cnd-paranagua"
     },
     {
       "nome": "Prefeitura / PR / Paranaguá / Validação de Certidão",
@@ -2278,7 +2252,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-ponta-grossa"
+      "pagina": "https://hathdata.com/api-cnd-ponta-grossa"
     },
     {
       "nome": "Prefeitura / PR / Ponta Grossa / Validação de Certidão",
@@ -2304,7 +2278,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-sao-jose-dos-pinhais"
+      "pagina": "https://hathdata.com/api-cnd-sao-jose-dos-pinhais"
     },
     {
       "nome": "Prefeitura / PR / São José dos Pinhais / Certidão Socioeconômica",
@@ -2492,6 +2466,19 @@
       "pagina": "https://hathdata.com/api-santana-do-paraiso-validar-certidao"
     },
     {
+      "nome": "Prefeitura / RJ / Rio de Janeiro / Certidão Negativa de Débitos",
+      "orgao": "Prefeitura",
+      "esfera": "municipal",
+      "ufs": [
+        "RJ"
+      ],
+      "entrada": [
+        "CNPJ"
+      ],
+      "situacao": "em produção",
+      "pagina": "https://hathdata.com/api-cnd-rio-de-janeiro"
+    },
+    {
       "nome": "Prefeitura / RJ / Rio de Janeiro / NFS-e (Nota Fiscal Eletrônica de Serviços)",
       "orgao": "Prefeitura",
       "esfera": "municipal",
@@ -2532,19 +2519,6 @@
       "pagina": "https://hathdata.com/api-cnd-touros"
     },
     {
-      "nome": "Prefeitura / RS / Canela / Certidão Negativa de Débitos",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "RS"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": "https://hathdata.com/api-cnd-canela"
-    },
-    {
       "nome": "Prefeitura / RS / Caxias do Sul / Certidão Negativa de Débitos",
       "orgao": "Prefeitura",
       "esfera": "municipal",
@@ -2556,19 +2530,6 @@
       ],
       "situacao": "em produção",
       "pagina": "https://hathdata.com/certidao-negativa-municipal-caxias-do-sul"
-    },
-    {
-      "nome": "Prefeitura / RS / Montenegro / Certidão Negativa de Débitos",
-      "orgao": "Prefeitura",
-      "esfera": "municipal",
-      "ufs": [
-        "RS"
-      ],
-      "entrada": [
-        "CNPJ"
-      ],
-      "situacao": "sob demanda",
-      "pagina": null
     },
     {
       "nome": "Prefeitura / RS / Porto Alegre / Certidão Negativa de Débitos",
@@ -2778,7 +2739,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": "https://hathdata.com/certidao-negativa-municipal-joinville"
+      "pagina": "https://hathdata.com/api-cnd-joinville"
     },
     {
       "nome": "Prefeitura / SE / Laranjeiras / Certidão Negativa de Débitos",
@@ -3981,7 +3942,7 @@
         "CNPJ"
       ],
       "situacao": "em produção",
-      "pagina": null
+      "pagina": "https://hathdata.com/api-cnd-sao-paulo"
     },
     {
       "nome": "Prefeitura / SP / São Paulo / CPOM",
