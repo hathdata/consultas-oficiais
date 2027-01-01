@@ -1,6 +1,6 @@
 # Seleção aberta do catálogo de consultas
 
-A plataforma da Hath Data tem 21.736+ consultas, 2.580 prefeituras e cobertura nos 27 estados. Este arquivo é uma seleção, com 809 consultas a órgãos oficiais pelo documento da empresa, por esfera e órgão. Atualizado em 31/12/2026. Catálogo da plataforma: [hathdata.com/consultas](https://hathdata.com/consultas). Com busca e filtro: [página da seleção](https://hathdata.github.io/consultas-oficiais/consultas.html).
+A plataforma da Hath Data tem 21.785+ consultas, 2.580 prefeituras e cobertura nos 27 estados. Este arquivo é uma seleção, com 809 consultas a órgãos oficiais pelo documento da empresa, por esfera e órgão. Atualizado em 01/01/2027. Catálogo da plataforma: [hathdata.com/consultas](https://hathdata.com/consultas). Com busca e filtro: [página da seleção](https://hathdata.github.io/consultas-oficiais/consultas.html).
 
 
 ## Federal (135)

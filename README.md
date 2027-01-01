@@ -6,9 +6,9 @@ A plataforma da [Hath Data](https://hathdata.com) hoje:
 
 | Consultas | Prefeituras | Estados |
 | --- | --- | --- |
-| **21.736+** | **2.580** | **27** |
+| **21.785+** | **2.580** | **27** |
 
-Até 31/12/2026, a plataforma respondeu 1.131.755 consultas e emitiu 373.005 documentos.
+Até 01/01/2027, a plataforma respondeu 1.155.090 consultas e emitiu 373.485 documentos.
 
 **Este repositório é uma seleção aberta do catálogo, não a cobertura inteira.** Ele reúne parte das consultas feitas em
 órgãos oficiais pelo documento da empresa: certidões, situação cadastral, processos e listas oficiais. As cidades com
@@ -22,12 +22,12 @@ guia trazem as páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada reg
 | [`dados/consultas.json`](dados/consultas.json) | consulta, órgão, esfera, UFs, dado de entrada, situação e página | 809 |
 | [`dados/prefeituras.json`](dados/prefeituras.json) | cidade, UF, documentos, guia, página de API e fontes oficiais | 439 (415 em produção, 26 estados) |
 | [`dados/fontes-oficiais.json`](dados/fontes-oficiais.json) | página oficial citada e as guias que a citam | 8.471 |
-| [`dados/paginas.json`](dados/paginas.json) | seleção das páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 3.100 |
+| [`dados/paginas.json`](dados/paginas.json) | seleção das páginas públicas do hathdata.com: título, tipo, data e consultas atendidas | 3.099 |
 
 **Seleção aberta do catálogo**, por esfera e órgão: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Páginas do site** nesta seleção: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 31/12/2026, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 01/01/2027, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas desta seleção, por esfera
 
@@ -46,7 +46,7 @@ Atualizado em 31/12/2026, todo dia, a partir de `https://hathdata.com/dados/aber
 | API de CND por cidade | 1.570 |
 | Consulta por órgão | 652 |
 | Guia de cidade | 579 |
-| Guia e página de produto | 183 |
+| Guia e página de produto | 182 |
 | CND estadual | 27 |
 | Artigo | 25 |
 | Integração RD Station CRM | 22 |
