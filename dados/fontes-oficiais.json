@@ -2,11 +2,11 @@
   "fonte": "https://hathdata.com",
   "descricao": "Páginas oficiais (gov.br, jus.br, leg.br) citadas nas guias do hathdata.com.",
   "licenca": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt_BR): cite \"Hath Data (hathdata.com)\" com link.",
-  "geradoEm": "2027-01-01",
+  "geradoEm": "2027-01-02",
   "total": 8471,
   "selecao": true,
   "plataforma": {
-    "consultas": 21739,
+    "consultas": 21785,
     "prefeituras": 2580,
     "estados": 27,
     "catalogo": "https://hathdata.com/consultas"

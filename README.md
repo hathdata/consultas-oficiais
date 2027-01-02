@@ -8,7 +8,7 @@ A plataforma da [Hath Data](https://hathdata.com) hoje:
 | --- | --- | --- |
 | **21.785+** | **2.580** | **27** |
 
-Até 01/01/2027, a plataforma respondeu 1.155.090 consultas e emitiu 373.485 documentos.
+Até 02/01/2027, a plataforma respondeu 1.157.930 consultas e emitiu 374.360 documentos.
 
 **Este repositório é uma seleção aberta do catálogo, não a cobertura inteira.** Ele reúne parte das consultas feitas em
 órgãos oficiais pelo documento da empresa: certidões, situação cadastral, processos e listas oficiais. As cidades com
@@ -27,7 +27,7 @@ guia trazem as páginas oficiais (gov.br, jus.br, leg.br) que sustentam cada reg
 **Seleção aberta do catálogo**, por esfera e órgão: [`CATALOGO.md`](CATALOGO.md) e
 [página com filtro](https://hathdata.github.io/consultas-oficiais/consultas.html). **Páginas do site** nesta seleção: [https://hathdata.github.io/consultas-oficiais/paginas.html](https://hathdata.github.io/consultas-oficiais/paginas.html).
 
-Atualizado em 01/01/2027, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
+Atualizado em 02/01/2027, todo dia, a partir de `https://hathdata.com/dados/abertos/`.
 
 ## Consultas desta seleção, por esfera
 
